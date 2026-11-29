@@ -1,5 +1,5 @@
 {
- "generato": "2026-11-29T22:24",
+ "generato": "2026-11-29T22:30",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -991,12 +991,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta inattesa dal portale Axios"
-   ],
-   "ultimo_ok": "2026-11-29T21:29",
-   "ultimo_controllo": "2026-11-29T22:24"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-11-29T22:30",
+   "ultimo_controllo": "2026-11-29T22:30"
   },
   {
    "id": "uboldo",
