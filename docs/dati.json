@@ -1,5 +1,5 @@
 {
- "generato": "2026-11-29T12:25",
+ "generato": "2026-11-29T12:45",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -603,8 +603,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-29T11:45",
-   "ultimo_controllo": "2026-11-29T11:45"
+   "ultimo_ok": "2026-11-29T12:45",
+   "ultimo_controllo": "2026-11-29T12:45"
   },
   {
    "id": "milano-consolemarcello",
@@ -695,8 +695,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-29T11:45",
-   "ultimo_controllo": "2026-11-29T11:45"
+   "ultimo_ok": "2026-11-29T12:45",
+   "ultimo_controllo": "2026-11-29T12:45"
   },
   {
    "id": "busto-deamicis",
@@ -717,10 +717,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "ok",
-   "errori": [],
+   "stato": "parziale",
+   "errori": [
+    "risposta inattesa da icdeamicis.edu.it"
+   ],
    "ultimo_ok": "2026-11-29T11:45",
-   "ultimo_controllo": "2026-11-29T11:45"
+   "ultimo_controllo": "2026-11-29T12:45"
   },
   {
    "id": "busto-galilei",
@@ -903,8 +905,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-29T11:45",
-   "ultimo_controllo": "2026-11-29T11:45"
+   "ultimo_ok": "2026-11-29T12:45",
+   "ultimo_controllo": "2026-11-29T12:45"
   },
   {
    "id": "gerenzano",
@@ -926,8 +928,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-29T11:45",
-   "ultimo_controllo": "2026-11-29T11:45"
+   "ultimo_ok": "2026-11-29T12:45",
+   "ultimo_controllo": "2026-11-29T12:45"
   },
   {
    "id": "saronno-militi",
