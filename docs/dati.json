@@ -1,5 +1,5 @@
 {
- "generato": "2026-11-29T15:26",
+ "generato": "2026-11-29T15:47",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -60,8 +60,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-29T14:46",
-   "ultimo_controllo": "2026-11-29T14:46"
+   "ultimo_ok": "2026-11-29T15:47",
+   "ultimo_controllo": "2026-11-29T15:47"
   },
   {
    "id": "canegrate",
@@ -84,8 +84,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-29T14:46",
-   "ultimo_controllo": "2026-11-29T14:46"
+   "ultimo_ok": "2026-11-29T15:47",
+   "ultimo_controllo": "2026-11-29T15:47"
   },
   {
    "id": "bustogarolfo",
@@ -155,8 +155,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-29T14:46",
-   "ultimo_controllo": "2026-11-29T14:46"
+   "ultimo_ok": "2026-11-29T15:47",
+   "ultimo_controllo": "2026-11-29T15:47"
   },
   {
    "id": "legnano-carducci",
@@ -203,8 +203,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-29T14:46",
-   "ultimo_controllo": "2026-11-29T14:46"
+   "ultimo_ok": "2026-11-29T15:47",
+   "ultimo_controllo": "2026-11-29T15:47"
   },
   {
    "id": "cerro",
@@ -275,8 +275,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-29T14:46",
-   "ultimo_controllo": "2026-11-29T14:46"
+   "ultimo_ok": "2026-11-29T15:47",
+   "ultimo_controllo": "2026-11-29T15:47"
   },
   {
    "id": "magnago",
@@ -601,10 +601,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "ok",
-   "errori": [],
+   "stato": "parziale",
+   "errori": [
+    "risposta 403 da www.icsfranceschini.edu.it"
+   ],
    "ultimo_ok": "2026-11-29T14:46",
-   "ultimo_controllo": "2026-11-29T14:46"
+   "ultimo_controllo": "2026-11-29T15:47"
   },
   {
    "id": "milano-consolemarcello",
@@ -695,8 +697,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-29T14:46",
-   "ultimo_controllo": "2026-11-29T14:46"
+   "ultimo_ok": "2026-11-29T15:47",
+   "ultimo_controllo": "2026-11-29T15:47"
   },
   {
    "id": "busto-deamicis",
@@ -903,8 +905,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-29T14:46",
-   "ultimo_controllo": "2026-11-29T14:46"
+   "ultimo_ok": "2026-11-29T15:47",
+   "ultimo_controllo": "2026-11-29T15:47"
   },
   {
    "id": "gerenzano",
@@ -926,8 +928,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-29T14:46",
-   "ultimo_controllo": "2026-11-29T14:46"
+   "ultimo_ok": "2026-11-29T15:47",
+   "ultimo_controllo": "2026-11-29T15:47"
   },
   {
    "id": "saronno-militi",
