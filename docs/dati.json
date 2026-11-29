@@ -1,5 +1,5 @@
 {
- "generato": "2026-11-29T21:49",
+ "generato": "2026-11-29T22:09",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -342,8 +342,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-29T21:09",
-   "ultimo_controllo": "2026-11-29T21:09"
+   "ultimo_ok": "2026-11-29T22:09",
+   "ultimo_controllo": "2026-11-29T22:09"
   },
   {
    "id": "marcallo",
@@ -605,8 +605,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-29T21:09",
-   "ultimo_controllo": "2026-11-29T21:09"
+   "ultimo_ok": "2026-11-29T22:09",
+   "ultimo_controllo": "2026-11-29T22:09"
   },
   {
    "id": "milano-consolemarcello",
@@ -719,12 +719,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta inattesa da icdeamicis.edu.it"
-   ],
-   "ultimo_ok": "2026-11-29T20:08",
-   "ultimo_controllo": "2026-11-29T21:49"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-11-29T22:09",
+   "ultimo_controllo": "2026-11-29T22:09"
   },
   {
    "id": "busto-galilei",
