@@ -1,5 +1,5 @@
 {
- "generato": "2026-11-29T02:21",
+ "generato": "2026-11-29T02:41",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -58,10 +58,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "ok",
-   "errori": [],
+   "stato": "parziale",
+   "errori": [
+    "ConnectTimeout da www.icscarducci.edu.it"
+   ],
    "ultimo_ok": "2026-11-29T01:40",
-   "ultimo_controllo": "2026-11-29T01:40"
+   "ultimo_controllo": "2026-11-29T02:41"
   },
   {
    "id": "canegrate",
@@ -82,10 +84,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "ok",
-   "errori": [],
+   "stato": "parziale",
+   "errori": [
+    "ConnectTimeout da www.icscanegrate.edu.it"
+   ],
    "ultimo_ok": "2026-11-29T01:40",
-   "ultimo_controllo": "2026-11-29T01:40"
+   "ultimo_controllo": "2026-11-29T02:41"
   },
   {
    "id": "bustogarolfo",
@@ -153,10 +157,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "ok",
-   "errori": [],
+   "stato": "parziale",
+   "errori": [
+    "ConnectTimeout da www.icsbonvesin.edu.it"
+   ],
    "ultimo_ok": "2026-11-29T01:40",
-   "ultimo_controllo": "2026-11-29T01:40"
+   "ultimo_controllo": "2026-11-29T02:41"
   },
   {
    "id": "legnano-carducci",
@@ -203,10 +209,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "ok",
-   "errori": [],
+   "stato": "parziale",
+   "errori": [
+    "ConnectTimeout da www.icsviadeisalici.edu.it"
+   ],
    "ultimo_ok": "2026-11-29T01:40",
-   "ultimo_controllo": "2026-11-29T01:40"
+   "ultimo_controllo": "2026-11-29T02:41"
   },
   {
    "id": "cerro",
@@ -275,10 +283,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "ok",
-   "errori": [],
+   "stato": "parziale",
+   "errori": [
+    "ConnectTimeout da www.alighierirescaldina.edu.it"
+   ],
    "ultimo_ok": "2026-11-29T01:40",
-   "ultimo_controllo": "2026-11-29T01:40"
+   "ultimo_controllo": "2026-11-29T02:41"
   },
   {
    "id": "magnago",
@@ -605,8 +615,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-29T01:40",
-   "ultimo_controllo": "2026-11-29T01:40"
+   "ultimo_ok": "2026-11-29T02:41",
+   "ultimo_controllo": "2026-11-29T02:41"
   },
   {
    "id": "milano-consolemarcello",
@@ -697,8 +707,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-29T01:40",
-   "ultimo_controllo": "2026-11-29T01:40"
+   "ultimo_ok": "2026-11-29T02:41",
+   "ultimo_controllo": "2026-11-29T02:41"
   },
   {
    "id": "busto-deamicis",
@@ -719,12 +729,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta inattesa da icdeamicis.edu.it"
-   ],
-   "ultimo_ok": "2026-11-29T01:20",
-   "ultimo_controllo": "2026-11-29T02:21"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-11-29T02:41",
+   "ultimo_controllo": "2026-11-29T02:41"
   },
   {
    "id": "busto-galilei",
@@ -907,8 +915,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-29T01:40",
-   "ultimo_controllo": "2026-11-29T01:40"
+   "ultimo_ok": "2026-11-29T02:41",
+   "ultimo_controllo": "2026-11-29T02:41"
   },
   {
    "id": "gerenzano",
@@ -930,8 +938,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-29T01:40",
-   "ultimo_controllo": "2026-11-29T01:40"
+   "ultimo_ok": "2026-11-29T02:41",
+   "ultimo_controllo": "2026-11-29T02:41"
   },
   {
    "id": "saronno-militi",
