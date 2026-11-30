@@ -1,5 +1,5 @@
 {
- "generato": "2026-11-30T18:59",
+ "generato": "2026-11-30T19:19",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -340,8 +340,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-30T18:18",
-   "ultimo_controllo": "2026-11-30T18:18"
+   "ultimo_ok": "2026-11-30T19:19",
+   "ultimo_controllo": "2026-11-30T19:19"
   },
   {
    "id": "marcallo",
@@ -603,8 +603,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-30T18:18",
-   "ultimo_controllo": "2026-11-30T18:18"
+   "ultimo_ok": "2026-11-30T19:19",
+   "ultimo_controllo": "2026-11-30T19:19"
   },
   {
    "id": "milano-consolemarcello",
