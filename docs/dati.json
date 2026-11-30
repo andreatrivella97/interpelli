@@ -1,5 +1,5 @@
 {
- "generato": "2026-11-30T04:32",
+ "generato": "2026-11-30T04:52",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -60,8 +60,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-30T03:51",
-   "ultimo_controllo": "2026-11-30T03:51"
+   "ultimo_ok": "2026-11-30T04:52",
+   "ultimo_controllo": "2026-11-30T04:52"
   },
   {
    "id": "canegrate",
@@ -84,8 +84,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-30T03:51",
-   "ultimo_controllo": "2026-11-30T03:51"
+   "ultimo_ok": "2026-11-30T04:52",
+   "ultimo_controllo": "2026-11-30T04:52"
   },
   {
    "id": "bustogarolfo",
@@ -155,8 +155,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-30T03:51",
-   "ultimo_controllo": "2026-11-30T03:51"
+   "ultimo_ok": "2026-11-30T04:52",
+   "ultimo_controllo": "2026-11-30T04:52"
   },
   {
    "id": "legnano-carducci",
@@ -205,8 +205,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-30T03:51",
-   "ultimo_controllo": "2026-11-30T03:51"
+   "ultimo_ok": "2026-11-30T04:52",
+   "ultimo_controllo": "2026-11-30T04:52"
   },
   {
    "id": "cerro",
@@ -277,8 +277,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-30T03:51",
-   "ultimo_controllo": "2026-11-30T03:51"
+   "ultimo_ok": "2026-11-30T04:52",
+   "ultimo_controllo": "2026-11-30T04:52"
   },
   {
    "id": "magnago",
@@ -697,8 +697,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-30T03:51",
-   "ultimo_controllo": "2026-11-30T03:51"
+   "ultimo_ok": "2026-11-30T04:52",
+   "ultimo_controllo": "2026-11-30T04:52"
   },
   {
    "id": "busto-deamicis",
@@ -724,7 +724,7 @@
     "risposta inattesa da icdeamicis.edu.it"
    ],
    "ultimo_ok": "2026-11-30T03:32",
-   "ultimo_controllo": "2026-11-30T04:32"
+   "ultimo_controllo": "2026-11-30T04:52"
   },
   {
    "id": "busto-galilei",
@@ -907,8 +907,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-30T03:51",
-   "ultimo_controllo": "2026-11-30T03:51"
+   "ultimo_ok": "2026-11-30T04:52",
+   "ultimo_controllo": "2026-11-30T04:52"
   },
   {
    "id": "gerenzano",
@@ -930,8 +930,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-30T03:51",
-   "ultimo_controllo": "2026-11-30T03:51"
+   "ultimo_ok": "2026-11-30T04:52",
+   "ultimo_controllo": "2026-11-30T04:52"
   },
   {
    "id": "saronno-militi",
