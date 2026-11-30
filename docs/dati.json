@@ -1,5 +1,5 @@
 {
- "generato": "2026-11-30T23:41",
+ "generato": "2026-12-01T00:01",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -529,8 +529,8 @@
    "errori": [
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-11-30T23:01",
-   "ultimo_controllo": "2026-11-30T23:01"
+   "ultimo_ok": "2026-12-01T00:01",
+   "ultimo_controllo": "2026-12-01T00:01"
   },
   {
    "id": "rho-grossi",
@@ -553,8 +553,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-30T23:01",
-   "ultimo_controllo": "2026-11-30T23:01"
+   "ultimo_ok": "2026-12-01T00:01",
+   "ultimo_controllo": "2026-12-01T00:01"
   },
   {
    "id": "rho-annafrank",
@@ -579,8 +579,8 @@
    "errori": [
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-11-30T23:01",
-   "ultimo_controllo": "2026-11-30T23:01"
+   "ultimo_ok": "2026-12-01T00:01",
+   "ultimo_controllo": "2026-12-01T00:01"
   },
   {
    "id": "rho-franceschini",
@@ -695,8 +695,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-30T23:01",
-   "ultimo_controllo": "2026-11-30T23:01"
+   "ultimo_ok": "2026-12-01T00:01",
+   "ultimo_controllo": "2026-12-01T00:01"
   },
   {
    "id": "busto-deamicis",
@@ -719,8 +719,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-30T23:01",
-   "ultimo_controllo": "2026-11-30T23:01"
+   "ultimo_ok": "2026-12-01T00:01",
+   "ultimo_controllo": "2026-12-01T00:01"
   },
   {
    "id": "busto-galilei",
@@ -903,8 +903,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-30T23:01",
-   "ultimo_controllo": "2026-11-30T23:01"
+   "ultimo_ok": "2026-12-01T00:01",
+   "ultimo_controllo": "2026-12-01T00:01"
   },
   {
    "id": "gerenzano",
@@ -926,8 +926,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-30T23:01",
-   "ultimo_controllo": "2026-11-30T23:01"
+   "ultimo_ok": "2026-12-01T00:01",
+   "ultimo_controllo": "2026-12-01T00:01"
   },
   {
    "id": "saronno-militi",
@@ -1974,45 +1974,6 @@
    "prima_vista": "2026-11-19T08:30",
    "iniziale": false,
    "presente": false
-  },
-  {
-   "id": "1743574b3bd0",
-   "scuola": "arconate",
-   "titolo": "Interpello per nr. 1 posto comune scuola primaria 24 ore dal 18/11/2026 al 30/06/2027",
-   "url": "https://web.spaggiari.eu/sdg2/Documenti/MILS0037/ltthrf3gcv",
-   "pagina": "https://www.omnicomprensivoeuropeo.edu.it/albo-online",
-   "candidatura": null,
-   "fonti": [
-    "albo"
-   ],
-   "pubblicato": "2026-11-16",
-   "scadenza": null,
-   "scadenza_certa": null,
-   "scadenza_prova": null,
-   "chiuso": null,
-   "personale": "docente",
-   "ordini": [
-    "primaria"
-   ],
-   "posti": [
-    {
-     "fine": "2027-06-30",
-     "fine_nota": null,
-     "inizio": "2026-11-18",
-     "intero": false,
-     "ordini": [
-      "primaria"
-     ],
-     "ore": 24,
-     "prova": "Interpello per nr. 1 posto comune scuola primaria 24 ore dal 18/11/2026 al 30/06/2027",
-     "tipo": "comune"
-    }
-   ],
-   "letto": "non_leggibile",
-   "nota": "allegato su un portale che non consente la lettura automatica",
-   "prima_vista": "2026-11-16T12:31",
-   "iniziale": false,
-   "presente": true
   },
   {
    "id": "ae58d2e17222",
