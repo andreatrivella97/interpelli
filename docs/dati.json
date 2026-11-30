@@ -1,5 +1,5 @@
 {
- "generato": "2026-11-30T11:36",
+ "generato": "2026-11-30T11:55",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -527,12 +527,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
+   "stato": "da_controllare",
    "errori": [
-    "ConnectTimeout da www.icdeandrerho.edu.it"
+    "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-11-30T10:35",
-   "ultimo_controllo": "2026-11-30T11:36"
+   "ultimo_ok": "2026-11-30T11:55",
+   "ultimo_controllo": "2026-11-30T11:55"
   },
   {
    "id": "rho-grossi",
@@ -553,12 +553,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "ConnectionError da www.icgrossirho.edu.it"
-   ],
-   "ultimo_ok": "2026-11-30T10:35",
-   "ultimo_controllo": "2026-11-30T11:36"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-11-30T11:55",
+   "ultimo_controllo": "2026-11-30T11:55"
   },
   {
    "id": "rho-annafrank",
@@ -579,12 +577,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
+   "stato": "da_controllare",
    "errori": [
-    "ConnectTimeout da www.icsannafrankrho.edu.it"
+    "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-11-30T10:35",
-   "ultimo_controllo": "2026-11-30T11:36"
+   "ultimo_ok": "2026-11-30T11:55",
+   "ultimo_controllo": "2026-11-30T11:55"
   },
   {
    "id": "rho-franceschini",
@@ -699,8 +697,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-30T10:55",
-   "ultimo_controllo": "2026-11-30T10:55"
+   "ultimo_ok": "2026-11-30T11:55",
+   "ultimo_controllo": "2026-11-30T11:55"
   },
   {
    "id": "busto-deamicis",
@@ -721,12 +719,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta inattesa da icdeamicis.edu.it"
-   ],
-   "ultimo_ok": "2026-11-30T10:35",
-   "ultimo_controllo": "2026-11-30T11:36"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-11-30T11:55",
+   "ultimo_controllo": "2026-11-30T11:55"
   },
   {
    "id": "busto-galilei",
@@ -909,8 +905,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-30T10:55",
-   "ultimo_controllo": "2026-11-30T10:55"
+   "ultimo_ok": "2026-11-30T11:55",
+   "ultimo_controllo": "2026-11-30T11:55"
   },
   {
    "id": "gerenzano",
@@ -932,8 +928,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-11-30T10:55",
-   "ultimo_controllo": "2026-11-30T10:55"
+   "ultimo_ok": "2026-11-30T11:55",
+   "ultimo_controllo": "2026-11-30T11:55"
   },
   {
    "id": "saronno-militi",
@@ -1123,16 +1119,16 @@
    ],
    "posti": [
     {
+     "fine": "2027-06-30",
+     "fine_nota": null,
+     "inizio": null,
+     "intero": false,
      "ordini": [
       "primaria"
      ],
-     "tipo": "sostegno",
      "ore": 12,
-     "intero": false,
-     "inizio": null,
-     "fine": "2027-06-30",
-     "fine_nota": null,
-     "prova": "MANALI CONTRATTO EDEE sostegno primaria POSTO PART-TIME 12 02/12/2026 30/06/2027 INTERPELLA tutti i docenti forniti dell"
+     "prova": "MANALI CONTRATTO EDEE sostegno primaria POSTO PART-TIME 12 02/12/2026 30/06/2027 INTERPELLA tutti i docenti forniti dell",
+     "tipo": "sostegno"
     }
    ],
    "letto": "testo",
@@ -2018,84 +2014,6 @@
    "nota": null,
    "prima_vista": "2026-10-16T14:05",
    "iniziale": false,
-   "presente": true
-  },
-  {
-   "id": "6a92aa67fc4e",
-   "scuola": "rho-annafrank",
-   "titolo": "Interpello N.6 Primaria supplenza breve comune 2026 2027",
-   "url": "https://www.trasparenzascuole.it/Ajax/SD_UploadDownloadHandler.aspx?cid=7e57103f-c127-4a4b-8d9c-2097f0dbc1b4&folder=APD&storagefilename=c317caf1-b397-4514-bc9e-5a1541d5cbfe&sourcefilename=dGltYnJhdG9fZmlybWF0b19JbnRlcnBlbGxvX04uNl9QcmltYXJpYV9zdXBwbGVuemFfYnJldmVfY29tdW5lXzIwMjZfMjAyNy5wZGYucGFkZXMucGRm",
-   "pagina": "https://www.icsannafrankrho.edu.it/",
-   "candidatura": null,
-   "fonti": [
-    "pagina"
-   ],
-   "pubblicato": null,
-   "scadenza": null,
-   "scadenza_certa": null,
-   "scadenza_prova": null,
-   "chiuso": null,
-   "personale": "docente",
-   "ordini": [
-    "primaria"
-   ],
-   "posti": [
-    {
-     "fine": null,
-     "fine_nota": null,
-     "inizio": null,
-     "intero": false,
-     "ordini": [
-      "primaria"
-     ],
-     "ore": null,
-     "prova": "Interpello N.6 Primaria supplenza breve comune 2026 2027",
-     "tipo": "comune"
-    }
-   ],
-   "letto": "non_leggibile",
-   "nota": "allegato su un portale che non consente la lettura automatica",
-   "prima_vista": "2026-10-03T00:06",
-   "iniziale": true,
-   "presente": true
-  },
-  {
-   "id": "d4d836c4377c",
-   "scuola": "rho-deandre",
-   "titolo": "INTERPELLO N. 7 POSTI DI SOSTEGNO SULLA SCUOLA PRIMARIA FINO AL 30/06/27",
-   "url": "https://www.trasparenzascuole.it/Ajax/SD_UploadDownloadHandler.aspx?cid=5c83ec6d-c898-4ab2-8b53-1ed341b90599&folder=APD&storagefilename=cac412c5-c771-4599-aeed-f74020c705c1.pdf&sourcefilename=dGltYnJhdG9fSU5URVJQRUxMT19OLl83X1BPU1RJX0RJX1NPU1RFR05PX1NVTExBX1NDVU9MQV9QUklNQVJJQV9GSU5PX0FMXzMwXzA2XzI3LnBkZg%3d%3d",
-   "pagina": "https://www.icdeandrerho.edu.it/",
-   "candidatura": null,
-   "fonti": [
-    "pagina"
-   ],
-   "pubblicato": null,
-   "scadenza": null,
-   "scadenza_certa": null,
-   "scadenza_prova": null,
-   "chiuso": null,
-   "personale": "docente",
-   "ordini": [
-    "primaria"
-   ],
-   "posti": [
-    {
-     "fine": "2027-06-30",
-     "fine_nota": null,
-     "inizio": null,
-     "intero": false,
-     "ordini": [
-      "primaria"
-     ],
-     "ore": null,
-     "prova": "INTERPELLO N. 7 POSTI DI SOSTEGNO SULLA SCUOLA PRIMARIA FINO AL 30/06/27",
-     "tipo": "sostegno"
-    }
-   ],
-   "letto": "non_leggibile",
-   "nota": "allegato su un portale che non consente la lettura automatica",
-   "prima_vista": "2026-10-03T00:06",
-   "iniziale": true,
    "presente": true
   }
  ]
