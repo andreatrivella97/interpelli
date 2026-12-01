@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-01T15:49",
+ "generato": "2026-12-01T16:09",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -60,8 +60,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-01T15:10",
-   "ultimo_controllo": "2026-12-01T15:10"
+   "ultimo_ok": "2026-12-01T16:09",
+   "ultimo_controllo": "2026-12-01T16:09"
   },
   {
    "id": "canegrate",
@@ -84,8 +84,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-01T15:10",
-   "ultimo_controllo": "2026-12-01T15:10"
+   "ultimo_ok": "2026-12-01T16:09",
+   "ultimo_controllo": "2026-12-01T16:09"
   },
   {
    "id": "bustogarolfo",
@@ -155,8 +155,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-01T15:10",
-   "ultimo_controllo": "2026-12-01T15:10"
+   "ultimo_ok": "2026-12-01T16:09",
+   "ultimo_controllo": "2026-12-01T16:09"
   },
   {
    "id": "legnano-carducci",
@@ -203,8 +203,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-01T15:10",
-   "ultimo_controllo": "2026-12-01T15:10"
+   "ultimo_ok": "2026-12-01T16:09",
+   "ultimo_controllo": "2026-12-01T16:09"
   },
   {
    "id": "cerro",
@@ -275,8 +275,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-01T15:10",
-   "ultimo_controllo": "2026-12-01T15:10"
+   "ultimo_ok": "2026-12-01T16:09",
+   "ultimo_controllo": "2026-12-01T16:09"
   },
   {
    "id": "magnago",
@@ -529,8 +529,8 @@
    "errori": [
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-12-01T15:10",
-   "ultimo_controllo": "2026-12-01T15:10"
+   "ultimo_ok": "2026-12-01T16:09",
+   "ultimo_controllo": "2026-12-01T16:09"
   },
   {
    "id": "rho-grossi",
@@ -553,8 +553,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-01T15:10",
-   "ultimo_controllo": "2026-12-01T15:10"
+   "ultimo_ok": "2026-12-01T16:09",
+   "ultimo_controllo": "2026-12-01T16:09"
   },
   {
    "id": "rho-annafrank",
@@ -579,8 +579,8 @@
    "errori": [
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-12-01T15:10",
-   "ultimo_controllo": "2026-12-01T15:10"
+   "ultimo_ok": "2026-12-01T16:09",
+   "ultimo_controllo": "2026-12-01T16:09"
   },
   {
    "id": "rho-franceschini",
@@ -695,8 +695,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-01T15:10",
-   "ultimo_controllo": "2026-12-01T15:10"
+   "ultimo_ok": "2026-12-01T16:09",
+   "ultimo_controllo": "2026-12-01T16:09"
   },
   {
    "id": "busto-deamicis",
@@ -719,8 +719,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-01T15:10",
-   "ultimo_controllo": "2026-12-01T15:10"
+   "ultimo_ok": "2026-12-01T16:09",
+   "ultimo_controllo": "2026-12-01T16:09"
   },
   {
    "id": "busto-galilei",
@@ -903,8 +903,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-01T15:10",
-   "ultimo_controllo": "2026-12-01T15:10"
+   "ultimo_ok": "2026-12-01T16:09",
+   "ultimo_controllo": "2026-12-01T16:09"
   },
   {
    "id": "gerenzano",
@@ -926,8 +926,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-01T15:10",
-   "ultimo_controllo": "2026-12-01T15:10"
+   "ultimo_ok": "2026-12-01T16:09",
+   "ultimo_controllo": "2026-12-01T16:09"
   },
   {
    "id": "saronno-militi",
@@ -1117,16 +1117,16 @@
    ],
    "posti": [
     {
+     "fine": "2027-06-30",
+     "fine_nota": null,
+     "inizio": null,
+     "intero": false,
      "ordini": [
       "infanzia"
      ],
-     "tipo": "sostegno",
      "ore": 12,
-     "intero": false,
-     "inizio": null,
-     "fine": "2027-06-30",
-     "fine_nota": null,
-     "prova": "Interpello n. 8- n. 1 posto ADAA - posto SOSTEGNO infanzia 12.5 ore al 30.06"
+     "prova": "Interpello n. 8- n. 1 posto ADAA - posto SOSTEGNO infanzia 12.5 ore al 30.06",
+     "tipo": "sostegno"
     }
    ],
    "letto": "non_leggibile",
