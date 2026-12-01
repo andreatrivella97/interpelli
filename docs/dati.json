@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-01T11:47",
+ "generato": "2026-12-01T12:07",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -529,8 +529,8 @@
    "errori": [
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-12-01T11:07",
-   "ultimo_controllo": "2026-12-01T11:07"
+   "ultimo_ok": "2026-12-01T12:07",
+   "ultimo_controllo": "2026-12-01T12:07"
   },
   {
    "id": "rho-grossi",
@@ -553,8 +553,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-01T11:07",
-   "ultimo_controllo": "2026-12-01T11:07"
+   "ultimo_ok": "2026-12-01T12:07",
+   "ultimo_controllo": "2026-12-01T12:07"
   },
   {
    "id": "rho-annafrank",
@@ -579,8 +579,8 @@
    "errori": [
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-12-01T11:07",
-   "ultimo_controllo": "2026-12-01T11:07"
+   "ultimo_ok": "2026-12-01T12:07",
+   "ultimo_controllo": "2026-12-01T12:07"
   },
   {
    "id": "rho-franceschini",
@@ -695,8 +695,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-01T11:07",
-   "ultimo_controllo": "2026-12-01T11:07"
+   "ultimo_ok": "2026-12-01T12:07",
+   "ultimo_controllo": "2026-12-01T12:07"
   },
   {
    "id": "busto-deamicis",
@@ -719,8 +719,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-01T11:07",
-   "ultimo_controllo": "2026-12-01T11:07"
+   "ultimo_ok": "2026-12-01T12:07",
+   "ultimo_controllo": "2026-12-01T12:07"
   },
   {
    "id": "busto-galilei",
@@ -903,8 +903,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-01T11:07",
-   "ultimo_controllo": "2026-12-01T11:07"
+   "ultimo_ok": "2026-12-01T12:07",
+   "ultimo_controllo": "2026-12-01T12:07"
   },
   {
    "id": "gerenzano",
@@ -926,8 +926,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-01T11:07",
-   "ultimo_controllo": "2026-12-01T11:07"
+   "ultimo_ok": "2026-12-01T12:07",
+   "ultimo_controllo": "2026-12-01T12:07"
   },
   {
    "id": "saronno-militi",
@@ -1855,45 +1855,6 @@
    "letto": "testo",
    "nota": null,
    "prima_vista": "2026-11-23T13:17",
-   "iniziale": false,
-   "presente": false
-  },
-  {
-   "id": "8c5260e7df5e",
-   "scuola": "ossona",
-   "titolo": "INTERPELLO 14 - SCUOLA DELL'INFANZIA POSTO DI SOSTEGNO ADAA",
-   "url": "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCscOrw4TigJkbw5MBwqAJVw%3D%3D",
-   "pagina": "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCscOrw4TigJkbw5MBwqAJVw%3D%3D",
-   "candidatura": "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCscOrw4TigJkbw5MBwqAJVw%3D%3D",
-   "fonti": [
-    "axios"
-   ],
-   "pubblicato": "2026-11-23",
-   "scadenza": "2026-11-24T12:00",
-   "scadenza_certa": true,
-   "scadenza_prova": "termine indicato nell'elenco della scuola",
-   "chiuso": null,
-   "personale": "docente",
-   "ordini": [
-    "infanzia"
-   ],
-   "posti": [
-    {
-     "fine": "2026-11-27",
-     "fine_nota": null,
-     "inizio": "2026-11-24",
-     "intero": false,
-     "ordini": [
-      "infanzia"
-     ],
-     "ore": 25,
-     "prova": "di Ossona ADAA posto di 1 25 24/11/2026 27/11/2026 12.5h ICS Papa sostegno Giovanni XXII di Magenta",
-     "tipo": "sostegno"
-    }
-   ],
-   "letto": "testo",
-   "nota": null,
-   "prima_vista": "2026-11-23T14:20",
    "iniziale": false,
    "presente": false
   },
