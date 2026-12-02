@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-02T03:35",
+ "generato": "2026-12-02T03:55",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -35,8 +35,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T02:54",
-   "ultimo_controllo": "2026-12-02T02:54"
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "sanvittore",
@@ -58,12 +58,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "ConnectTimeout da www.icscarducci.edu.it"
-   ],
-   "ultimo_ok": "2026-12-02T02:34",
-   "ultimo_controllo": "2026-12-02T03:35"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "canegrate",
@@ -84,12 +82,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "ConnectTimeout da www.icscanegrate.edu.it"
-   ],
-   "ultimo_ok": "2026-12-02T02:34",
-   "ultimo_controllo": "2026-12-02T03:35"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "bustogarolfo",
@@ -108,8 +104,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T02:54",
-   "ultimo_controllo": "2026-12-02T02:54"
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "legnano-manzoni",
@@ -135,8 +131,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T02:54",
-   "ultimo_controllo": "2026-12-02T02:54"
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "legnano-bonvesin",
@@ -157,12 +153,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "ConnectTimeout da www.icsbonvesin.edu.it"
-   ],
-   "ultimo_ok": "2026-12-02T02:34",
-   "ultimo_controllo": "2026-12-02T03:35"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "legnano-carducci",
@@ -185,8 +179,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T02:54",
-   "ultimo_controllo": "2026-12-02T02:54"
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "legnano-salici",
@@ -207,12 +201,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "ConnectTimeout da www.icsviadeisalici.edu.it"
-   ],
-   "ultimo_ok": "2026-12-02T02:34",
-   "ultimo_controllo": "2026-12-02T03:35"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "cerro",
@@ -235,8 +227,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T02:54",
-   "ultimo_controllo": "2026-12-02T02:54"
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "rescaldina-manzoni",
@@ -259,8 +251,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T02:54",
-   "ultimo_controllo": "2026-12-02T02:54"
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "rescaldina-alighieri",
@@ -281,12 +273,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "ConnectTimeout da www.alighierirescaldina.edu.it"
-   ],
-   "ultimo_ok": "2026-12-02T02:34",
-   "ultimo_controllo": "2026-12-02T03:35"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "magnago",
@@ -309,8 +299,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T02:54",
-   "ultimo_controllo": "2026-12-02T02:54"
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "arconate",
@@ -330,8 +320,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T02:54",
-   "ultimo_controllo": "2026-12-02T02:54"
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "cuggiono",
@@ -375,8 +365,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T02:54",
-   "ultimo_controllo": "2026-12-02T02:54"
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "ossona",
@@ -400,8 +390,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T02:54",
-   "ultimo_controllo": "2026-12-02T02:54"
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "arluno",
@@ -424,8 +414,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T02:54",
-   "ultimo_controllo": "2026-12-02T02:54"
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "bareggio",
@@ -448,8 +438,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T02:54",
-   "ultimo_controllo": "2026-12-02T02:54"
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "pogliano",
@@ -469,8 +459,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T02:54",
-   "ultimo_controllo": "2026-12-02T02:54"
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "lainate-lamarmora",
@@ -489,8 +479,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T02:54",
-   "ultimo_controllo": "2026-12-02T02:54"
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "lainate-cairoli",
@@ -513,8 +503,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T02:54",
-   "ultimo_controllo": "2026-12-02T02:54"
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "rho-deandre",
@@ -637,8 +627,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T02:54",
-   "ultimo_controllo": "2026-12-02T02:54"
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "busto-bertacchi",
@@ -661,8 +651,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T02:54",
-   "ultimo_controllo": "2026-12-02T02:54"
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "busto-bossi",
@@ -681,8 +671,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T02:54",
-   "ultimo_controllo": "2026-12-02T02:54"
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "busto-crespi",
@@ -752,8 +742,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T02:54",
-   "ultimo_controllo": "2026-12-02T02:54"
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "busto-pertini",
@@ -776,8 +766,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T02:54",
-   "ultimo_controllo": "2026-12-02T02:54"
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "busto-tommaseo",
@@ -796,8 +786,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T02:54",
-   "ultimo_controllo": "2026-12-02T02:54"
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "castellanza",
@@ -820,8 +810,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T02:54",
-   "ultimo_controllo": "2026-12-02T02:54"
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "olgiate",
@@ -843,8 +833,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T02:54",
-   "ultimo_controllo": "2026-12-02T02:54"
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "gorlaminore",
@@ -868,8 +858,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T02:54",
-   "ultimo_controllo": "2026-12-02T02:54"
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "solbiate",
@@ -893,8 +883,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T02:54",
-   "ultimo_controllo": "2026-12-02T02:54"
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "fagnano",
@@ -956,8 +946,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T02:54",
-   "ultimo_controllo": "2026-12-02T02:54"
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "saronno-moro",
@@ -979,8 +969,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T02:54",
-   "ultimo_controllo": "2026-12-02T02:54"
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "saronno-davinci",
@@ -1003,8 +993,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T02:54",
-   "ultimo_controllo": "2026-12-02T02:54"
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   },
   {
    "id": "uboldo",
@@ -1023,8 +1013,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T02:54",
-   "ultimo_controllo": "2026-12-02T02:54"
+   "ultimo_ok": "2026-12-02T03:55",
+   "ultimo_controllo": "2026-12-02T03:55"
   }
  ],
  "avvisi": [
