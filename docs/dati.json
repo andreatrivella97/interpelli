@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-02T21:24",
+ "generato": "2026-12-02T21:44",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -340,8 +340,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T20:47",
-   "ultimo_controllo": "2026-12-02T20:47"
+   "ultimo_ok": "2026-12-02T21:44",
+   "ultimo_controllo": "2026-12-02T21:44"
   },
   {
    "id": "marcallo",
