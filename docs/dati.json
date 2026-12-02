@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-02T02:14",
+ "generato": "2026-12-02T02:34",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -60,8 +60,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T01:36",
-   "ultimo_controllo": "2026-12-02T01:36"
+   "ultimo_ok": "2026-12-02T02:34",
+   "ultimo_controllo": "2026-12-02T02:34"
   },
   {
    "id": "canegrate",
@@ -84,8 +84,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T01:36",
-   "ultimo_controllo": "2026-12-02T01:36"
+   "ultimo_ok": "2026-12-02T02:34",
+   "ultimo_controllo": "2026-12-02T02:34"
   },
   {
    "id": "bustogarolfo",
@@ -155,8 +155,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T01:36",
-   "ultimo_controllo": "2026-12-02T01:36"
+   "ultimo_ok": "2026-12-02T02:34",
+   "ultimo_controllo": "2026-12-02T02:34"
   },
   {
    "id": "legnano-carducci",
@@ -205,8 +205,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T01:36",
-   "ultimo_controllo": "2026-12-02T01:36"
+   "ultimo_ok": "2026-12-02T02:34",
+   "ultimo_controllo": "2026-12-02T02:34"
   },
   {
    "id": "cerro",
@@ -277,8 +277,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T01:36",
-   "ultimo_controllo": "2026-12-02T01:36"
+   "ultimo_ok": "2026-12-02T02:34",
+   "ultimo_controllo": "2026-12-02T02:34"
   },
   {
    "id": "magnago",
@@ -342,8 +342,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-02T01:36",
-   "ultimo_controllo": "2026-12-02T01:36"
+   "ultimo_ok": "2026-12-02T02:34",
+   "ultimo_controllo": "2026-12-02T02:34"
   },
   {
    "id": "marcallo",
