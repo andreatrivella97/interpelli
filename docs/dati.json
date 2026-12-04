@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-04T09:44",
+ "generato": "2026-12-04T10:03",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -340,8 +340,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-04T09:03",
-   "ultimo_controllo": "2026-12-04T09:03"
+   "ultimo_ok": "2026-12-04T10:03",
+   "ultimo_controllo": "2026-12-04T10:03"
   },
   {
    "id": "marcallo",
@@ -601,12 +601,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta 403 da www.icsfranceschini.edu.it"
-   ],
-   "ultimo_ok": "2026-12-04T08:43",
-   "ultimo_controllo": "2026-12-04T09:44"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-04T10:03",
+   "ultimo_controllo": "2026-12-04T10:03"
   },
   {
    "id": "milano-consolemarcello",
