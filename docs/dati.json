@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-06T03:42",
+ "generato": "2026-12-06T04:02",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -529,8 +529,8 @@
    "errori": [
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-12-06T03:02",
-   "ultimo_controllo": "2026-12-06T03:02"
+   "ultimo_ok": "2026-12-06T04:02",
+   "ultimo_controllo": "2026-12-06T04:02"
   },
   {
    "id": "rho-grossi",
@@ -553,8 +553,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-06T03:02",
-   "ultimo_controllo": "2026-12-06T03:02"
+   "ultimo_ok": "2026-12-06T04:02",
+   "ultimo_controllo": "2026-12-06T04:02"
   },
   {
    "id": "rho-annafrank",
@@ -579,8 +579,8 @@
    "errori": [
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-12-06T03:02",
-   "ultimo_controllo": "2026-12-06T03:02"
+   "ultimo_ok": "2026-12-06T04:02",
+   "ultimo_controllo": "2026-12-06T04:02"
   },
   {
    "id": "rho-franceschini",
@@ -695,8 +695,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-06T03:02",
-   "ultimo_controllo": "2026-12-06T03:02"
+   "ultimo_ok": "2026-12-06T04:02",
+   "ultimo_controllo": "2026-12-06T04:02"
   },
   {
    "id": "busto-deamicis",
@@ -719,8 +719,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-06T03:02",
-   "ultimo_controllo": "2026-12-06T03:02"
+   "ultimo_ok": "2026-12-06T04:02",
+   "ultimo_controllo": "2026-12-06T04:02"
   },
   {
    "id": "busto-galilei",
@@ -903,8 +903,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-06T03:02",
-   "ultimo_controllo": "2026-12-06T03:02"
+   "ultimo_ok": "2026-12-06T04:02",
+   "ultimo_controllo": "2026-12-06T04:02"
   },
   {
    "id": "gerenzano",
@@ -926,8 +926,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-06T03:02",
-   "ultimo_controllo": "2026-12-06T03:02"
+   "ultimo_ok": "2026-12-06T04:02",
+   "ultimo_controllo": "2026-12-06T04:02"
   },
   {
    "id": "saronno-militi",
