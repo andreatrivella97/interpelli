@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-07T01:51",
+ "generato": "2026-12-07T02:11",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -63,7 +63,7 @@
     "ConnectTimeout da www.icscarducci.edu.it"
    ],
    "ultimo_ok": "2026-12-07T00:51",
-   "ultimo_controllo": "2026-12-07T01:51"
+   "ultimo_controllo": "2026-12-07T02:11"
   },
   {
    "id": "canegrate",
@@ -89,7 +89,7 @@
     "ConnectTimeout da www.icscanegrate.edu.it"
    ],
    "ultimo_ok": "2026-12-07T00:51",
-   "ultimo_controllo": "2026-12-07T01:51"
+   "ultimo_controllo": "2026-12-07T02:11"
   },
   {
    "id": "bustogarolfo",
@@ -162,7 +162,7 @@
     "ConnectTimeout da www.icsbonvesin.edu.it"
    ],
    "ultimo_ok": "2026-12-07T00:51",
-   "ultimo_controllo": "2026-12-07T01:51"
+   "ultimo_controllo": "2026-12-07T02:11"
   },
   {
    "id": "legnano-carducci",
@@ -212,7 +212,7 @@
     "ConnectTimeout da www.icsviadeisalici.edu.it"
    ],
    "ultimo_ok": "2026-12-07T00:51",
-   "ultimo_controllo": "2026-12-07T01:51"
+   "ultimo_controllo": "2026-12-07T02:11"
   },
   {
    "id": "cerro",
@@ -286,7 +286,7 @@
     "ConnectTimeout da www.alighierirescaldina.edu.it"
    ],
    "ultimo_ok": "2026-12-07T00:51",
-   "ultimo_controllo": "2026-12-07T01:51"
+   "ultimo_controllo": "2026-12-07T02:11"
   },
   {
    "id": "magnago",
@@ -539,8 +539,8 @@
    "errori": [
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-12-07T01:11",
-   "ultimo_controllo": "2026-12-07T01:11"
+   "ultimo_ok": "2026-12-07T02:11",
+   "ultimo_controllo": "2026-12-07T02:11"
   },
   {
    "id": "rho-grossi",
@@ -563,8 +563,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-07T01:11",
-   "ultimo_controllo": "2026-12-07T01:11"
+   "ultimo_ok": "2026-12-07T02:11",
+   "ultimo_controllo": "2026-12-07T02:11"
   },
   {
    "id": "rho-annafrank",
@@ -589,8 +589,8 @@
    "errori": [
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-12-07T01:11",
-   "ultimo_controllo": "2026-12-07T01:11"
+   "ultimo_ok": "2026-12-07T02:11",
+   "ultimo_controllo": "2026-12-07T02:11"
   },
   {
    "id": "rho-franceschini",
@@ -705,8 +705,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-07T01:11",
-   "ultimo_controllo": "2026-12-07T01:11"
+   "ultimo_ok": "2026-12-07T02:11",
+   "ultimo_controllo": "2026-12-07T02:11"
   },
   {
    "id": "busto-deamicis",
@@ -729,8 +729,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-07T01:11",
-   "ultimo_controllo": "2026-12-07T01:11"
+   "ultimo_ok": "2026-12-07T02:11",
+   "ultimo_controllo": "2026-12-07T02:11"
   },
   {
    "id": "busto-galilei",
@@ -913,8 +913,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-07T01:11",
-   "ultimo_controllo": "2026-12-07T01:11"
+   "ultimo_ok": "2026-12-07T02:11",
+   "ultimo_controllo": "2026-12-07T02:11"
   },
   {
    "id": "gerenzano",
@@ -936,8 +936,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-07T01:11",
-   "ultimo_controllo": "2026-12-07T01:11"
+   "ultimo_ok": "2026-12-07T02:11",
+   "ultimo_controllo": "2026-12-07T02:11"
   },
   {
    "id": "saronno-militi",
