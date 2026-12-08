@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-08T23:48",
+ "generato": "2026-12-09T00:08",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -58,12 +58,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "ConnectTimeout da www.icscarducci.edu.it"
-   ],
-   "ultimo_ok": "2026-12-08T22:48",
-   "ultimo_controllo": "2026-12-08T23:48"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-09T00:08",
+   "ultimo_controllo": "2026-12-09T00:08"
   },
   {
    "id": "canegrate",
@@ -84,12 +82,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "ConnectTimeout da www.icscanegrate.edu.it"
-   ],
-   "ultimo_ok": "2026-12-08T22:48",
-   "ultimo_controllo": "2026-12-08T23:48"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-09T00:08",
+   "ultimo_controllo": "2026-12-09T00:08"
   },
   {
    "id": "bustogarolfo",
@@ -157,12 +153,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "ConnectTimeout da www.icsbonvesin.edu.it"
-   ],
-   "ultimo_ok": "2026-12-08T22:48",
-   "ultimo_controllo": "2026-12-08T23:48"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-09T00:08",
+   "ultimo_controllo": "2026-12-09T00:08"
   },
   {
    "id": "legnano-carducci",
@@ -207,12 +201,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "ConnectTimeout da www.icsviadeisalici.edu.it"
-   ],
-   "ultimo_ok": "2026-12-08T22:48",
-   "ultimo_controllo": "2026-12-08T23:48"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-09T00:08",
+   "ultimo_controllo": "2026-12-09T00:08"
   },
   {
    "id": "cerro",
@@ -281,12 +273,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "ConnectTimeout da www.alighierirescaldina.edu.it"
-   ],
-   "ultimo_ok": "2026-12-08T22:48",
-   "ultimo_controllo": "2026-12-08T23:48"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-09T00:08",
+   "ultimo_controllo": "2026-12-09T00:08"
   },
   {
    "id": "magnago",
@@ -1183,170 +1173,6 @@
    "prima_vista": "2026-11-27T09:43",
    "iniziale": false,
    "presente": false
-  },
-  {
-   "id": "9bfe6287971f",
-   "scuola": "solbiate",
-   "titolo": "Clicca per vedere il documento",
-   "url": "https://nuvola.madisoft.it/bacheca-digitale/3884/documento/VAIC84600P",
-   "pagina": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/VAIC84600P/1/IN_PUBBLICAZIONE/0/show",
-   "candidatura": null,
-   "fonti": [
-    "pagina"
-   ],
-   "pubblicato": "2026-11-24",
-   "scadenza": null,
-   "scadenza_certa": null,
-   "scadenza_prova": null,
-   "chiuso": null,
-   "personale": "docente",
-   "ordini": [
-    "infanzia"
-   ],
-   "posti": [
-    {
-     "fine": null,
-     "fine_nota": null,
-     "inizio": null,
-     "intero": false,
-     "ordini": [
-      "infanzia"
-     ],
-     "ore": null,
-     "prova": "Clicca per vedere il documento",
-     "tipo": null
-    }
-   ],
-   "letto": "pagina",
-   "nota": null,
-   "prima_vista": "2026-11-24T09:48",
-   "iniziale": false,
-   "presente": false
-  },
-  {
-   "id": "aef9b67957e6",
-   "scuola": "canegrate",
-   "titolo": "INTERPELLO N. 6 scuola primaria ADEE",
-   "url": "https://www.icscanegrate.edu.it/assets/files/069f9a41-3e27-4529-82de-1588c1ba332c/",
-   "pagina": "https://www.icscanegrate.edu.it/servizio/interpelli-2/",
-   "candidatura": null,
-   "fonti": [
-    "pagina"
-   ],
-   "pubblicato": "2026-11-24",
-   "scadenza": null,
-   "scadenza_certa": null,
-   "scadenza_prova": null,
-   "chiuso": null,
-   "personale": "docente",
-   "ordini": [
-    "primaria"
-   ],
-   "posti": [
-    {
-     "fine": "2027-06-30",
-     "fine_nota": null,
-     "inizio": "2026-11-27",
-     "intero": false,
-     "ordini": [
-      "primaria"
-     ],
-     "ore": 24,
-     "prova": "imento delle se- guenti supplenze: N. 1 posti di SOSTEGNO - ADEE - h. 24 ore settimanali dal 27 novembre 2026 fino al termine delle attività didattiche 30/06/2027 presso MIIEE844017 SCUOLA PRIMARIA\" del",
-     "tipo": "sostegno"
-    }
-   ],
-   "letto": "testo",
-   "nota": null,
-   "prima_vista": "2026-11-24T15:52",
-   "iniziale": false,
-   "presente": true
-  },
-  {
-   "id": "af1921f86f47",
-   "scuola": "busto-bossi",
-   "titolo": "Interpello supplenza breve scuola dell'infanzia posto comune - IC Bossi 25/11/26 - 27/04/2027",
-   "url": "https://web.spaggiari.eu/sdg2/Documenti/VAME0022/q3la4518gc",
-   "pagina": "https://www.icbossibusto.edu.it/albo-online",
-   "candidatura": null,
-   "fonti": [
-    "albo"
-   ],
-   "pubblicato": "2026-11-24",
-   "scadenza": null,
-   "scadenza_certa": null,
-   "scadenza_prova": null,
-   "chiuso": null,
-   "personale": "docente",
-   "ordini": [
-    "infanzia"
-   ],
-   "posti": [
-    {
-     "fine": "2026-11-25",
-     "fine_nota": null,
-     "inizio": null,
-     "intero": false,
-     "ordini": [
-      "infanzia"
-     ],
-     "ore": null,
-     "prova": "terpello supplenza breve scuola dell'infanzia posto comune - IC Bossi 25/11/26 - 27/04/2027",
-     "tipo": "comune"
-    },
-    {
-     "fine": "2027-04-27",
-     "fine_nota": null,
-     "inizio": null,
-     "intero": false,
-     "ordini": [
-      "infanzia"
-     ],
-     "ore": null,
-     "prova": "pplenza breve scuola dell'infanzia posto comune - IC Bossi 25/11/26 - 27/04/2027",
-     "tipo": "comune"
-    }
-   ],
-   "letto": "non_leggibile",
-   "nota": "allegato su un portale che non consente la lettura automatica",
-   "prima_vista": "2026-11-24T12:29",
-   "iniziale": false,
-   "presente": true
-  },
-  {
-   "id": "bd884f9c4f57",
-   "scuola": "bustogarolfo",
-   "titolo": "Regolamento interpelli",
-   "url": "https://icstarra.edu.it/sito-download-file/6848/all",
-   "pagina": "https://icstarra.edu.it/servizi/99-interpello",
-   "candidatura": null,
-   "fonti": [
-    "pagina"
-   ],
-   "pubblicato": null,
-   "scadenza": null,
-   "scadenza_certa": null,
-   "scadenza_prova": null,
-   "chiuso": null,
-   "personale": "docente",
-   "ordini": [],
-   "posti": [
-    {
-     "fine": null,
-     "fine_nota": null,
-     "inizio": null,
-     "intero": false,
-     "ordini": [],
-     "ore": null,
-     "prova": "Regolamento interpelli",
-     "tipo": null
-    }
-   ],
-   "letto": "testo",
-   "nota": null,
-   "prima_vista": "2026-11-24T10:28",
-   "iniziale": false,
-   "presente": true
   },
   {
    "id": "ae58d2e17222",
