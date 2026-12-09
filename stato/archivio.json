@@ -23475,16 +23475,14 @@
     "axios:93546600151": 0,
     "pagina:https://www.icsfranceschini.edu.it/interpelli/": 40
    },
-   "errori": [
-    "risposta 403 da www.icsfranceschini.edu.it"
-   ],
+   "errori": [],
    "fonti_viste": {
     "axios:93546600151": "2026-10-03T00:06",
     "pagina:https://www.icsfranceschini.edu.it/interpelli/": "2026-10-03T00:06"
    },
-   "stato": "parziale",
-   "ultimo_controllo": "2026-12-09T04:31",
-   "ultimo_ok": "2026-12-09T03:30"
+   "stato": "ok",
+   "ultimo_controllo": "2026-12-09T04:50",
+   "ultimo_ok": "2026-12-09T04:50"
   },
   "rho-grossi": {
    "conteggi": {
