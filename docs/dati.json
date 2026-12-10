@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-10T12:46",
+ "generato": "2026-12-10T13:06",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -603,8 +603,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-10T12:05",
-   "ultimo_controllo": "2026-12-10T12:05"
+   "ultimo_ok": "2026-12-10T13:06",
+   "ultimo_controllo": "2026-12-10T13:06"
   },
   {
    "id": "milano-consolemarcello",
@@ -1117,16 +1117,16 @@
    ],
    "posti": [
     {
+     "fine": "2026-12-15",
+     "fine_nota": null,
+     "inizio": null,
+     "intero": false,
      "ordini": [
       "infanzia"
      ],
-     "tipo": "comune",
      "ore": 25,
-     "intero": false,
-     "inizio": null,
-     "fine": "2026-12-15",
-     "fine_nota": null,
-     "prova": "istituto per gli insegnamenti: n. 1 posto COMUNE scuola dell'infanzia 25 ore settimanali fino al 15.12.2026 Questa Istituzione scolastica, ai sensi"
+     "prova": "istituto per gli insegnamenti: n. 1 posto COMUNE scuola dell'infanzia 25 ore settimanali fino al 15.12.2026 Questa Istituzione scolastica, ai sensi",
+     "tipo": "comune"
     }
    ],
    "letto": "testo",
