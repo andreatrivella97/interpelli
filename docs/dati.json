@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-10T11:45",
+ "generato": "2026-12-10T12:05",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -603,8 +603,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-10T11:05",
-   "ultimo_controllo": "2026-12-10T11:05"
+   "ultimo_ok": "2026-12-10T12:05",
+   "ultimo_controllo": "2026-12-10T12:05"
   },
   {
    "id": "milano-consolemarcello",
@@ -1118,17 +1118,17 @@
    ],
    "posti": [
     {
+     "fine": null,
+     "fine_nota": null,
+     "inizio": null,
+     "intero": false,
      "ordini": [
       "infanzia",
       "primaria"
      ],
-     "tipo": null,
      "ore": null,
-     "intero": false,
-     "inizio": null,
-     "fine": null,
-     "fine_nota": null,
-     "prova": "INTERPELLO PREVENTIVO SCUOLA INFANZIA E PRIMARIA SUPPLENZE BREVI FINO A 10 GG PER TUTTO L'ANNO"
+     "prova": "INTERPELLO PREVENTIVO SCUOLA INFANZIA E PRIMARIA SUPPLENZE BREVI FINO A 10 GG PER TUTTO L'ANNO",
+     "tipo": null
     }
    ],
    "letto": "ocr",
