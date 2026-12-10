@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-10T13:46",
+ "generato": "2026-12-10T14:07",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -601,10 +601,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "ok",
-   "errori": [],
+   "stato": "parziale",
+   "errori": [
+    "risposta 403 da www.icsfranceschini.edu.it"
+   ],
    "ultimo_ok": "2026-12-10T13:06",
-   "ultimo_controllo": "2026-12-10T13:06"
+   "ultimo_controllo": "2026-12-10T14:07"
   },
   {
    "id": "milano-consolemarcello",
@@ -1156,16 +1158,16 @@
    ],
    "posti": [
     {
+     "fine": "2026-12-22",
+     "fine_nota": null,
+     "inizio": null,
+     "intero": false,
      "ordini": [
       "primaria"
      ],
-     "tipo": "comune",
      "ore": null,
-     "intero": false,
-     "inizio": null,
-     "fine": "2026-12-22",
-     "fine_nota": null,
-     "prova": "Interpello Scuola Primaria posto comune supplenza breve dal 14 al 22.12 - IC Bossi"
+     "prova": "Interpello Scuola Primaria posto comune supplenza breve dal 14 al 22.12 - IC Bossi",
+     "tipo": "comune"
     }
    ],
    "letto": "non_leggibile",
@@ -1195,16 +1197,16 @@
    ],
    "posti": [
     {
+     "fine": "2026-12-22",
+     "fine_nota": null,
+     "inizio": null,
+     "intero": false,
      "ordini": [
       "primaria"
      ],
-     "tipo": "comune",
      "ore": 24,
-     "intero": false,
-     "inizio": null,
-     "fine": "2026-12-22",
-     "fine_nota": null,
-     "prova": "a di istituto per gli insegnamenti: n. 1 posto comune scuola primaria 24 ore settimanali al 22.12.2026; Questa Istituzione scolastica, ai sens"
+     "prova": "a di istituto per gli insegnamenti: n. 1 posto comune scuola primaria 24 ore settimanali al 22.12.2026; Questa Istituzione scolastica, ai sens",
+     "tipo": "comune"
     }
    ],
    "letto": "testo",
