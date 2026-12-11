@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-11T12:01",
+ "generato": "2026-12-11T12:22",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -60,8 +60,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T11:21",
-   "ultimo_controllo": "2026-12-11T11:21"
+   "ultimo_ok": "2026-12-11T12:22",
+   "ultimo_controllo": "2026-12-11T12:22"
   },
   {
    "id": "canegrate",
@@ -84,8 +84,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T11:21",
-   "ultimo_controllo": "2026-12-11T11:21"
+   "ultimo_ok": "2026-12-11T12:22",
+   "ultimo_controllo": "2026-12-11T12:22"
   },
   {
    "id": "bustogarolfo",
@@ -131,8 +131,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T11:21",
-   "ultimo_controllo": "2026-12-11T11:21"
+   "ultimo_ok": "2026-12-11T12:22",
+   "ultimo_controllo": "2026-12-11T12:22"
   },
   {
    "id": "legnano-bonvesin",
@@ -155,8 +155,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T11:21",
-   "ultimo_controllo": "2026-12-11T11:21"
+   "ultimo_ok": "2026-12-11T12:22",
+   "ultimo_controllo": "2026-12-11T12:22"
   },
   {
    "id": "legnano-carducci",
@@ -203,8 +203,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T11:21",
-   "ultimo_controllo": "2026-12-11T11:21"
+   "ultimo_ok": "2026-12-11T12:22",
+   "ultimo_controllo": "2026-12-11T12:22"
   },
   {
    "id": "cerro",
@@ -227,8 +227,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T11:21",
-   "ultimo_controllo": "2026-12-11T11:21"
+   "ultimo_ok": "2026-12-11T12:22",
+   "ultimo_controllo": "2026-12-11T12:22"
   },
   {
    "id": "rescaldina-manzoni",
@@ -251,8 +251,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T11:21",
-   "ultimo_controllo": "2026-12-11T11:21"
+   "ultimo_ok": "2026-12-11T12:22",
+   "ultimo_controllo": "2026-12-11T12:22"
   },
   {
    "id": "rescaldina-alighieri",
@@ -275,8 +275,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T11:21",
-   "ultimo_controllo": "2026-12-11T11:21"
+   "ultimo_ok": "2026-12-11T12:22",
+   "ultimo_controllo": "2026-12-11T12:22"
   },
   {
    "id": "magnago",
@@ -479,8 +479,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T11:21",
-   "ultimo_controllo": "2026-12-11T11:21"
+   "ultimo_ok": "2026-12-11T12:22",
+   "ultimo_controllo": "2026-12-11T12:22"
   },
   {
    "id": "lainate-cairoli",
@@ -553,8 +553,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T11:21",
-   "ultimo_controllo": "2026-12-11T11:21"
+   "ultimo_ok": "2026-12-11T12:22",
+   "ultimo_controllo": "2026-12-11T12:22"
   },
   {
    "id": "rho-annafrank",
@@ -651,8 +651,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T11:21",
-   "ultimo_controllo": "2026-12-11T11:21"
+   "ultimo_ok": "2026-12-11T12:22",
+   "ultimo_controllo": "2026-12-11T12:22"
   },
   {
    "id": "busto-bossi",
@@ -766,8 +766,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T11:21",
-   "ultimo_controllo": "2026-12-11T11:21"
+   "ultimo_ok": "2026-12-11T12:22",
+   "ultimo_controllo": "2026-12-11T12:22"
   },
   {
    "id": "busto-tommaseo",
@@ -810,8 +810,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T11:21",
-   "ultimo_controllo": "2026-12-11T11:21"
+   "ultimo_ok": "2026-12-11T12:22",
+   "ultimo_controllo": "2026-12-11T12:22"
   },
   {
    "id": "olgiate",
@@ -993,8 +993,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T11:21",
-   "ultimo_controllo": "2026-12-11T11:21"
+   "ultimo_ok": "2026-12-11T12:22",
+   "ultimo_controllo": "2026-12-11T12:22"
   },
   {
    "id": "uboldo",
