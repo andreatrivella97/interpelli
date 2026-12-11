@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-11T01:57",
+ "generato": "2026-12-11T02:17",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -60,8 +60,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T01:16",
-   "ultimo_controllo": "2026-12-11T01:16"
+   "ultimo_ok": "2026-12-11T02:17",
+   "ultimo_controllo": "2026-12-11T02:17"
   },
   {
    "id": "canegrate",
@@ -84,8 +84,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T01:16",
-   "ultimo_controllo": "2026-12-11T01:16"
+   "ultimo_ok": "2026-12-11T02:17",
+   "ultimo_controllo": "2026-12-11T02:17"
   },
   {
    "id": "bustogarolfo",
@@ -129,12 +129,10 @@
     "motivo": "pubblica gli interpelli in una sezione del portale Axios che non consente la lettura automatica"
    },
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta 525 da serviziweb.axioscloud.it"
-   ],
-   "ultimo_ok": "2026-12-11T00:56",
-   "ultimo_controllo": "2026-12-11T01:57"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-11T02:17",
+   "ultimo_controllo": "2026-12-11T02:17"
   },
   {
    "id": "legnano-bonvesin",
@@ -157,8 +155,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T01:16",
-   "ultimo_controllo": "2026-12-11T01:16"
+   "ultimo_ok": "2026-12-11T02:17",
+   "ultimo_controllo": "2026-12-11T02:17"
   },
   {
    "id": "legnano-carducci",
@@ -205,8 +203,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T01:16",
-   "ultimo_controllo": "2026-12-11T01:16"
+   "ultimo_ok": "2026-12-11T02:17",
+   "ultimo_controllo": "2026-12-11T02:17"
   },
   {
    "id": "cerro",
@@ -227,12 +225,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta 525 da serviziweb.axioscloud.it"
-   ],
-   "ultimo_ok": "2026-12-11T00:56",
-   "ultimo_controllo": "2026-12-11T01:57"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-11T02:17",
+   "ultimo_controllo": "2026-12-11T02:17"
   },
   {
    "id": "rescaldina-manzoni",
@@ -253,12 +249,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta 525 da serviziweb.axioscloud.it"
-   ],
-   "ultimo_ok": "2026-12-11T00:56",
-   "ultimo_controllo": "2026-12-11T01:57"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-11T02:17",
+   "ultimo_controllo": "2026-12-11T02:17"
   },
   {
    "id": "rescaldina-alighieri",
@@ -281,8 +275,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T01:16",
-   "ultimo_controllo": "2026-12-11T01:16"
+   "ultimo_ok": "2026-12-11T02:17",
+   "ultimo_controllo": "2026-12-11T02:17"
   },
   {
    "id": "magnago",
@@ -483,12 +477,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "errore",
-   "errori": [
-    "risposta 525 da serviziweb.axioscloud.it"
-   ],
-   "ultimo_ok": "2026-12-11T00:56",
-   "ultimo_controllo": "2026-12-11T01:57"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-11T02:17",
+   "ultimo_controllo": "2026-12-11T02:17"
   },
   {
    "id": "lainate-cairoli",
@@ -559,12 +551,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta 525 da serviziweb.axioscloud.it"
-   ],
-   "ultimo_ok": "2026-12-11T00:56",
-   "ultimo_controllo": "2026-12-11T01:57"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-11T02:17",
+   "ultimo_controllo": "2026-12-11T02:17"
   },
   {
    "id": "rho-annafrank",
@@ -729,8 +719,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T01:16",
-   "ultimo_controllo": "2026-12-11T01:16"
+   "ultimo_ok": "2026-12-11T02:17",
+   "ultimo_controllo": "2026-12-11T02:17"
   },
   {
    "id": "busto-galilei",
@@ -774,12 +764,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta 525 da serviziweb.axioscloud.it"
-   ],
-   "ultimo_ok": "2026-12-11T00:56",
-   "ultimo_controllo": "2026-12-11T01:57"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-11T02:17",
+   "ultimo_controllo": "2026-12-11T02:17"
   },
   {
    "id": "busto-tommaseo",
@@ -820,12 +808,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta 525 da serviziweb.axioscloud.it"
-   ],
-   "ultimo_ok": "2026-12-11T00:56",
-   "ultimo_controllo": "2026-12-11T01:57"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-11T02:17",
+   "ultimo_controllo": "2026-12-11T02:17"
   },
   {
    "id": "olgiate",
@@ -1005,13 +991,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "errore",
+   "stato": "parziale",
    "errori": [
-    "risposta 525 da serviziweb.axioscloud.it",
     "ConnectTimeout da www.istitutocomprensivodavinci.edu.it"
    ],
    "ultimo_ok": "2026-12-10T23:56",
-   "ultimo_controllo": "2026-12-11T01:57"
+   "ultimo_controllo": "2026-12-11T02:17"
   },
   {
    "id": "uboldo",
