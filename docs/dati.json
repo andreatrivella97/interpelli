@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-11T20:05",
+ "generato": "2026-12-11T20:25",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -131,8 +131,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T19:24",
-   "ultimo_controllo": "2026-12-11T19:24"
+   "ultimo_ok": "2026-12-11T20:25",
+   "ultimo_controllo": "2026-12-11T20:25"
   },
   {
    "id": "legnano-bonvesin",
@@ -229,8 +229,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T19:24",
-   "ultimo_controllo": "2026-12-11T19:24"
+   "ultimo_ok": "2026-12-11T20:25",
+   "ultimo_controllo": "2026-12-11T20:25"
   },
   {
    "id": "rescaldina-manzoni",
@@ -253,8 +253,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T19:24",
-   "ultimo_controllo": "2026-12-11T19:24"
+   "ultimo_ok": "2026-12-11T20:25",
+   "ultimo_controllo": "2026-12-11T20:25"
   },
   {
    "id": "rescaldina-alighieri",
@@ -481,8 +481,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T19:24",
-   "ultimo_controllo": "2026-12-11T19:24"
+   "ultimo_ok": "2026-12-11T20:25",
+   "ultimo_controllo": "2026-12-11T20:25"
   },
   {
    "id": "lainate-cairoli",
@@ -555,8 +555,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T19:24",
-   "ultimo_controllo": "2026-12-11T19:24"
+   "ultimo_ok": "2026-12-11T20:25",
+   "ultimo_controllo": "2026-12-11T20:25"
   },
   {
    "id": "rho-annafrank",
@@ -653,8 +653,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T19:24",
-   "ultimo_controllo": "2026-12-11T19:24"
+   "ultimo_ok": "2026-12-11T20:25",
+   "ultimo_controllo": "2026-12-11T20:25"
   },
   {
    "id": "busto-bossi",
@@ -719,12 +719,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta inattesa da icdeamicis.edu.it"
-   ],
-   "ultimo_ok": "2026-12-11T19:04",
-   "ultimo_controllo": "2026-12-11T20:05"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-11T20:25",
+   "ultimo_controllo": "2026-12-11T20:25"
   },
   {
    "id": "busto-galilei",
@@ -770,8 +768,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T19:24",
-   "ultimo_controllo": "2026-12-11T19:24"
+   "ultimo_ok": "2026-12-11T20:25",
+   "ultimo_controllo": "2026-12-11T20:25"
   },
   {
    "id": "busto-tommaseo",
@@ -814,8 +812,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T19:24",
-   "ultimo_controllo": "2026-12-11T19:24"
+   "ultimo_ok": "2026-12-11T20:25",
+   "ultimo_controllo": "2026-12-11T20:25"
   },
   {
    "id": "olgiate",
@@ -997,8 +995,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T19:24",
-   "ultimo_controllo": "2026-12-11T19:24"
+   "ultimo_ok": "2026-12-11T20:25",
+   "ultimo_controllo": "2026-12-11T20:25"
   },
   {
    "id": "uboldo",
