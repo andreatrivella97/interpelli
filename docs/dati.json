@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-11T02:57",
+ "generato": "2026-12-11T03:17",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -58,10 +58,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "ok",
-   "errori": [],
+   "stato": "parziale",
+   "errori": [
+    "ConnectTimeout da www.icscarducci.edu.it"
+   ],
    "ultimo_ok": "2026-12-11T02:17",
-   "ultimo_controllo": "2026-12-11T02:17"
+   "ultimo_controllo": "2026-12-11T03:17"
   },
   {
    "id": "canegrate",
@@ -82,10 +84,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "ok",
-   "errori": [],
+   "stato": "parziale",
+   "errori": [
+    "ConnectTimeout da www.icscanegrate.edu.it"
+   ],
    "ultimo_ok": "2026-12-11T02:17",
-   "ultimo_controllo": "2026-12-11T02:17"
+   "ultimo_controllo": "2026-12-11T03:17"
   },
   {
    "id": "bustogarolfo",
@@ -131,8 +135,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T02:17",
-   "ultimo_controllo": "2026-12-11T02:17"
+   "ultimo_ok": "2026-12-11T03:17",
+   "ultimo_controllo": "2026-12-11T03:17"
   },
   {
    "id": "legnano-bonvesin",
@@ -153,10 +157,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "ok",
-   "errori": [],
+   "stato": "parziale",
+   "errori": [
+    "ConnectTimeout da www.icsbonvesin.edu.it"
+   ],
    "ultimo_ok": "2026-12-11T02:17",
-   "ultimo_controllo": "2026-12-11T02:17"
+   "ultimo_controllo": "2026-12-11T03:17"
   },
   {
    "id": "legnano-carducci",
@@ -201,10 +207,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "ok",
-   "errori": [],
+   "stato": "parziale",
+   "errori": [
+    "ConnectTimeout da www.icsviadeisalici.edu.it"
+   ],
    "ultimo_ok": "2026-12-11T02:17",
-   "ultimo_controllo": "2026-12-11T02:17"
+   "ultimo_controllo": "2026-12-11T03:17"
   },
   {
    "id": "cerro",
@@ -227,8 +235,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T02:17",
-   "ultimo_controllo": "2026-12-11T02:17"
+   "ultimo_ok": "2026-12-11T03:17",
+   "ultimo_controllo": "2026-12-11T03:17"
   },
   {
    "id": "rescaldina-manzoni",
@@ -251,8 +259,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T02:17",
-   "ultimo_controllo": "2026-12-11T02:17"
+   "ultimo_ok": "2026-12-11T03:17",
+   "ultimo_controllo": "2026-12-11T03:17"
   },
   {
    "id": "rescaldina-alighieri",
@@ -273,10 +281,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "ok",
-   "errori": [],
+   "stato": "parziale",
+   "errori": [
+    "ConnectTimeout da www.alighierirescaldina.edu.it"
+   ],
    "ultimo_ok": "2026-12-11T02:17",
-   "ultimo_controllo": "2026-12-11T02:17"
+   "ultimo_controllo": "2026-12-11T03:17"
   },
   {
    "id": "magnago",
@@ -479,8 +489,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T02:17",
-   "ultimo_controllo": "2026-12-11T02:17"
+   "ultimo_ok": "2026-12-11T03:17",
+   "ultimo_controllo": "2026-12-11T03:17"
   },
   {
    "id": "lainate-cairoli",
@@ -553,8 +563,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T02:17",
-   "ultimo_controllo": "2026-12-11T02:17"
+   "ultimo_ok": "2026-12-11T03:17",
+   "ultimo_controllo": "2026-12-11T03:17"
   },
   {
    "id": "rho-annafrank",
@@ -719,8 +729,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T02:17",
-   "ultimo_controllo": "2026-12-11T02:17"
+   "ultimo_ok": "2026-12-11T03:17",
+   "ultimo_controllo": "2026-12-11T03:17"
   },
   {
    "id": "busto-galilei",
@@ -766,8 +776,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T02:17",
-   "ultimo_controllo": "2026-12-11T02:17"
+   "ultimo_ok": "2026-12-11T03:17",
+   "ultimo_controllo": "2026-12-11T03:17"
   },
   {
    "id": "busto-tommaseo",
@@ -810,8 +820,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T02:17",
-   "ultimo_controllo": "2026-12-11T02:17"
+   "ultimo_ok": "2026-12-11T03:17",
+   "ultimo_controllo": "2026-12-11T03:17"
   },
   {
    "id": "olgiate",
@@ -996,7 +1006,7 @@
     "ConnectTimeout da www.istitutocomprensivodavinci.edu.it"
    ],
    "ultimo_ok": "2026-12-10T23:56",
-   "ultimo_controllo": "2026-12-11T02:57"
+   "ultimo_controllo": "2026-12-11T03:17"
   },
   {
    "id": "uboldo",
