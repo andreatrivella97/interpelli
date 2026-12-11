@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-11T03:17",
+ "generato": "2026-12-11T03:37",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -58,12 +58,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "ConnectTimeout da www.icscarducci.edu.it"
-   ],
-   "ultimo_ok": "2026-12-11T02:17",
-   "ultimo_controllo": "2026-12-11T03:17"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-11T03:37",
+   "ultimo_controllo": "2026-12-11T03:37"
   },
   {
    "id": "canegrate",
@@ -84,12 +82,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "ConnectTimeout da www.icscanegrate.edu.it"
-   ],
-   "ultimo_ok": "2026-12-11T02:17",
-   "ultimo_controllo": "2026-12-11T03:17"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-11T03:37",
+   "ultimo_controllo": "2026-12-11T03:37"
   },
   {
    "id": "bustogarolfo",
@@ -157,12 +153,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "ConnectTimeout da www.icsbonvesin.edu.it"
-   ],
-   "ultimo_ok": "2026-12-11T02:17",
-   "ultimo_controllo": "2026-12-11T03:17"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-11T03:37",
+   "ultimo_controllo": "2026-12-11T03:37"
   },
   {
    "id": "legnano-carducci",
@@ -207,12 +201,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "ConnectTimeout da www.icsviadeisalici.edu.it"
-   ],
-   "ultimo_ok": "2026-12-11T02:17",
-   "ultimo_controllo": "2026-12-11T03:17"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-11T03:37",
+   "ultimo_controllo": "2026-12-11T03:37"
   },
   {
    "id": "cerro",
@@ -281,12 +273,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "ConnectTimeout da www.alighierirescaldina.edu.it"
-   ],
-   "ultimo_ok": "2026-12-11T02:17",
-   "ultimo_controllo": "2026-12-11T03:17"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-11T03:37",
+   "ultimo_controllo": "2026-12-11T03:37"
   },
   {
    "id": "magnago",
@@ -613,8 +603,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-11T02:37",
-   "ultimo_controllo": "2026-12-11T02:37"
+   "ultimo_ok": "2026-12-11T03:37",
+   "ultimo_controllo": "2026-12-11T03:37"
   },
   {
    "id": "milano-consolemarcello",
@@ -1006,7 +996,7 @@
     "ConnectTimeout da www.istitutocomprensivodavinci.edu.it"
    ],
    "ultimo_ok": "2026-12-10T23:56",
-   "ultimo_controllo": "2026-12-11T03:17"
+   "ultimo_controllo": "2026-12-11T03:37"
   },
   {
    "id": "uboldo",
