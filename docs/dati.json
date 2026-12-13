@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-13T09:42",
+ "generato": "2026-12-13T10:02",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -603,8 +603,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-13T09:01",
-   "ultimo_controllo": "2026-12-13T09:01"
+   "ultimo_ok": "2026-12-13T10:02",
+   "ultimo_controllo": "2026-12-13T10:02"
   },
   {
    "id": "milano-consolemarcello",
@@ -719,8 +719,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-13T09:01",
-   "ultimo_controllo": "2026-12-13T09:01"
+   "ultimo_ok": "2026-12-13T10:02",
+   "ultimo_controllo": "2026-12-13T10:02"
   },
   {
    "id": "busto-galilei",
