@@ -7687,7 +7687,7 @@
      "tipo": "sostegno"
     }
    ],
-   "presente": true,
+   "presente": false,
    "prima_vista": "2026-10-03T00:06",
    "provati": [
     "icpertinibusto.edu.it/documento/interpello-per-selezione-personale-ai-sensi-dell-om-88-2024-2"
@@ -9189,7 +9189,7 @@
      "tipo": null
     }
    ],
-   "presente": true,
+   "presente": false,
    "prima_vista": "2026-10-03T00:06",
    "provati": [
     "icpertinibusto.edu.it/documento/interpello-per-selezione-personale-3"
@@ -16362,7 +16362,7 @@
      "tipo": null
     }
    ],
-   "presente": true,
+   "presente": false,
    "prima_vista": "2026-10-03T00:06",
    "provati": [
     "icpertinibusto.edu.it/documento/interpello-per-reclutamento-di-un-docente-scuola-secondaria-di-primo-grado"
@@ -19286,7 +19286,7 @@
      "tipo": null
     }
    ],
-   "presente": true,
+   "presente": false,
    "prima_vista": "2026-10-03T00:06",
    "provati": [
     "icpertinibusto.edu.it/documento/interpello-per-selezione-personale"
@@ -20037,7 +20037,7 @@
      "tipo": "comune"
     }
    ],
-   "presente": true,
+   "presente": false,
    "prima_vista": "2026-10-03T00:06",
    "provati": [
     "icpertinibusto.edu.it/documento/interpello-per-supplenze-a-s-2024-25-posto-comune-aaaa-scuola-infanzia"
@@ -22162,7 +22162,7 @@
      "tipo": "comune"
     }
    ],
-   "presente": true,
+   "presente": false,
    "prima_vista": "2026-10-03T00:06",
    "provati": [
     "icpertinibusto.edu.it/documento/interpello-per-selezione-personale-2"
@@ -23427,16 +23427,14 @@
     "axios:81014010128": 0,
     "pagina:https://icpertinibusto.edu.it/argomento/interpello/": 10
    },
-   "errori": [
-    "ReadTimeout da icpertinibusto.edu.it"
-   ],
+   "errori": [],
    "fonti_viste": {
     "axios:81014010128": "2026-10-03T00:06",
     "pagina:https://icpertinibusto.edu.it/argomento/interpello/": "2026-10-03T00:06"
    },
-   "stato": "parziale",
-   "ultimo_controllo": "2026-12-13T17:45",
-   "ultimo_ok": "2026-12-13T16:45"
+   "stato": "ok",
+   "ultimo_controllo": "2026-12-13T18:05",
+   "ultimo_ok": "2026-12-13T18:05"
   },
   "busto-tommaseo": {
    "conteggi": {
@@ -23473,8 +23471,8 @@
     "pagina:https://www.icscanegrate.edu.it/servizio/interpelli-2/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-13T17:05",
-   "ultimo_ok": "2026-12-13T17:05"
+   "ultimo_controllo": "2026-12-13T18:05",
+   "ultimo_ok": "2026-12-13T18:05"
   },
   "castellanza": {
    "conteggi": {
@@ -23591,8 +23589,8 @@
     "pagina:https://www.icsbonvesin.edu.it/pagine/interpelli-docenti/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-13T17:05",
-   "ultimo_ok": "2026-12-13T17:05"
+   "ultimo_controllo": "2026-12-13T18:05",
+   "ultimo_ok": "2026-12-13T18:05"
   },
   "legnano-carducci": {
    "conteggi": {
@@ -23635,8 +23633,8 @@
     "pagina:https://www.icsviadeisalici.edu.it/pagine/interpelli-ricerca-docenti/117/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-13T17:05",
-   "ultimo_ok": "2026-12-13T17:05"
+   "ultimo_controllo": "2026-12-13T18:05",
+   "ultimo_ok": "2026-12-13T18:05"
   },
   "magnago": {
    "conteggi": {
@@ -23729,8 +23727,8 @@
     "pagina:https://www.alighierirescaldina.edu.it/documenti/interpelli-51/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-13T17:05",
-   "ultimo_ok": "2026-12-13T17:05"
+   "ultimo_controllo": "2026-12-13T18:05",
+   "ultimo_ok": "2026-12-13T18:05"
   },
   "rescaldina-manzoni": {
    "conteggi": {
@@ -23817,8 +23815,8 @@
     "pagina:https://www.icscarducci.edu.it/notizie/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-13T17:05",
-   "ultimo_ok": "2026-12-13T17:05"
+   "ultimo_controllo": "2026-12-13T18:05",
+   "ultimo_ok": "2026-12-13T18:05"
   },
   "saronno-davinci": {
    "conteggi": {
