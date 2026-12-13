@@ -7687,7 +7687,7 @@
      "tipo": "sostegno"
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-10-03T00:06",
    "provati": [
     "icpertinibusto.edu.it/documento/interpello-per-selezione-personale-ai-sensi-dell-om-88-2024-2"
@@ -9189,7 +9189,7 @@
      "tipo": null
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-10-03T00:06",
    "provati": [
     "icpertinibusto.edu.it/documento/interpello-per-selezione-personale-3"
@@ -16362,7 +16362,7 @@
      "tipo": null
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-10-03T00:06",
    "provati": [
     "icpertinibusto.edu.it/documento/interpello-per-reclutamento-di-un-docente-scuola-secondaria-di-primo-grado"
@@ -19286,7 +19286,7 @@
      "tipo": null
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-10-03T00:06",
    "provati": [
     "icpertinibusto.edu.it/documento/interpello-per-selezione-personale"
@@ -20037,7 +20037,7 @@
      "tipo": "comune"
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-10-03T00:06",
    "provati": [
     "icpertinibusto.edu.it/documento/interpello-per-supplenze-a-s-2024-25-posto-comune-aaaa-scuola-infanzia"
@@ -22162,7 +22162,7 @@
      "tipo": "comune"
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-10-03T00:06",
    "provati": [
     "icpertinibusto.edu.it/documento/interpello-per-selezione-personale-2"
@@ -23367,8 +23367,8 @@
     "pagina:https://www.istitutobertacchi.edu.it/pagine/interpelli-per-supplenze--as-20262027": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-13T16:45",
-   "ultimo_ok": "2026-12-13T16:45"
+   "ultimo_controllo": "2026-12-13T17:45",
+   "ultimo_ok": "2026-12-13T17:45"
   },
   "busto-bossi": {
    "conteggi": {
@@ -23407,8 +23407,8 @@
     "wp:": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-13T16:45",
-   "ultimo_ok": "2026-12-13T16:45"
+   "ultimo_controllo": "2026-12-13T17:45",
+   "ultimo_ok": "2026-12-13T17:45"
   },
   "busto-galilei": {
    "conteggi": {
@@ -23427,13 +23427,15 @@
     "axios:81014010128": 0,
     "pagina:https://icpertinibusto.edu.it/argomento/interpello/": 10
    },
-   "errori": [],
+   "errori": [
+    "ReadTimeout da icpertinibusto.edu.it"
+   ],
    "fonti_viste": {
     "axios:81014010128": "2026-10-03T00:06",
     "pagina:https://icpertinibusto.edu.it/argomento/interpello/": "2026-10-03T00:06"
    },
-   "stato": "ok",
-   "ultimo_controllo": "2026-12-13T16:45",
+   "stato": "parziale",
+   "ultimo_controllo": "2026-12-13T17:45",
    "ultimo_ok": "2026-12-13T16:45"
   },
   "busto-tommaseo": {
@@ -23485,8 +23487,8 @@
     "pagina:https://istitutocomprensivocastellanza.edu.it/servizi/135-interpelli": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-13T16:45",
-   "ultimo_ok": "2026-12-13T16:45"
+   "ultimo_controllo": "2026-12-13T17:45",
+   "ultimo_ok": "2026-12-13T17:45"
   },
   "cerro": {
    "conteggi": {
@@ -23499,8 +23501,8 @@
     "pagina:https://www.scuoledicerro.edu.it/pagine/interpelli-1": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-13T16:45",
-   "ultimo_ok": "2026-12-13T16:45"
+   "ultimo_controllo": "2026-12-13T17:45",
+   "ultimo_ok": "2026-12-13T17:45"
   },
   "cuggiono": {
    "conteggi": {
@@ -23575,8 +23577,8 @@
     "axios:93528430155": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-13T16:45",
-   "ultimo_ok": "2026-12-13T16:45"
+   "ultimo_controllo": "2026-12-13T17:45",
+   "ultimo_ok": "2026-12-13T17:45"
   },
   "legnano-bonvesin": {
    "conteggi": {
@@ -23619,8 +23621,8 @@
     "pagina:https://icsmanzonilegnano.edu.it/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-13T16:45",
-   "ultimo_ok": "2026-12-13T16:45"
+   "ultimo_controllo": "2026-12-13T17:45",
+   "ultimo_ok": "2026-12-13T17:45"
   },
   "legnano-salici": {
    "conteggi": {
@@ -23741,8 +23743,8 @@
     "pagina:https://www.manzonirescalda.edu.it/interpello/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-13T16:45",
-   "ultimo_ok": "2026-12-13T16:45"
+   "ultimo_controllo": "2026-12-13T17:45",
+   "ultimo_ok": "2026-12-13T17:45"
   },
   "rho-annafrank": {
    "conteggi": {
@@ -23829,8 +23831,8 @@
     "pagina:https://www.istitutocomprensivodavinci.edu.it/wp/graduatorie/interpelli/interpelli-a-s-2026-2027/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-13T16:45",
-   "ultimo_ok": "2026-12-13T16:45"
+   "ultimo_controllo": "2026-12-13T17:45",
+   "ultimo_ok": "2026-12-13T17:45"
   },
   "saronno-militi": {
    "conteggi": {
