@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-14T10:52",
+ "generato": "2026-12-14T11:13",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -766,8 +766,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-14T10:12",
-   "ultimo_controllo": "2026-12-14T10:12"
+   "ultimo_ok": "2026-12-14T11:13",
+   "ultimo_controllo": "2026-12-14T11:13"
   },
   {
    "id": "busto-tommaseo",
@@ -1117,28 +1117,28 @@
    ],
    "posti": [
     {
-     "ordini": [
-      "primaria"
-     ],
-     "tipo": "comune",
-     "ore": 24,
-     "intero": false,
-     "inizio": null,
      "fine": "2026-12-22",
      "fine_nota": null,
-     "prova": "aventi le seguenti caratteristiche: N. 1 posto comune scuola primaria 24 ore settimanali EEEE fino al 22/12/2026; N. 1 posto di sostegno scuola primaria"
-    },
-    {
+     "inizio": null,
+     "intero": false,
      "ordini": [
       "primaria"
      ],
-     "tipo": "sostegno",
      "ore": 24,
-     "intero": false,
-     "inizio": null,
+     "prova": "aventi le seguenti caratteristiche: N. 1 posto comune scuola primaria 24 ore settimanali EEEE fino al 22/12/2026; N. 1 posto di sostegno scuola primaria",
+     "tipo": "comune"
+    },
+    {
      "fine": "2026-12-18",
      "fine_nota": null,
-     "prova": "anali EEEE fino al 22/12/2026; N. 1 posto di sostegno scuola primaria 24 ore settimanali ADEE presumibilmente fino al 18/12/2026; Tutti gli interessati sono tenuti a pr"
+     "inizio": null,
+     "intero": false,
+     "ordini": [
+      "primaria"
+     ],
+     "ore": 24,
+     "prova": "anali EEEE fino al 22/12/2026; N. 1 posto di sostegno scuola primaria 24 ore settimanali ADEE presumibilmente fino al 18/12/2026; Tutti gli interessati sono tenuti a pr",
+     "tipo": "sostegno"
     }
    ],
    "letto": "testo",
