@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-14T12:33",
+ "generato": "2026-12-14T12:53",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -60,8 +60,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-14T11:53",
-   "ultimo_controllo": "2026-12-14T11:53"
+   "ultimo_ok": "2026-12-14T12:53",
+   "ultimo_controllo": "2026-12-14T12:53"
   },
   {
    "id": "canegrate",
@@ -84,8 +84,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-14T11:53",
-   "ultimo_controllo": "2026-12-14T11:53"
+   "ultimo_ok": "2026-12-14T12:53",
+   "ultimo_controllo": "2026-12-14T12:53"
   },
   {
    "id": "bustogarolfo",
@@ -131,8 +131,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-14T11:53",
-   "ultimo_controllo": "2026-12-14T11:53"
+   "ultimo_ok": "2026-12-14T12:53",
+   "ultimo_controllo": "2026-12-14T12:53"
   },
   {
    "id": "legnano-bonvesin",
@@ -155,8 +155,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-14T11:53",
-   "ultimo_controllo": "2026-12-14T11:53"
+   "ultimo_ok": "2026-12-14T12:53",
+   "ultimo_controllo": "2026-12-14T12:53"
   },
   {
    "id": "legnano-carducci",
@@ -203,8 +203,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-14T11:53",
-   "ultimo_controllo": "2026-12-14T11:53"
+   "ultimo_ok": "2026-12-14T12:53",
+   "ultimo_controllo": "2026-12-14T12:53"
   },
   {
    "id": "cerro",
@@ -227,8 +227,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-14T11:53",
-   "ultimo_controllo": "2026-12-14T11:53"
+   "ultimo_ok": "2026-12-14T12:53",
+   "ultimo_controllo": "2026-12-14T12:53"
   },
   {
    "id": "rescaldina-manzoni",
@@ -251,8 +251,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-14T11:53",
-   "ultimo_controllo": "2026-12-14T11:53"
+   "ultimo_ok": "2026-12-14T12:53",
+   "ultimo_controllo": "2026-12-14T12:53"
   },
   {
    "id": "rescaldina-alighieri",
@@ -275,8 +275,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-14T11:53",
-   "ultimo_controllo": "2026-12-14T11:53"
+   "ultimo_ok": "2026-12-14T12:53",
+   "ultimo_controllo": "2026-12-14T12:53"
   },
   {
    "id": "magnago",
@@ -479,8 +479,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-14T11:53",
-   "ultimo_controllo": "2026-12-14T11:53"
+   "ultimo_ok": "2026-12-14T12:53",
+   "ultimo_controllo": "2026-12-14T12:53"
   },
   {
    "id": "lainate-cairoli",
@@ -651,8 +651,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-14T11:53",
-   "ultimo_controllo": "2026-12-14T11:53"
+   "ultimo_ok": "2026-12-14T12:53",
+   "ultimo_controllo": "2026-12-14T12:53"
   },
   {
    "id": "busto-bossi",
@@ -719,8 +719,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-14T11:53",
-   "ultimo_controllo": "2026-12-14T11:53"
+   "ultimo_ok": "2026-12-14T12:53",
+   "ultimo_controllo": "2026-12-14T12:53"
   },
   {
    "id": "busto-galilei",
@@ -810,8 +810,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-14T11:53",
-   "ultimo_controllo": "2026-12-14T11:53"
+   "ultimo_ok": "2026-12-14T12:53",
+   "ultimo_controllo": "2026-12-14T12:53"
   },
   {
    "id": "olgiate",
@@ -993,8 +993,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-14T11:53",
-   "ultimo_controllo": "2026-12-14T11:53"
+   "ultimo_ok": "2026-12-14T12:53",
+   "ultimo_controllo": "2026-12-14T12:53"
   },
   {
    "id": "uboldo",
@@ -1168,16 +1168,16 @@
    ],
    "posti": [
     {
+     "fine": "2027-01-10",
+     "fine_nota": null,
+     "inizio": "2026-12-15",
+     "intero": false,
      "ordini": [
       "infanzia"
      ],
-     "tipo": "comune",
      "ore": 25,
-     "intero": false,
-     "inizio": "2026-12-15",
-     "fine": "2027-01-10",
-     "fine_nota": null,
-     "prova": "): n. 1 POSTI COMUNE SCUOLA INFANZIA (AAAA) Durata: dal 15/12/2026 al 10/01/2027 n. ore settimanali: 25H ICS EZIO FRANCESCHINI C.F. 93546600151"
+     "prova": "): n. 1 POSTI COMUNE SCUOLA INFANZIA (AAAA) Durata: dal 15/12/2026 al 10/01/2027 n. ore settimanali: 25H ICS EZIO FRANCESCHINI C.F. 93546600151",
+     "tipo": "comune"
     }
    ],
    "letto": "ocr",
