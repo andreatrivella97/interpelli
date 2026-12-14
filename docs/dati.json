@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-14T13:54",
+ "generato": "2026-12-14T14:14",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -768,8 +768,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-14T13:14",
-   "ultimo_controllo": "2026-12-14T13:14"
+   "ultimo_ok": "2026-12-14T14:14",
+   "ultimo_controllo": "2026-12-14T14:14"
   },
   {
    "id": "busto-tommaseo",
