@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-14T10:32",
+ "generato": "2026-12-14T10:52",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -60,8 +60,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-14T09:52",
-   "ultimo_controllo": "2026-12-14T09:52"
+   "ultimo_ok": "2026-12-14T10:52",
+   "ultimo_controllo": "2026-12-14T10:52"
   },
   {
    "id": "canegrate",
@@ -84,8 +84,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-14T09:52",
-   "ultimo_controllo": "2026-12-14T09:52"
+   "ultimo_ok": "2026-12-14T10:52",
+   "ultimo_controllo": "2026-12-14T10:52"
   },
   {
    "id": "bustogarolfo",
@@ -131,8 +131,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-14T09:52",
-   "ultimo_controllo": "2026-12-14T09:52"
+   "ultimo_ok": "2026-12-14T10:52",
+   "ultimo_controllo": "2026-12-14T10:52"
   },
   {
    "id": "legnano-bonvesin",
@@ -155,8 +155,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-14T09:52",
-   "ultimo_controllo": "2026-12-14T09:52"
+   "ultimo_ok": "2026-12-14T10:52",
+   "ultimo_controllo": "2026-12-14T10:52"
   },
   {
    "id": "legnano-carducci",
@@ -203,8 +203,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-14T09:52",
-   "ultimo_controllo": "2026-12-14T09:52"
+   "ultimo_ok": "2026-12-14T10:52",
+   "ultimo_controllo": "2026-12-14T10:52"
   },
   {
    "id": "cerro",
@@ -227,8 +227,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-14T09:52",
-   "ultimo_controllo": "2026-12-14T09:52"
+   "ultimo_ok": "2026-12-14T10:52",
+   "ultimo_controllo": "2026-12-14T10:52"
   },
   {
    "id": "rescaldina-manzoni",
@@ -251,8 +251,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-14T09:52",
-   "ultimo_controllo": "2026-12-14T09:52"
+   "ultimo_ok": "2026-12-14T10:52",
+   "ultimo_controllo": "2026-12-14T10:52"
   },
   {
    "id": "rescaldina-alighieri",
@@ -275,8 +275,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-14T09:52",
-   "ultimo_controllo": "2026-12-14T09:52"
+   "ultimo_ok": "2026-12-14T10:52",
+   "ultimo_controllo": "2026-12-14T10:52"
   },
   {
    "id": "magnago",
@@ -479,8 +479,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-14T09:52",
-   "ultimo_controllo": "2026-12-14T09:52"
+   "ultimo_ok": "2026-12-14T10:52",
+   "ultimo_controllo": "2026-12-14T10:52"
   },
   {
    "id": "lainate-cairoli",
@@ -651,8 +651,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-14T09:52",
-   "ultimo_controllo": "2026-12-14T09:52"
+   "ultimo_ok": "2026-12-14T10:52",
+   "ultimo_controllo": "2026-12-14T10:52"
   },
   {
    "id": "busto-bossi",
@@ -719,8 +719,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-14T09:52",
-   "ultimo_controllo": "2026-12-14T09:52"
+   "ultimo_ok": "2026-12-14T10:52",
+   "ultimo_controllo": "2026-12-14T10:52"
   },
   {
    "id": "busto-galilei",
@@ -810,8 +810,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-14T09:52",
-   "ultimo_controllo": "2026-12-14T09:52"
+   "ultimo_ok": "2026-12-14T10:52",
+   "ultimo_controllo": "2026-12-14T10:52"
   },
   {
    "id": "olgiate",
@@ -993,8 +993,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-14T09:52",
-   "ultimo_controllo": "2026-12-14T09:52"
+   "ultimo_ok": "2026-12-14T10:52",
+   "ultimo_controllo": "2026-12-14T10:52"
   },
   {
    "id": "uboldo",
@@ -1095,6 +1095,57 @@
    "prima_vista": "2026-10-22T14:32",
    "iniziale": false,
    "presente": false
+  },
+  {
+   "id": "2f6028fdfcac",
+   "scuola": "saronno-davinci",
+   "titolo": "INTERPELLO N. 2 SUPPLENZA BREVE POSTO COMUNE SCUOLA PRIMARIA prot. 7645 del 14-12-2026",
+   "url": "https://www.istitutocomprensivodavinci.edu.it/wp/wp-content/uploads/2026/12/Interpello_scuola_primaria_posto_comune_e_sostegno_supplenze_brevi.pdf.pades_.pdf",
+   "pagina": "https://www.istitutocomprensivodavinci.edu.it/wp/graduatorie/interpelli/interpelli-a-s-2026-2027/",
+   "candidatura": null,
+   "fonti": [
+    "pagina"
+   ],
+   "pubblicato": "2026-12-14",
+   "scadenza": "2026-12-15T10:00",
+   "scadenza_certa": null,
+   "scadenza_prova": "teressati sono tenuti a presentare entro e non oltre le ore 10:00 del 15 dicembre 2026 la propria disponibilità al c",
+   "chiuso": null,
+   "personale": "docente",
+   "ordini": [
+    "primaria"
+   ],
+   "posti": [
+    {
+     "ordini": [
+      "primaria"
+     ],
+     "tipo": "comune",
+     "ore": 24,
+     "intero": false,
+     "inizio": null,
+     "fine": "2026-12-22",
+     "fine_nota": null,
+     "prova": "aventi le seguenti caratteristiche: N. 1 posto comune scuola primaria 24 ore settimanali EEEE fino al 22/12/2026; N. 1 posto di sostegno scuola primaria"
+    },
+    {
+     "ordini": [
+      "primaria"
+     ],
+     "tipo": "sostegno",
+     "ore": 24,
+     "intero": false,
+     "inizio": null,
+     "fine": "2026-12-18",
+     "fine_nota": null,
+     "prova": "anali EEEE fino al 22/12/2026; N. 1 posto di sostegno scuola primaria 24 ore settimanali ADEE presumibilmente fino al 18/12/2026; Tutti gli interessati sono tenuti a pr"
+    }
+   ],
+   "letto": "testo",
+   "nota": null,
+   "prima_vista": "2026-12-14T10:52",
+   "iniziale": false,
+   "presente": true
   },
   {
    "id": "2d9b71377587",
