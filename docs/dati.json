@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-14T14:54",
+ "generato": "2026-12-14T15:14",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -764,10 +764,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "ok",
-   "errori": [],
+   "stato": "parziale",
+   "errori": [
+    "ConnectTimeout da icpertinibusto.edu.it"
+   ],
    "ultimo_ok": "2026-12-14T14:14",
-   "ultimo_controllo": "2026-12-14T14:14"
+   "ultimo_controllo": "2026-12-14T15:14"
   },
   {
    "id": "busto-tommaseo",
