@@ -23537,8 +23537,8 @@
     "pagina:https://www.istitutobertacchi.edu.it/pagine/interpelli-per-supplenze--as-20262027": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-14T15:55",
-   "ultimo_ok": "2026-12-14T15:55"
+   "ultimo_controllo": "2026-12-14T16:55",
+   "ultimo_ok": "2026-12-14T16:55"
   },
   "busto-bossi": {
    "conteggi": {
@@ -23571,13 +23571,15 @@
     "pagina:https://icdeamicis.edu.it/": 0,
     "wp:": 0
    },
-   "errori": [],
+   "errori": [
+    "risposta inattesa da icdeamicis.edu.it"
+   ],
    "fonti_viste": {
     "pagina:https://icdeamicis.edu.it/": "2026-10-03T00:06",
     "wp:": "2026-10-03T00:06"
    },
-   "stato": "ok",
-   "ultimo_controllo": "2026-12-14T15:55",
+   "stato": "parziale",
+   "ultimo_controllo": "2026-12-14T16:55",
    "ultimo_ok": "2026-12-14T15:55"
   },
   "busto-galilei": {
@@ -23641,8 +23643,8 @@
     "pagina:https://www.icscanegrate.edu.it/servizio/interpelli-2/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-14T15:55",
-   "ultimo_ok": "2026-12-14T15:55"
+   "ultimo_controllo": "2026-12-14T16:55",
+   "ultimo_ok": "2026-12-14T16:55"
   },
   "castellanza": {
    "conteggi": {
@@ -23655,8 +23657,8 @@
     "pagina:https://istitutocomprensivocastellanza.edu.it/servizi/135-interpelli": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-14T15:55",
-   "ultimo_ok": "2026-12-14T15:55"
+   "ultimo_controllo": "2026-12-14T16:55",
+   "ultimo_ok": "2026-12-14T16:55"
   },
   "cerro": {
    "conteggi": {
@@ -23669,8 +23671,8 @@
     "pagina:https://www.scuoledicerro.edu.it/pagine/interpelli-1": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-14T15:55",
-   "ultimo_ok": "2026-12-14T15:55"
+   "ultimo_controllo": "2026-12-14T16:55",
+   "ultimo_ok": "2026-12-14T16:55"
   },
   "cuggiono": {
    "conteggi": {
@@ -23745,8 +23747,8 @@
     "axios:93528430155": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-14T15:55",
-   "ultimo_ok": "2026-12-14T15:55"
+   "ultimo_controllo": "2026-12-14T16:55",
+   "ultimo_ok": "2026-12-14T16:55"
   },
   "legnano-bonvesin": {
    "conteggi": {
@@ -23759,8 +23761,8 @@
     "pagina:https://www.icsbonvesin.edu.it/pagine/interpelli-docenti/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-14T15:55",
-   "ultimo_ok": "2026-12-14T15:55"
+   "ultimo_controllo": "2026-12-14T16:55",
+   "ultimo_ok": "2026-12-14T16:55"
   },
   "legnano-carducci": {
    "conteggi": {
@@ -23789,8 +23791,8 @@
     "pagina:https://icsmanzonilegnano.edu.it/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-14T15:55",
-   "ultimo_ok": "2026-12-14T15:55"
+   "ultimo_controllo": "2026-12-14T16:55",
+   "ultimo_ok": "2026-12-14T16:55"
   },
   "legnano-salici": {
    "conteggi": {
@@ -23803,8 +23805,8 @@
     "pagina:https://www.icsviadeisalici.edu.it/pagine/interpelli-ricerca-docenti/117/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-14T15:55",
-   "ultimo_ok": "2026-12-14T15:55"
+   "ultimo_controllo": "2026-12-14T16:55",
+   "ultimo_ok": "2026-12-14T16:55"
   },
   "magnago": {
    "conteggi": {
@@ -23897,8 +23899,8 @@
     "pagina:https://www.alighierirescaldina.edu.it/documenti/interpelli-51/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-14T15:55",
-   "ultimo_ok": "2026-12-14T15:55"
+   "ultimo_controllo": "2026-12-14T16:55",
+   "ultimo_ok": "2026-12-14T16:55"
   },
   "rescaldina-manzoni": {
    "conteggi": {
@@ -23911,8 +23913,8 @@
     "pagina:https://www.manzonirescalda.edu.it/interpello/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-14T15:55",
-   "ultimo_ok": "2026-12-14T15:55"
+   "ultimo_controllo": "2026-12-14T16:55",
+   "ultimo_ok": "2026-12-14T16:55"
   },
   "rho-annafrank": {
    "conteggi": {
@@ -23985,8 +23987,8 @@
     "pagina:https://www.icscarducci.edu.it/notizie/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-14T15:55",
-   "ultimo_ok": "2026-12-14T15:55"
+   "ultimo_controllo": "2026-12-14T16:55",
+   "ultimo_ok": "2026-12-14T16:55"
   },
   "saronno-davinci": {
    "conteggi": {
@@ -23999,8 +24001,8 @@
     "pagina:https://www.istitutocomprensivodavinci.edu.it/wp/graduatorie/interpelli/interpelli-a-s-2026-2027/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-14T15:55",
-   "ultimo_ok": "2026-12-14T15:55"
+   "ultimo_controllo": "2026-12-14T16:55",
+   "ultimo_ok": "2026-12-14T16:55"
   },
   "saronno-militi": {
    "conteggi": {
