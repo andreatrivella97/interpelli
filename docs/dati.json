@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-15T23:09",
+ "generato": "2026-12-15T23:49",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -33,12 +33,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta 521 da serviziweb.axioscloud.it"
-   ],
-   "ultimo_ok": "2026-12-15T21:52",
-   "ultimo_controllo": "2026-12-15T23:09"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "sanvittore",
@@ -60,12 +58,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta 521 da serviziweb.axioscloud.it"
-   ],
-   "ultimo_ok": "2026-12-15T21:28",
-   "ultimo_controllo": "2026-12-15T23:09"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "canegrate",
@@ -86,12 +82,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta 521 da serviziweb.axioscloud.it"
-   ],
-   "ultimo_ok": "2026-12-15T21:28",
-   "ultimo_controllo": "2026-12-15T23:09"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "bustogarolfo",
@@ -110,8 +104,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-15T22:49",
-   "ultimo_controllo": "2026-12-15T22:49"
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "legnano-manzoni",
@@ -135,12 +129,10 @@
     "motivo": "pubblica gli interpelli in una sezione del portale Axios che non consente la lettura automatica"
    },
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta 521 da serviziweb.axioscloud.it"
-   ],
-   "ultimo_ok": "2026-12-15T22:08",
-   "ultimo_controllo": "2026-12-15T23:09"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "legnano-bonvesin",
@@ -161,12 +153,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta 521 da serviziweb.axioscloud.it"
-   ],
-   "ultimo_ok": "2026-12-15T21:28",
-   "ultimo_controllo": "2026-12-15T23:09"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "legnano-carducci",
@@ -187,12 +177,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
+   "stato": "da_controllare",
    "errori": [
-    "risposta 521 da serviziweb.axioscloud.it"
+    "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-12-15T21:52",
-   "ultimo_controllo": "2026-12-15T23:09"
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "legnano-salici",
@@ -213,12 +203,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta 521 da serviziweb.axioscloud.it"
-   ],
-   "ultimo_ok": "2026-12-15T21:28",
-   "ultimo_controllo": "2026-12-15T23:09"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "cerro",
@@ -239,12 +227,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta 521 da serviziweb.axioscloud.it"
-   ],
-   "ultimo_ok": "2026-12-15T22:08",
-   "ultimo_controllo": "2026-12-15T23:09"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "rescaldina-manzoni",
@@ -265,12 +251,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta 521 da serviziweb.axioscloud.it"
-   ],
-   "ultimo_ok": "2026-12-15T22:08",
-   "ultimo_controllo": "2026-12-15T23:09"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "rescaldina-alighieri",
@@ -291,12 +275,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta 521 da serviziweb.axioscloud.it"
-   ],
-   "ultimo_ok": "2026-12-15T21:28",
-   "ultimo_controllo": "2026-12-15T23:09"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "magnago",
@@ -317,12 +299,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta 521 da serviziweb.axioscloud.it"
-   ],
-   "ultimo_ok": "2026-12-15T21:52",
-   "ultimo_controllo": "2026-12-15T23:09"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "arconate",
@@ -342,8 +322,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-15T22:49",
-   "ultimo_controllo": "2026-12-15T22:49"
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "cuggiono",
@@ -362,8 +342,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-15T22:49",
-   "ultimo_controllo": "2026-12-15T22:49"
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "marcallo",
@@ -387,8 +367,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-15T22:49",
-   "ultimo_controllo": "2026-12-15T22:49"
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "ossona",
@@ -410,12 +390,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta 521 da serviziweb.axioscloud.it"
-   ],
-   "ultimo_ok": "2026-12-15T21:52",
-   "ultimo_controllo": "2026-12-15T23:09"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "arluno",
@@ -436,12 +414,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta 521 da serviziweb.axioscloud.it"
-   ],
-   "ultimo_ok": "2026-12-15T21:52",
-   "ultimo_controllo": "2026-12-15T23:09"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "bareggio",
@@ -462,12 +438,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta 521 da serviziweb.axioscloud.it"
-   ],
-   "ultimo_ok": "2026-12-15T21:52",
-   "ultimo_controllo": "2026-12-15T23:09"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "pogliano",
@@ -485,12 +459,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "errore",
-   "errori": [
-    "risposta 521 da serviziweb.axioscloud.it"
-   ],
-   "ultimo_ok": "2026-12-15T21:52",
-   "ultimo_controllo": "2026-12-15T23:09"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "lainate-lamarmora",
@@ -507,12 +479,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "errore",
-   "errori": [
-    "risposta 521 da serviziweb.axioscloud.it"
-   ],
-   "ultimo_ok": "2026-12-15T22:08",
-   "ultimo_controllo": "2026-12-15T23:09"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "lainate-cairoli",
@@ -533,12 +503,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta 521 da serviziweb.axioscloud.it"
-   ],
-   "ultimo_ok": "2026-12-15T21:52",
-   "ultimo_controllo": "2026-12-15T23:09"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "rho-deandre",
@@ -559,13 +527,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
+   "stato": "da_controllare",
    "errori": [
-    "risposta 521 da serviziweb.axioscloud.it",
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-12-15T21:52",
-   "ultimo_controllo": "2026-12-15T23:09"
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "rho-grossi",
@@ -586,12 +553,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta 521 da serviziweb.axioscloud.it"
-   ],
-   "ultimo_ok": "2026-12-15T21:52",
-   "ultimo_controllo": "2026-12-15T23:09"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "rho-annafrank",
@@ -612,13 +577,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
+   "stato": "da_controllare",
    "errori": [
-    "risposta 521 da serviziweb.axioscloud.it",
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-12-15T21:52",
-   "ultimo_controllo": "2026-12-15T23:09"
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "rho-franceschini",
@@ -639,12 +603,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta 521 da serviziweb.axioscloud.it"
-   ],
-   "ultimo_ok": "2026-12-15T21:52",
-   "ultimo_controllo": "2026-12-15T23:09"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "milano-consolemarcello",
@@ -665,12 +627,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta 521 da serviziweb.axioscloud.it"
-   ],
-   "ultimo_ok": "2026-12-15T21:52",
-   "ultimo_controllo": "2026-12-15T23:09"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "busto-bertacchi",
@@ -713,8 +673,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-15T22:49",
-   "ultimo_controllo": "2026-12-15T22:49"
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "busto-crespi",
@@ -737,8 +697,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-15T22:49",
-   "ultimo_controllo": "2026-12-15T22:49"
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "busto-deamicis",
@@ -784,8 +744,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-15T22:49",
-   "ultimo_controllo": "2026-12-15T22:49"
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "busto-pertini",
@@ -806,12 +766,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta 521 da serviziweb.axioscloud.it"
-   ],
-   "ultimo_ok": "2026-12-15T21:28",
-   "ultimo_controllo": "2026-12-15T23:09"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "busto-tommaseo",
@@ -830,8 +788,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-15T22:49",
-   "ultimo_controllo": "2026-12-15T22:49"
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "castellanza",
@@ -852,12 +810,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta 521 da serviziweb.axioscloud.it"
-   ],
-   "ultimo_ok": "2026-12-15T22:08",
-   "ultimo_controllo": "2026-12-15T23:09"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "olgiate",
@@ -879,8 +835,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-15T22:49",
-   "ultimo_controllo": "2026-12-15T22:49"
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "gorlaminore",
@@ -904,8 +860,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-15T22:49",
-   "ultimo_controllo": "2026-12-15T22:49"
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "solbiate",
@@ -929,8 +885,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-15T22:49",
-   "ultimo_controllo": "2026-12-15T22:49"
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "fagnano",
@@ -949,8 +905,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-15T22:49",
-   "ultimo_controllo": "2026-12-15T22:49"
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "gerenzano",
@@ -972,8 +928,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-15T22:49",
-   "ultimo_controllo": "2026-12-15T22:49"
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "saronno-militi",
@@ -992,8 +948,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-15T22:49",
-   "ultimo_controllo": "2026-12-15T22:49"
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "saronno-moro",
@@ -1015,8 +971,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-15T22:49",
-   "ultimo_controllo": "2026-12-15T22:49"
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "saronno-davinci",
@@ -1037,12 +993,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta 521 da serviziweb.axioscloud.it"
-   ],
-   "ultimo_ok": "2026-12-15T22:08",
-   "ultimo_controllo": "2026-12-15T23:09"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   },
   {
    "id": "uboldo",
@@ -1061,8 +1015,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-15T22:49",
-   "ultimo_controllo": "2026-12-15T22:49"
+   "ultimo_ok": "2026-12-15T23:49",
+   "ultimo_controllo": "2026-12-15T23:49"
   }
  ],
  "avvisi": [
@@ -1310,7 +1264,7 @@
    "nota": null,
    "prima_vista": "2026-12-14T14:37",
    "iniziale": false,
-   "presente": true
+   "presente": false
   },
   {
    "id": "2d9b71377587",
@@ -1507,7 +1461,7 @@
    "nota": null,
    "prima_vista": "2026-12-10T11:45",
    "iniziale": false,
-   "presente": true
+   "presente": false
   },
   {
    "id": "d09a564a008b",
