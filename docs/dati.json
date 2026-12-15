@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-15T23:49",
+ "generato": "2026-12-16T00:09",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -653,8 +653,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-15T23:09",
-   "ultimo_controllo": "2026-12-15T23:09"
+   "ultimo_ok": "2026-12-16T00:09",
+   "ultimo_controllo": "2026-12-16T00:09"
   },
   {
    "id": "busto-bossi",
@@ -721,8 +721,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-15T23:09",
-   "ultimo_controllo": "2026-12-15T23:09"
+   "ultimo_ok": "2026-12-16T00:09",
+   "ultimo_controllo": "2026-12-16T00:09"
   },
   {
    "id": "busto-galilei",
@@ -1501,45 +1501,6 @@
    "prima_vista": "2026-12-09T09:53",
    "iniziale": false,
    "presente": true
-  },
-  {
-   "id": "bff0d32ceadf",
-   "scuola": "busto-galilei",
-   "titolo": "Interpello n. 8- n. 1 posto ADAA - posto SOSTEGNO infanzia 12.5 ore al 30.06",
-   "url": "https://web.spaggiari.eu/sdg2/Documenti/VAME0026/eom9tucu4e",
-   "pagina": "https://www.galileibusto.edu.it/albo-online",
-   "candidatura": null,
-   "fonti": [
-    "albo"
-   ],
-   "pubblicato": "2026-12-01",
-   "scadenza": null,
-   "scadenza_certa": null,
-   "scadenza_prova": null,
-   "chiuso": null,
-   "personale": "docente",
-   "ordini": [
-    "infanzia"
-   ],
-   "posti": [
-    {
-     "fine": "2027-06-30",
-     "fine_nota": null,
-     "inizio": null,
-     "intero": false,
-     "ordini": [
-      "infanzia"
-     ],
-     "ore": 12,
-     "prova": "Interpello n. 8- n. 1 posto ADAA - posto SOSTEGNO infanzia 12.5 ore al 30.06",
-     "tipo": "sostegno"
-    }
-   ],
-   "letto": "non_leggibile",
-   "nota": "allegato su un portale che non consente la lettura automatica",
-   "prima_vista": "2026-12-01T15:49",
-   "iniziale": false,
-   "presente": false
   },
   {
    "id": "ae58d2e17222",
