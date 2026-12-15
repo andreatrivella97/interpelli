@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-15T20:48",
+ "generato": "2026-12-15T21:08",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -131,8 +131,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-15T20:07",
-   "ultimo_controllo": "2026-12-15T20:07"
+   "ultimo_ok": "2026-12-15T21:08",
+   "ultimo_controllo": "2026-12-15T21:08"
   },
   {
    "id": "legnano-bonvesin",
@@ -229,8 +229,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-15T20:07",
-   "ultimo_controllo": "2026-12-15T20:07"
+   "ultimo_ok": "2026-12-15T21:08",
+   "ultimo_controllo": "2026-12-15T21:08"
   },
   {
    "id": "rescaldina-manzoni",
@@ -253,8 +253,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-15T20:07",
-   "ultimo_controllo": "2026-12-15T20:07"
+   "ultimo_ok": "2026-12-15T21:08",
+   "ultimo_controllo": "2026-12-15T21:08"
   },
   {
    "id": "rescaldina-alighieri",
@@ -481,8 +481,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-15T20:07",
-   "ultimo_controllo": "2026-12-15T20:07"
+   "ultimo_ok": "2026-12-15T21:08",
+   "ultimo_controllo": "2026-12-15T21:08"
   },
   {
    "id": "lainate-cairoli",
@@ -653,8 +653,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-15T20:07",
-   "ultimo_controllo": "2026-12-15T20:07"
+   "ultimo_ok": "2026-12-15T21:08",
+   "ultimo_controllo": "2026-12-15T21:08"
   },
   {
    "id": "busto-bossi",
@@ -719,12 +719,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta inattesa da icdeamicis.edu.it"
-   ],
-   "ultimo_ok": "2026-12-15T19:47",
-   "ultimo_controllo": "2026-12-15T20:48"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-15T21:08",
+   "ultimo_controllo": "2026-12-15T21:08"
   },
   {
    "id": "busto-galilei",
@@ -814,8 +812,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-15T20:07",
-   "ultimo_controllo": "2026-12-15T20:07"
+   "ultimo_ok": "2026-12-15T21:08",
+   "ultimo_controllo": "2026-12-15T21:08"
   },
   {
    "id": "olgiate",
@@ -997,8 +995,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-15T20:07",
-   "ultimo_controllo": "2026-12-15T20:07"
+   "ultimo_ok": "2026-12-15T21:08",
+   "ultimo_controllo": "2026-12-15T21:08"
   },
   {
    "id": "uboldo",
