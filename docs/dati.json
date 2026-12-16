@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-16T06:52",
+ "generato": "2026-12-16T07:12",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -651,8 +651,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-16T06:12",
-   "ultimo_controllo": "2026-12-16T06:12"
+   "ultimo_ok": "2026-12-16T07:12",
+   "ultimo_controllo": "2026-12-16T07:12"
   },
   {
    "id": "busto-bossi",
