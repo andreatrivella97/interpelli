@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-17T06:03",
+ "generato": "2026-12-17T06:23",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -441,7 +441,7 @@
     "ReadTimeout da www.icsperlasca.edu.it"
    ],
    "ultimo_ok": "2026-12-17T05:03",
-   "ultimo_controllo": "2026-12-17T06:03"
+   "ultimo_controllo": "2026-12-17T06:23"
   },
   {
    "id": "pogliano",
@@ -653,8 +653,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-17T05:23",
-   "ultimo_controllo": "2026-12-17T05:23"
+   "ultimo_ok": "2026-12-17T06:23",
+   "ultimo_controllo": "2026-12-17T06:23"
   },
   {
    "id": "busto-bossi",
