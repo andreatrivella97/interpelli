@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-17T06:23",
+ "generato": "2026-12-17T06:44",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -436,12 +436,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "ReadTimeout da www.icsperlasca.edu.it"
-   ],
-   "ultimo_ok": "2026-12-17T05:03",
-   "ultimo_controllo": "2026-12-17T06:23"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-17T06:44",
+   "ultimo_controllo": "2026-12-17T06:44"
   },
   {
    "id": "pogliano",
