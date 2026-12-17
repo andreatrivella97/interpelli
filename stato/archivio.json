@@ -455,7 +455,7 @@
      "tipo": "sostegno"
     }
    ],
-   "presente": true,
+   "presente": false,
    "prima_vista": "2026-10-03T00:06",
    "provati": [
     "web.spaggiari.eu/sdg2/Documenti/MILS0037/fu70s69fqp"
@@ -2590,7 +2590,7 @@
      "tipo": "comune"
     }
    ],
-   "presente": true,
+   "presente": false,
    "prima_vista": "2026-11-16T12:31",
    "provati": [
     "web.spaggiari.eu/sdg2/Documenti/MILS0037/ltthrf3gcv"
@@ -5650,7 +5650,7 @@
      "tipo": "sostegno"
     }
    ],
-   "presente": true,
+   "presente": false,
    "prima_vista": "2026-11-11T10:52",
    "provati": [
     "web.spaggiari.eu/sdg2/Documenti/MILS0037/pnbrsr1tig"
@@ -6967,7 +6967,7 @@
      "tipo": "sostegno"
     }
    ],
-   "presente": true,
+   "presente": false,
    "prima_vista": "2026-10-03T00:06",
    "provati": [
     "web.spaggiari.eu/sdg2/Documenti/MILS0037/l3fntdqoa5"
@@ -8572,7 +8572,7 @@
      "tipo": "comune"
     }
    ],
-   "presente": true,
+   "presente": false,
    "prima_vista": "2026-10-27T13:34",
    "provati": [
     "web.spaggiari.eu/sdg2/Documenti/MILS0037/1d61in7ndl"
@@ -13624,7 +13624,7 @@
      "tipo": "comune"
     }
    ],
-   "presente": true,
+   "presente": false,
    "prima_vista": "2026-10-06T13:08",
    "provati": [
     "web.spaggiari.eu/sdg2/Documenti/MILS0037/6ic7n5739p"
@@ -17359,7 +17359,7 @@
      "tipo": "sostegno"
     }
    ],
-   "presente": true,
+   "presente": false,
    "prima_vista": "2026-10-19T12:16",
    "provati": [
     "web.spaggiari.eu/sdg2/Documenti/MILS0037/vqpeacnijt"
@@ -18328,7 +18328,7 @@
      "tipo": null
     }
    ],
-   "presente": true,
+   "presente": false,
    "prima_vista": "2026-10-03T00:06",
    "provati": [
     "web.spaggiari.eu/sdg2/Documenti/MILS0037/5ugb57pti7"
@@ -19155,7 +19155,7 @@
      "tipo": null
     }
    ],
-   "presente": true,
+   "presente": false,
    "prima_vista": "2026-10-03T00:06",
    "provati": [
     "web.spaggiari.eu/sdg2/Documenti/MILS0037/ib3o7gr7k3"
@@ -22432,7 +22432,7 @@
      "tipo": "comune"
     }
    ],
-   "presente": true,
+   "presente": false,
    "prima_vista": "2026-11-13T13:39",
    "provati": [
     "web.spaggiari.eu/sdg2/Documenti/MILS0037/deqr6hua39"
@@ -23542,15 +23542,13 @@
    "conteggi": {
     "albo:": 10
    },
-   "errori": [
-    "ReadTimeout da www.omnicomprensivoeuropeo.edu.it"
-   ],
+   "errori": [],
    "fonti_viste": {
     "albo:": "2026-10-03T00:06"
    },
-   "stato": "errore",
-   "ultimo_controllo": "2026-12-17T23:13",
-   "ultimo_ok": "2026-12-17T22:12"
+   "stato": "ok",
+   "ultimo_controllo": "2026-12-17T23:34",
+   "ultimo_ok": "2026-12-17T23:34"
   },
   "arluno": {
    "conteggi": {
@@ -23591,8 +23589,8 @@
     "pagina:https://www.istitutobertacchi.edu.it/pagine/interpelli-per-supplenze--as-20262027": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-17T22:32",
-   "ultimo_ok": "2026-12-17T22:32"
+   "ultimo_controllo": "2026-12-17T23:34",
+   "ultimo_ok": "2026-12-17T23:34"
   },
   "busto-bossi": {
    "conteggi": {
@@ -23979,8 +23977,8 @@
     "pagina:https://www.icsannafrankrho.edu.it/": "2026-10-03T00:06"
    },
    "stato": "da_controllare",
-   "ultimo_controllo": "2026-12-17T22:32",
-   "ultimo_ok": "2026-12-17T22:32"
+   "ultimo_controllo": "2026-12-17T23:34",
+   "ultimo_ok": "2026-12-17T23:34"
   },
   "rho-deandre": {
    "conteggi": {
@@ -23995,8 +23993,8 @@
     "pagina:https://www.icdeandrerho.edu.it/": "2026-10-03T00:06"
    },
    "stato": "da_controllare",
-   "ultimo_controllo": "2026-12-17T22:32",
-   "ultimo_ok": "2026-12-17T22:32"
+   "ultimo_controllo": "2026-12-17T23:34",
+   "ultimo_ok": "2026-12-17T23:34"
   },
   "rho-franceschini": {
    "conteggi": {
@@ -24009,8 +24007,8 @@
     "pagina:https://www.icsfranceschini.edu.it/interpelli/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-17T22:32",
-   "ultimo_ok": "2026-12-17T22:32"
+   "ultimo_controllo": "2026-12-17T23:34",
+   "ultimo_ok": "2026-12-17T23:34"
   },
   "rho-grossi": {
    "conteggi": {
@@ -24023,8 +24021,8 @@
     "pagina:https://www.icgrossirho.edu.it/interpelli-ricerca-supplenti/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-17T22:32",
-   "ultimo_ok": "2026-12-17T22:32"
+   "ultimo_controllo": "2026-12-17T23:34",
+   "ultimo_ok": "2026-12-17T23:34"
   },
   "sanvittore": {
    "conteggi": {
