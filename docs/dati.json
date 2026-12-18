@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-18T13:44",
+ "generato": "2026-12-18T14:03",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -60,8 +60,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-18T13:03",
-   "ultimo_controllo": "2026-12-18T13:03"
+   "ultimo_ok": "2026-12-18T14:03",
+   "ultimo_controllo": "2026-12-18T14:03"
   },
   {
    "id": "canegrate",
@@ -84,8 +84,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-18T13:03",
-   "ultimo_controllo": "2026-12-18T13:03"
+   "ultimo_ok": "2026-12-18T14:03",
+   "ultimo_controllo": "2026-12-18T14:03"
   },
   {
    "id": "bustogarolfo",
@@ -155,8 +155,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-18T13:03",
-   "ultimo_controllo": "2026-12-18T13:03"
+   "ultimo_ok": "2026-12-18T14:03",
+   "ultimo_controllo": "2026-12-18T14:03"
   },
   {
    "id": "legnano-carducci",
@@ -203,8 +203,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-18T13:03",
-   "ultimo_controllo": "2026-12-18T13:03"
+   "ultimo_ok": "2026-12-18T14:03",
+   "ultimo_controllo": "2026-12-18T14:03"
   },
   {
    "id": "cerro",
@@ -275,8 +275,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-18T13:03",
-   "ultimo_controllo": "2026-12-18T13:03"
+   "ultimo_ok": "2026-12-18T14:03",
+   "ultimo_controllo": "2026-12-18T14:03"
   },
   {
    "id": "magnago",
@@ -719,8 +719,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-18T13:03",
-   "ultimo_controllo": "2026-12-18T13:03"
+   "ultimo_ok": "2026-12-18T14:03",
+   "ultimo_controllo": "2026-12-18T14:03"
   },
   {
    "id": "busto-galilei",
@@ -1341,47 +1341,6 @@
    "prima_vista": "2026-12-10T15:47",
    "iniziale": false,
    "presente": true
-  },
-  {
-   "id": "d89f08a7ad29",
-   "scuola": "rho-deandre",
-   "titolo": "INTERPELLO PREVENTIVO SCUOLA INFANZIA E PRIMARIA SUPPLENZE BREVI FINO A 10 GG PER TUTTO L'ANNO",
-   "url": "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCscOuw4fCnRLDlgHCoAlb",
-   "pagina": "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCscOuw4fCnRLDlgHCoAlb",
-   "candidatura": "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCscOuw4fCnRLDlgHCoAlb",
-   "fonti": [
-    "axios"
-   ],
-   "pubblicato": "2026-12-10",
-   "scadenza": "2026-12-11T14:00",
-   "scadenza_certa": true,
-   "scadenza_prova": "termine indicato nell'elenco della scuola",
-   "chiuso": null,
-   "personale": "docente",
-   "ordini": [
-    "infanzia",
-    "primaria"
-   ],
-   "posti": [
-    {
-     "fine": null,
-     "fine_nota": null,
-     "inizio": null,
-     "intero": false,
-     "ordini": [
-      "infanzia",
-      "primaria"
-     ],
-     "ore": null,
-     "prova": "INTERPELLO PREVENTIVO SCUOLA INFANZIA E PRIMARIA SUPPLENZE BREVI FINO A 10 GG PER TUTTO L'ANNO",
-     "tipo": null
-    }
-   ],
-   "letto": "ocr",
-   "nota": null,
-   "prima_vista": "2026-12-10T11:45",
-   "iniziale": false,
-   "presente": false
   },
   {
    "id": "ae58d2e17222",
