@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-18T17:47",
+ "generato": "2026-12-18T18:07",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -719,8 +719,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-18T17:07",
-   "ultimo_controllo": "2026-12-18T17:07"
+   "ultimo_ok": "2026-12-18T18:07",
+   "ultimo_controllo": "2026-12-18T18:07"
   },
   {
    "id": "busto-galilei",
