@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-19T05:37",
+ "generato": "2026-12-19T05:56",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -322,8 +322,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-19T04:56",
-   "ultimo_controllo": "2026-12-19T04:56"
+   "ultimo_ok": "2026-12-19T05:56",
+   "ultimo_controllo": "2026-12-19T05:56"
   },
   {
    "id": "cuggiono",
@@ -531,8 +531,8 @@
    "errori": [
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-12-19T04:56",
-   "ultimo_controllo": "2026-12-19T04:56"
+   "ultimo_ok": "2026-12-19T05:56",
+   "ultimo_controllo": "2026-12-19T05:56"
   },
   {
    "id": "rho-grossi",
@@ -555,8 +555,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-19T04:56",
-   "ultimo_controllo": "2026-12-19T04:56"
+   "ultimo_ok": "2026-12-19T05:56",
+   "ultimo_controllo": "2026-12-19T05:56"
   },
   {
    "id": "rho-annafrank",
@@ -581,8 +581,8 @@
    "errori": [
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-12-19T04:56",
-   "ultimo_controllo": "2026-12-19T04:56"
+   "ultimo_ok": "2026-12-19T05:56",
+   "ultimo_controllo": "2026-12-19T05:56"
   },
   {
    "id": "rho-franceschini",
@@ -605,8 +605,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-19T04:56",
-   "ultimo_controllo": "2026-12-19T04:56"
+   "ultimo_ok": "2026-12-19T05:56",
+   "ultimo_controllo": "2026-12-19T05:56"
   },
   {
    "id": "milano-consolemarcello",
@@ -653,8 +653,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-19T04:56",
-   "ultimo_controllo": "2026-12-19T04:56"
+   "ultimo_ok": "2026-12-19T05:56",
+   "ultimo_controllo": "2026-12-19T05:56"
   },
   {
    "id": "busto-bossi",
@@ -719,12 +719,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta inattesa da icdeamicis.edu.it"
-   ],
-   "ultimo_ok": "2026-12-19T04:35",
-   "ultimo_controllo": "2026-12-19T05:37"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-19T05:56",
+   "ultimo_controllo": "2026-12-19T05:56"
   },
   {
    "id": "busto-galilei",
