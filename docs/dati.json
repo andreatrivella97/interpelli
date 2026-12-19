@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-19T16:45",
+ "generato": "2026-12-19T17:05",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -320,8 +320,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-19T16:04",
-   "ultimo_controllo": "2026-12-19T16:04"
+   "ultimo_ok": "2026-12-19T17:05",
+   "ultimo_controllo": "2026-12-19T17:05"
   },
   {
    "id": "cuggiono",
@@ -529,8 +529,8 @@
    "errori": [
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-12-19T16:04",
-   "ultimo_controllo": "2026-12-19T16:04"
+   "ultimo_ok": "2026-12-19T17:05",
+   "ultimo_controllo": "2026-12-19T17:05"
   },
   {
    "id": "rho-grossi",
@@ -553,8 +553,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-19T16:04",
-   "ultimo_controllo": "2026-12-19T16:04"
+   "ultimo_ok": "2026-12-19T17:05",
+   "ultimo_controllo": "2026-12-19T17:05"
   },
   {
    "id": "rho-annafrank",
@@ -579,8 +579,8 @@
    "errori": [
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-12-19T16:04",
-   "ultimo_controllo": "2026-12-19T16:04"
+   "ultimo_ok": "2026-12-19T17:05",
+   "ultimo_controllo": "2026-12-19T17:05"
   },
   {
    "id": "rho-franceschini",
@@ -603,8 +603,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-19T16:04",
-   "ultimo_controllo": "2026-12-19T16:04"
+   "ultimo_ok": "2026-12-19T17:05",
+   "ultimo_controllo": "2026-12-19T17:05"
   },
   {
    "id": "milano-consolemarcello",
@@ -651,8 +651,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-19T16:04",
-   "ultimo_controllo": "2026-12-19T16:04"
+   "ultimo_ok": "2026-12-19T17:05",
+   "ultimo_controllo": "2026-12-19T17:05"
   },
   {
    "id": "busto-bossi",
@@ -719,8 +719,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-19T16:04",
-   "ultimo_controllo": "2026-12-19T16:04"
+   "ultimo_ok": "2026-12-19T17:05",
+   "ultimo_controllo": "2026-12-19T17:05"
   },
   {
    "id": "busto-galilei",
