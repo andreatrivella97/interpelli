@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-20T20:12",
+ "generato": "2026-12-20T21:00",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -63,7 +63,7 @@
     "ConnectTimeout da www.icscarducci.edu.it"
    ],
    "ultimo_ok": "2026-12-20T19:11",
-   "ultimo_controllo": "2026-12-20T20:12"
+   "ultimo_controllo": "2026-12-20T21:00"
   },
   {
    "id": "canegrate",
@@ -89,7 +89,7 @@
     "ConnectTimeout da www.icscanegrate.edu.it"
    ],
    "ultimo_ok": "2026-12-20T19:11",
-   "ultimo_controllo": "2026-12-20T20:12"
+   "ultimo_controllo": "2026-12-20T21:00"
   },
   {
    "id": "bustogarolfo",
@@ -162,7 +162,7 @@
     "ConnectTimeout da www.icsbonvesin.edu.it"
    ],
    "ultimo_ok": "2026-12-20T19:11",
-   "ultimo_controllo": "2026-12-20T20:12"
+   "ultimo_controllo": "2026-12-20T21:00"
   },
   {
    "id": "legnano-carducci",
@@ -214,7 +214,7 @@
     "ConnectTimeout da www.icsviadeisalici.edu.it"
    ],
    "ultimo_ok": "2026-12-20T19:11",
-   "ultimo_controllo": "2026-12-20T20:12"
+   "ultimo_controllo": "2026-12-20T21:00"
   },
   {
    "id": "cerro",
@@ -288,7 +288,7 @@
     "ConnectTimeout da www.alighierirescaldina.edu.it"
    ],
    "ultimo_ok": "2026-12-20T19:11",
-   "ultimo_controllo": "2026-12-20T20:12"
+   "ultimo_controllo": "2026-12-20T21:00"
   },
   {
    "id": "magnago",
@@ -541,8 +541,8 @@
    "errori": [
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-12-20T19:31",
-   "ultimo_controllo": "2026-12-20T19:31"
+   "ultimo_ok": "2026-12-20T21:00",
+   "ultimo_controllo": "2026-12-20T21:00"
   },
   {
    "id": "rho-grossi",
@@ -565,8 +565,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-20T19:31",
-   "ultimo_controllo": "2026-12-20T19:31"
+   "ultimo_ok": "2026-12-20T21:00",
+   "ultimo_controllo": "2026-12-20T21:00"
   },
   {
    "id": "rho-annafrank",
@@ -591,8 +591,8 @@
    "errori": [
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-12-20T19:31",
-   "ultimo_controllo": "2026-12-20T19:31"
+   "ultimo_ok": "2026-12-20T21:00",
+   "ultimo_controllo": "2026-12-20T21:00"
   },
   {
    "id": "rho-franceschini",
@@ -615,8 +615,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-20T19:31",
-   "ultimo_controllo": "2026-12-20T19:31"
+   "ultimo_ok": "2026-12-20T21:00",
+   "ultimo_controllo": "2026-12-20T21:00"
   },
   {
    "id": "milano-consolemarcello",
@@ -731,8 +731,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-20T19:31",
-   "ultimo_controllo": "2026-12-20T19:31"
+   "ultimo_ok": "2026-12-20T21:00",
+   "ultimo_controllo": "2026-12-20T21:00"
   },
   {
    "id": "busto-galilei",
