@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-20T08:58",
+ "generato": "2026-12-20T09:18",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -58,12 +58,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "ConnectTimeout da www.icscarducci.edu.it"
-   ],
-   "ultimo_ok": "2026-12-20T08:07",
-   "ultimo_controllo": "2026-12-20T08:58"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-20T09:18",
+   "ultimo_controllo": "2026-12-20T09:18"
   },
   {
    "id": "canegrate",
@@ -84,12 +82,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "ConnectTimeout da www.icscanegrate.edu.it"
-   ],
-   "ultimo_ok": "2026-12-20T08:07",
-   "ultimo_controllo": "2026-12-20T08:58"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-20T09:18",
+   "ultimo_controllo": "2026-12-20T09:18"
   },
   {
    "id": "bustogarolfo",
@@ -157,12 +153,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "ConnectTimeout da www.icsbonvesin.edu.it"
-   ],
-   "ultimo_ok": "2026-12-20T08:07",
-   "ultimo_controllo": "2026-12-20T08:58"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-20T09:18",
+   "ultimo_controllo": "2026-12-20T09:18"
   },
   {
    "id": "legnano-carducci",
@@ -209,12 +203,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "ConnectTimeout da www.icsviadeisalici.edu.it"
-   ],
-   "ultimo_ok": "2026-12-20T08:07",
-   "ultimo_controllo": "2026-12-20T08:58"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-20T09:18",
+   "ultimo_controllo": "2026-12-20T09:18"
   },
   {
    "id": "cerro",
@@ -283,12 +275,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "ConnectTimeout da www.alighierirescaldina.edu.it"
-   ],
-   "ultimo_ok": "2026-12-20T08:07",
-   "ultimo_controllo": "2026-12-20T08:58"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-20T09:18",
+   "ultimo_controllo": "2026-12-20T09:18"
   },
   {
    "id": "magnago",
@@ -729,12 +719,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta inattesa da icdeamicis.edu.it"
-   ],
-   "ultimo_ok": "2026-12-20T07:36",
-   "ultimo_controllo": "2026-12-20T08:58"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-20T09:18",
+   "ultimo_controllo": "2026-12-20T09:18"
   },
   {
    "id": "busto-galilei",
