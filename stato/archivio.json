@@ -23569,16 +23569,14 @@
     "axios:82004830152": 0,
     "wp:": 0
    },
-   "errori": [
-    "ReadTimeout da www.icsperlasca.edu.it"
-   ],
+   "errori": [],
    "fonti_viste": {
     "axios:82004830152": "2026-10-03T00:06",
     "wp:": "2026-10-03T00:06"
    },
-   "stato": "parziale",
-   "ultimo_controllo": "2026-12-20T21:21",
-   "ultimo_ok": "2026-12-20T20:12"
+   "stato": "ok",
+   "ultimo_controllo": "2026-12-20T22:01",
+   "ultimo_ok": "2026-12-20T22:01"
   },
   "busto-bertacchi": {
    "conteggi": {
@@ -23631,8 +23629,8 @@
     "wp:": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-20T21:00",
-   "ultimo_ok": "2026-12-20T21:00"
+   "ultimo_controllo": "2026-12-20T22:01",
+   "ultimo_ok": "2026-12-20T22:01"
   },
   "busto-galilei": {
    "conteggi": {
@@ -23742,15 +23740,13 @@
    "conteggi": {
     "wp:": 13
    },
-   "errori": [
-    "risposta 403 da www.icfermifagnano.it"
-   ],
+   "errori": [],
    "fonti_viste": {
     "wp:": "2026-10-03T00:06"
    },
-   "stato": "errore",
-   "ultimo_controllo": "2026-12-20T21:21",
-   "ultimo_ok": "2026-12-20T20:12"
+   "stato": "ok",
+   "ultimo_controllo": "2026-12-20T22:01",
+   "ultimo_ok": "2026-12-20T22:01"
   },
   "gerenzano": {
    "conteggi": {
@@ -23969,7 +23965,7 @@
     "pagina:https://www.manzonirescalda.edu.it/interpello/": "2026-10-03T00:06"
    },
    "stato": "parziale",
-   "ultimo_controllo": "2026-12-20T21:21",
+   "ultimo_controllo": "2026-12-20T22:01",
    "ultimo_ok": "2026-12-20T20:12"
   },
   "rho-annafrank": {
@@ -23985,8 +23981,8 @@
     "pagina:https://www.icsannafrankrho.edu.it/": "2026-10-03T00:06"
    },
    "stato": "da_controllare",
-   "ultimo_controllo": "2026-12-20T21:00",
-   "ultimo_ok": "2026-12-20T21:00"
+   "ultimo_controllo": "2026-12-20T22:01",
+   "ultimo_ok": "2026-12-20T22:01"
   },
   "rho-deandre": {
    "conteggi": {
@@ -24001,8 +23997,8 @@
     "pagina:https://www.icdeandrerho.edu.it/": "2026-10-03T00:06"
    },
    "stato": "da_controllare",
-   "ultimo_controllo": "2026-12-20T21:00",
-   "ultimo_ok": "2026-12-20T21:00"
+   "ultimo_controllo": "2026-12-20T22:01",
+   "ultimo_ok": "2026-12-20T22:01"
   },
   "rho-franceschini": {
    "conteggi": {
@@ -24015,8 +24011,8 @@
     "pagina:https://www.icsfranceschini.edu.it/interpelli/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-20T21:00",
-   "ultimo_ok": "2026-12-20T21:00"
+   "ultimo_controllo": "2026-12-20T22:01",
+   "ultimo_ok": "2026-12-20T22:01"
   },
   "rho-grossi": {
    "conteggi": {
@@ -24029,8 +24025,8 @@
     "pagina:https://www.icgrossirho.edu.it/interpelli-ricerca-supplenti/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-20T21:00",
-   "ultimo_ok": "2026-12-20T21:00"
+   "ultimo_controllo": "2026-12-20T22:01",
+   "ultimo_ok": "2026-12-20T22:01"
   },
   "sanvittore": {
    "conteggi": {

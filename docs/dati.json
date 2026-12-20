@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-20T21:21",
+ "generato": "2026-12-20T22:01",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -256,7 +256,7 @@
     "ReadTimeout da www.manzonirescalda.edu.it"
    ],
    "ultimo_ok": "2026-12-20T20:12",
-   "ultimo_controllo": "2026-12-20T21:21"
+   "ultimo_controllo": "2026-12-20T22:01"
   },
   {
    "id": "rescaldina-alighieri",
@@ -440,12 +440,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "ReadTimeout da www.icsperlasca.edu.it"
-   ],
-   "ultimo_ok": "2026-12-20T20:12",
-   "ultimo_controllo": "2026-12-20T21:21"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-20T22:01",
+   "ultimo_controllo": "2026-12-20T22:01"
   },
   {
    "id": "pogliano",
@@ -535,8 +533,8 @@
    "errori": [
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-12-20T21:00",
-   "ultimo_controllo": "2026-12-20T21:00"
+   "ultimo_ok": "2026-12-20T22:01",
+   "ultimo_controllo": "2026-12-20T22:01"
   },
   {
    "id": "rho-grossi",
@@ -559,8 +557,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-20T21:00",
-   "ultimo_controllo": "2026-12-20T21:00"
+   "ultimo_ok": "2026-12-20T22:01",
+   "ultimo_controllo": "2026-12-20T22:01"
   },
   {
    "id": "rho-annafrank",
@@ -585,8 +583,8 @@
    "errori": [
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-12-20T21:00",
-   "ultimo_controllo": "2026-12-20T21:00"
+   "ultimo_ok": "2026-12-20T22:01",
+   "ultimo_controllo": "2026-12-20T22:01"
   },
   {
    "id": "rho-franceschini",
@@ -609,8 +607,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-20T21:00",
-   "ultimo_controllo": "2026-12-20T21:00"
+   "ultimo_ok": "2026-12-20T22:01",
+   "ultimo_controllo": "2026-12-20T22:01"
   },
   {
    "id": "milano-consolemarcello",
@@ -725,8 +723,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-20T21:00",
-   "ultimo_controllo": "2026-12-20T21:00"
+   "ultimo_ok": "2026-12-20T22:01",
+   "ultimo_controllo": "2026-12-20T22:01"
   },
   {
    "id": "busto-galilei",
@@ -907,12 +905,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "errore",
-   "errori": [
-    "risposta 403 da www.icfermifagnano.it"
-   ],
-   "ultimo_ok": "2026-12-20T20:12",
-   "ultimo_controllo": "2026-12-20T21:21"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-20T22:01",
+   "ultimo_controllo": "2026-12-20T22:01"
   },
   {
    "id": "gerenzano",
