@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-20T22:21",
+ "generato": "2026-12-20T22:42",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -249,12 +249,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "ReadTimeout da www.manzonirescalda.edu.it"
-   ],
-   "ultimo_ok": "2026-12-20T20:12",
-   "ultimo_controllo": "2026-12-20T22:21"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-20T22:42",
+   "ultimo_controllo": "2026-12-20T22:42"
   },
   {
    "id": "rescaldina-alighieri",
