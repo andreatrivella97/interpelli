@@ -23603,7 +23603,7 @@
     "albo:": "2026-10-03T00:06"
    },
    "stato": "errore",
-   "ultimo_controllo": "2026-12-22T06:19",
+   "ultimo_controllo": "2026-12-22T06:40",
    "ultimo_ok": "2026-12-21T23:54"
   },
   "busto-crespi": {
@@ -23625,13 +23625,15 @@
     "pagina:https://icdeamicis.edu.it/": 0,
     "wp:": 0
    },
-   "errori": [],
+   "errori": [
+    "risposta inattesa da icdeamicis.edu.it"
+   ],
    "fonti_viste": {
     "pagina:https://icdeamicis.edu.it/": "2026-10-03T00:06",
     "wp:": "2026-10-03T00:06"
    },
-   "stato": "ok",
-   "ultimo_controllo": "2026-12-22T05:38",
+   "stato": "parziale",
+   "ultimo_controllo": "2026-12-22T06:40",
    "ultimo_ok": "2026-12-22T05:38"
   },
   "busto-galilei": {
@@ -23979,8 +23981,8 @@
     "pagina:https://www.icsannafrankrho.edu.it/": "2026-10-03T00:06"
    },
    "stato": "da_controllare",
-   "ultimo_controllo": "2026-12-22T05:38",
-   "ultimo_ok": "2026-12-22T05:38"
+   "ultimo_controllo": "2026-12-22T06:40",
+   "ultimo_ok": "2026-12-22T06:40"
   },
   "rho-deandre": {
    "conteggi": {
@@ -23995,8 +23997,8 @@
     "pagina:https://www.icdeandrerho.edu.it/": "2026-10-03T00:06"
    },
    "stato": "da_controllare",
-   "ultimo_controllo": "2026-12-22T05:38",
-   "ultimo_ok": "2026-12-22T05:38"
+   "ultimo_controllo": "2026-12-22T06:40",
+   "ultimo_ok": "2026-12-22T06:40"
   },
   "rho-franceschini": {
    "conteggi": {
@@ -24009,8 +24011,8 @@
     "pagina:https://www.icsfranceschini.edu.it/interpelli/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T05:38",
-   "ultimo_ok": "2026-12-22T05:38"
+   "ultimo_controllo": "2026-12-22T06:40",
+   "ultimo_ok": "2026-12-22T06:40"
   },
   "rho-grossi": {
    "conteggi": {
@@ -24023,8 +24025,8 @@
     "pagina:https://www.icgrossirho.edu.it/interpelli-ricerca-supplenti/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T05:38",
-   "ultimo_ok": "2026-12-22T05:38"
+   "ultimo_controllo": "2026-12-22T06:40",
+   "ultimo_ok": "2026-12-22T06:40"
   },
   "sanvittore": {
    "conteggi": {
