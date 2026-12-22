@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-22T10:42",
+ "generato": "2026-12-22T11:02",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -35,8 +35,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "sanvittore",
@@ -104,8 +104,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "legnano-manzoni",
@@ -131,8 +131,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "legnano-bonvesin",
@@ -179,8 +179,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "legnano-salici",
@@ -227,8 +227,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "rescaldina-manzoni",
@@ -251,8 +251,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "rescaldina-alighieri",
@@ -299,8 +299,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "arconate",
@@ -320,8 +320,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "cuggiono",
@@ -340,8 +340,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "marcallo",
@@ -365,8 +365,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "ossona",
@@ -390,8 +390,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "arluno",
@@ -414,8 +414,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "bareggio",
@@ -438,8 +438,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "pogliano",
@@ -459,8 +459,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "lainate-lamarmora",
@@ -479,8 +479,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "lainate-cairoli",
@@ -503,8 +503,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "rho-deandre",
@@ -627,8 +627,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "busto-bertacchi",
@@ -651,8 +651,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "busto-bossi",
@@ -669,12 +669,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "errore",
-   "errori": [
-    "ConnectTimeout da www.icbossibusto.edu.it"
-   ],
-   "ultimo_ok": "2026-12-21T23:54",
-   "ultimo_controllo": "2026-12-22T10:42"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "busto-crespi",
@@ -697,8 +695,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "busto-deamicis",
@@ -744,8 +742,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "busto-pertini",
@@ -768,8 +766,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "busto-tommaseo",
@@ -788,8 +786,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "castellanza",
@@ -812,8 +810,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "olgiate",
@@ -835,8 +833,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "gorlaminore",
@@ -860,8 +858,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "solbiate",
@@ -885,8 +883,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "fagnano",
@@ -905,8 +903,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "gerenzano",
@@ -928,8 +926,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "saronno-militi",
@@ -948,8 +946,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "saronno-moro",
@@ -971,8 +969,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "saronno-davinci",
@@ -995,8 +993,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   },
   {
    "id": "uboldo",
@@ -1015,8 +1013,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T10:02",
-   "ultimo_controllo": "2026-12-22T10:02"
+   "ultimo_ok": "2026-12-22T11:02",
+   "ultimo_controllo": "2026-12-22T11:02"
   }
  ],
  "avvisi": [
@@ -1134,45 +1132,6 @@
    "letto": "ocr",
    "nota": null,
    "prima_vista": "2026-12-15T10:43",
-   "iniziale": false,
-   "presente": true
-  },
-  {
-   "id": "6df1834b7c23",
-   "scuola": "rho-franceschini",
-   "titolo": "AVVISO PER SELEZIONE PERSONALE DOCENTE INFANZIA POSTO COMUNE (AAAA)",
-   "url": "https://www.icsfranceschini.edu.it/public/files/2026-2027/Interpelli/INTERPELLO_DEL_14.12.2026.pdf",
-   "pagina": "https://www.icsfranceschini.edu.it/interpelli/",
-   "candidatura": null,
-   "fonti": [
-    "pagina"
-   ],
-   "pubblicato": "2026-12-14",
-   "scadenza": "2026-12-15T11:00",
-   "scadenza_certa": null,
-   "scadenza_prova": "teressati sono tenuti a presentare entro e non oltre le ore 11.00 del 15/12/2026 la propria disponibilità al c",
-   "chiuso": null,
-   "personale": "docente",
-   "ordini": [
-    "infanzia"
-   ],
-   "posti": [
-    {
-     "fine": "2027-01-10",
-     "fine_nota": null,
-     "inizio": "2026-12-15",
-     "intero": false,
-     "ordini": [
-      "infanzia"
-     ],
-     "ore": 25,
-     "prova": "): n. 1 POSTI COMUNE SCUOLA INFANZIA (AAAA) Durata: dal 15/12/2026 al 10/01/2027 n. ore settimanali: 25H ICS EZIO FRANCESCHINI C.F. 93546600151",
-     "tipo": "comune"
-    }
-   ],
-   "letto": "ocr",
-   "nota": null,
-   "prima_vista": "2026-12-14T12:33",
    "iniziale": false,
    "presente": true
   },

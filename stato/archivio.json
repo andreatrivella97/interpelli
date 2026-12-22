@@ -1084,7 +1084,7 @@
      "tipo": "comune"
     }
    ],
-   "presente": true,
+   "presente": false,
    "prima_vista": "2026-11-23T12:18",
    "provati": [
     "web.spaggiari.eu/sdg2/Documenti/VAME0022/ev2icq8vqm"
@@ -4267,7 +4267,7 @@
      "tipo": null
     }
    ],
-   "presente": true,
+   "presente": false,
    "prima_vista": "2026-10-03T00:06",
    "provati": [
     "web.spaggiari.eu/sdg2/Documenti/VAME0022/3262eo6a41"
@@ -5521,7 +5521,7 @@
     "Interpello Scuola Primaria posto comune supplenza breve dal 14 al 22.12 - IC Bossi"
    ],
    "titolo": "Interpello Scuola Primaria posto comune supplenza breve dal 14 al 22.12 - IC Bossi",
-   "ultima_vista": "2026-12-21",
+   "ultima_vista": "2026-12-22",
    "url": "https://web.spaggiari.eu/sdg2/Documenti/VAME0022/csht25cp00"
   },
   "3c26e6320e76": {
@@ -6528,7 +6528,7 @@
      "tipo": null
     }
    ],
-   "presente": true,
+   "presente": false,
    "prima_vista": "2026-10-03T00:06",
    "provati": [
     "web.spaggiari.eu/sdg2/Documenti/VAME0022/2c3oejandg"
@@ -10161,7 +10161,7 @@
      "tipo": "sostegno"
     }
    ],
-   "presente": true,
+   "presente": false,
    "prima_vista": "2026-10-03T00:06",
    "provati": [
     "web.spaggiari.eu/sdg2/Documenti/VAME0022/j1l0h2fqtj"
@@ -12114,7 +12114,7 @@
      "tipo": null
     }
    ],
-   "presente": true,
+   "presente": false,
    "prima_vista": "2026-10-03T00:06",
    "provati": [
     "web.spaggiari.eu/sdg2/Documenti/VAME0022/aa5araplqp"
@@ -16024,7 +16024,7 @@
      "tipo": "comune"
     }
    ],
-   "presente": true,
+   "presente": false,
    "prima_vista": "2026-11-24T12:29",
    "provati": [
     "web.spaggiari.eu/sdg2/Documenti/VAME0022/q3la4518gc"
@@ -17844,7 +17844,7 @@
      "tipo": "comune"
     }
    ],
-   "presente": true,
+   "presente": false,
    "prima_vista": "2026-10-05T12:29",
    "provati": [
     "web.spaggiari.eu/sdg2/Documenti/VAME0022/1fb1mf9a48"
@@ -18078,7 +18078,7 @@
      "tipo": "sostegno"
     }
    ],
-   "presente": true,
+   "presente": false,
    "prima_vista": "2026-10-20T13:27",
    "provati": [
     "web.spaggiari.eu/sdg2/Documenti/VAME0022/v9o8co0fhd"
@@ -18643,7 +18643,7 @@
      "tipo": "sostegno"
     }
    ],
-   "presente": true,
+   "presente": false,
    "prima_vista": "2026-11-10T14:42",
    "provati": [
     "web.spaggiari.eu/sdg2/Documenti/VAME0022/bp8kqffs1u"
@@ -23547,8 +23547,8 @@
     "albo:": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "arluno": {
    "conteggi": {
@@ -23561,8 +23561,8 @@
     "pagina:https://icspellico.edu.it/interpelli-e-mad/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "bareggio": {
    "conteggi": {
@@ -23575,8 +23575,8 @@
     "wp:": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "busto-bertacchi": {
    "conteggi": {
@@ -23589,22 +23589,20 @@
     "pagina:https://www.istitutobertacchi.edu.it/pagine/interpelli-per-supplenze--as-20262027": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "busto-bossi": {
    "conteggi": {
     "albo:": 4
    },
-   "errori": [
-    "ConnectTimeout da www.icbossibusto.edu.it"
-   ],
+   "errori": [],
    "fonti_viste": {
     "albo:": "2026-10-03T00:06"
    },
-   "stato": "errore",
-   "ultimo_controllo": "2026-12-22T10:42",
-   "ultimo_ok": "2026-12-21T23:54"
+   "stato": "ok",
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "busto-crespi": {
    "conteggi": {
@@ -23617,8 +23615,8 @@
     "pagina:https://nuvola.madisoft.it/bacheca-digitale/bacheca/VAIC86600X/2/IN_PUBBLICAZIONE/0/show": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "busto-deamicis": {
    "conteggi": {
@@ -23643,8 +23641,8 @@
     "albo:": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "busto-pertini": {
    "conteggi": {
@@ -23657,8 +23655,8 @@
     "pagina:https://icpertinibusto.edu.it/argomento/interpello/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "busto-tommaseo": {
    "conteggi": {
@@ -23669,8 +23667,8 @@
     "albo:": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "bustogarolfo": {
    "conteggi": {
@@ -23681,8 +23679,8 @@
     "pagina:https://icstarra.edu.it/servizi/99-interpello": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "canegrate": {
    "conteggi": {
@@ -23709,8 +23707,8 @@
     "pagina:https://istitutocomprensivocastellanza.edu.it/servizi/135-interpelli": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "cerro": {
    "conteggi": {
@@ -23723,8 +23721,8 @@
     "pagina:https://www.scuoledicerro.edu.it/pagine/interpelli-1": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "cuggiono": {
    "conteggi": {
@@ -23735,8 +23733,8 @@
     "pagina:https://istitutocomprensivocuggiono.edu.it/?s=interpello": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "fagnano": {
    "conteggi": {
@@ -23747,8 +23745,8 @@
     "wp:": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "gerenzano": {
    "conteggi": {
@@ -23759,8 +23757,8 @@
     "pagina:https://www.icsgerenzano.edu.it/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "gorlaminore": {
    "conteggi": {
@@ -23773,8 +23771,8 @@
     "pagina:https://comprensivoparini.edu.it/comunicati": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "lainate-cairoli": {
    "conteggi": {
@@ -23787,8 +23785,8 @@
     "pagina:https://icscairoli.edu.it/interpelli-nazionali/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "lainate-lamarmora": {
    "conteggi": {
@@ -23799,8 +23797,8 @@
     "axios:93528430155": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "legnano-bonvesin": {
    "conteggi": {
@@ -23827,8 +23825,8 @@
     "pagina:https://www.iccarduccilegnano.edu.it/servizio/interpello/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "legnano-manzoni": {
    "conteggi": {
@@ -23841,8 +23839,8 @@
     "pagina:https://icsmanzonilegnano.edu.it/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "legnano-salici": {
    "conteggi": {
@@ -23869,8 +23867,8 @@
     "pagina:https://icadanegri.edu.it/servizi/274-interpelli-e-mad": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "marcallo": {
    "conteggi": {
@@ -23883,8 +23881,8 @@
     "pagina:https://nuvola.madisoft.it/bacheca-digitale/bacheca/MIIC858003/6/IN_PUBBLICAZIONE/0/show": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "milano-consolemarcello": {
    "conteggi": {
@@ -23897,8 +23895,8 @@
     "pagina:https://www.consolemarcello.edu.it/argomento/interpello/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "olgiate": {
    "conteggi": {
@@ -23909,8 +23907,8 @@
     "albo:": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "ossona": {
    "conteggi": {
@@ -23923,8 +23921,8 @@
     "pagina:https://www.icossona.edu.it/?s=interpello": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "pogliano": {
    "conteggi": {
@@ -23935,8 +23933,8 @@
     "axios:93527530153": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "rescaldina-alighieri": {
    "conteggi": {
@@ -23963,8 +23961,8 @@
     "pagina:https://www.manzonirescalda.edu.it/interpello/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "rho-annafrank": {
    "conteggi": {
@@ -24051,8 +24049,8 @@
     "pagina:https://www.istitutocomprensivodavinci.edu.it/wp/graduatorie/interpelli/interpelli-a-s-2026-2027/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "saronno-militi": {
    "conteggi": {
@@ -24063,8 +24061,8 @@
     "albo:": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "saronno-moro": {
    "conteggi": {
@@ -24075,8 +24073,8 @@
     "albo:": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "solbiate": {
    "conteggi": {
@@ -24089,8 +24087,8 @@
     "pagina:https://nuvola.madisoft.it/bacheca-digitale/bacheca/VAIC84600P/1/IN_PUBBLICAZIONE/0/show": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "uboldo": {
    "conteggi": {
@@ -24101,8 +24099,8 @@
     "albo:": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   },
   "villacortese": {
    "conteggi": {
@@ -24115,8 +24113,8 @@
     "pagina:https://icvillacortese.edu.it/servizio/invio-mad/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T10:02",
-   "ultimo_ok": "2026-12-22T10:02"
+   "ultimo_controllo": "2026-12-22T11:02",
+   "ultimo_ok": "2026-12-22T11:02"
   }
  },
  "versione": 1
