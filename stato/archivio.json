@@ -21668,6 +21668,58 @@
    "ultima_vista": "2026-12-22",
    "url": "https://www.scuoledicerro.edu.it/pvw2/app/default/tools.php?act=downloadFile&id=1862"
   },
+  "ec046bc840a2": {
+   "chiave_titolo": "avvisoperselezionepersonaledocentesupplentescuolasecondariaprimogradoclassediconcorsoam12",
+   "chiavi_file": [
+    "interpellosuam12del22122026"
+   ],
+   "fonti": [
+    "pagina"
+   ],
+   "id": "ec046bc840a2",
+   "iniziale": false,
+   "letti_da": [
+    "pagina:https://www.icsfranceschini.edu.it/interpelli/"
+   ],
+   "letto": "ocr",
+   "nota": null,
+   "ordini": [
+    "secondaria"
+   ],
+   "pagina": "https://www.icsfranceschini.edu.it/interpelli/",
+   "personale": "docente",
+   "posti": [
+    {
+     "fine": null,
+     "fine_nota": null,
+     "inizio": null,
+     "intero": false,
+     "ordini": [
+      "secondaria"
+     ],
+     "ore": 18,
+     "prova": "LA SEC. | GRADO (AM12) Durata: dal 11/01/2026 al 08/02/2026 n. ore settimanali: 18 Tutti gli interessati sono tenuti a presentare entro e non",
+     "tipo": null
+    }
+   ],
+   "presente": true,
+   "prima_vista": "2026-12-22T13:44",
+   "provati": [
+    "icsfranceschini.edu.it/public/files/2026-2027/Interpelli/INTERPELLO_SU_AM12_DEL_22.12.2026.pdf"
+   ],
+   "pubblicato": "2026-12-22",
+   "regole": 1,
+   "scadenza": "2026-12-23T11:00",
+   "scadenza_prova": "teressati sono tenuti a presentare entro e non oltre le ore 11.00 del 23/12/2026 la propria disponibilità al c",
+   "scuola": "rho-franceschini",
+   "tentativi": 1,
+   "titoli": [
+    "AVVISO PER SELEZIONE PERSONALE DOCENTE SUPPLENTE SCUOLA SECONDARIA PRIMO GRADO CLASSE DI CONCORSO AM12"
+   ],
+   "titolo": "AVVISO PER SELEZIONE PERSONALE DOCENTE SUPPLENTE SCUOLA SECONDARIA PRIMO GRADO CLASSE DI CONCORSO AM12",
+   "ultima_vista": "2026-12-22",
+   "url": "https://www.icsfranceschini.edu.it/public/files/2026-2027/Interpelli/INTERPELLO_SU_AM12_DEL_22.12.2026.pdf"
+  },
   "ec944c1f6e8c": {
    "chiave_titolo": "interpellopersupplenzefinoa10giornipostocomuneepostosostegnoscuoladellinfanzia",
    "chiavi_file": [
@@ -23677,8 +23729,8 @@
     "wp:": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T12:43",
-   "ultimo_ok": "2026-12-22T12:43"
+   "ultimo_controllo": "2026-12-22T13:44",
+   "ultimo_ok": "2026-12-22T13:44"
   },
   "busto-galilei": {
    "conteggi": {
@@ -24025,8 +24077,8 @@
     "pagina:https://www.icsannafrankrho.edu.it/": "2026-10-03T00:06"
    },
    "stato": "da_controllare",
-   "ultimo_controllo": "2026-12-22T12:43",
-   "ultimo_ok": "2026-12-22T12:43"
+   "ultimo_controllo": "2026-12-22T13:44",
+   "ultimo_ok": "2026-12-22T13:44"
   },
   "rho-deandre": {
    "conteggi": {
@@ -24041,13 +24093,13 @@
     "pagina:https://www.icdeandrerho.edu.it/": "2026-10-03T00:06"
    },
    "stato": "da_controllare",
-   "ultimo_controllo": "2026-12-22T12:43",
-   "ultimo_ok": "2026-12-22T12:43"
+   "ultimo_controllo": "2026-12-22T13:44",
+   "ultimo_ok": "2026-12-22T13:44"
   },
   "rho-franceschini": {
    "conteggi": {
     "axios:93546600151": 0,
-    "pagina:https://www.icsfranceschini.edu.it/interpelli/": 43
+    "pagina:https://www.icsfranceschini.edu.it/interpelli/": 44
    },
    "errori": [],
    "fonti_viste": {
@@ -24055,8 +24107,8 @@
     "pagina:https://www.icsfranceschini.edu.it/interpelli/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T12:43",
-   "ultimo_ok": "2026-12-22T12:43"
+   "ultimo_controllo": "2026-12-22T13:44",
+   "ultimo_ok": "2026-12-22T13:44"
   },
   "rho-grossi": {
    "conteggi": {
@@ -24069,8 +24121,8 @@
     "pagina:https://www.icgrossirho.edu.it/interpelli-ricerca-supplenti/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-22T12:43",
-   "ultimo_ok": "2026-12-22T12:43"
+   "ultimo_controllo": "2026-12-22T13:44",
+   "ultimo_ok": "2026-12-22T13:44"
   },
   "sanvittore": {
    "conteggi": {
