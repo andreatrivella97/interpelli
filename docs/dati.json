@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-22T00:56",
+ "generato": "2026-12-22T01:16",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -529,8 +529,8 @@
    "errori": [
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-12-22T00:10",
-   "ultimo_controllo": "2026-12-22T00:10"
+   "ultimo_ok": "2026-12-22T01:16",
+   "ultimo_controllo": "2026-12-22T01:16"
   },
   {
    "id": "rho-grossi",
@@ -553,8 +553,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T00:10",
-   "ultimo_controllo": "2026-12-22T00:10"
+   "ultimo_ok": "2026-12-22T01:16",
+   "ultimo_controllo": "2026-12-22T01:16"
   },
   {
    "id": "rho-annafrank",
@@ -579,8 +579,8 @@
    "errori": [
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-12-22T00:10",
-   "ultimo_controllo": "2026-12-22T00:10"
+   "ultimo_ok": "2026-12-22T01:16",
+   "ultimo_controllo": "2026-12-22T01:16"
   },
   {
    "id": "rho-franceschini",
@@ -603,8 +603,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T00:10",
-   "ultimo_controllo": "2026-12-22T00:10"
+   "ultimo_ok": "2026-12-22T01:16",
+   "ultimo_controllo": "2026-12-22T01:16"
   },
   {
    "id": "milano-consolemarcello",
@@ -674,7 +674,7 @@
     "risposta 403 da www.icbossibusto.edu.it"
    ],
    "ultimo_ok": "2026-12-21T23:54",
-   "ultimo_controllo": "2026-12-22T00:56"
+   "ultimo_controllo": "2026-12-22T01:16"
   },
   {
    "id": "busto-crespi",
@@ -721,8 +721,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T00:10",
-   "ultimo_controllo": "2026-12-22T00:10"
+   "ultimo_ok": "2026-12-22T01:16",
+   "ultimo_controllo": "2026-12-22T01:16"
   },
   {
    "id": "busto-galilei",
