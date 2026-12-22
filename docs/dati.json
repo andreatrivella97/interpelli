@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-22T02:16",
+ "generato": "2026-12-22T02:36",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -58,10 +58,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "ok",
-   "errori": [],
+   "stato": "parziale",
+   "errori": [
+    "ConnectTimeout da www.icscarducci.edu.it"
+   ],
    "ultimo_ok": "2026-12-22T01:35",
-   "ultimo_controllo": "2026-12-22T01:35"
+   "ultimo_controllo": "2026-12-22T02:36"
   },
   {
    "id": "canegrate",
@@ -82,10 +84,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "ok",
-   "errori": [],
+   "stato": "parziale",
+   "errori": [
+    "ConnectTimeout da www.icscanegrate.edu.it"
+   ],
    "ultimo_ok": "2026-12-22T01:35",
-   "ultimo_controllo": "2026-12-22T01:35"
+   "ultimo_controllo": "2026-12-22T02:36"
   },
   {
    "id": "bustogarolfo",
@@ -153,10 +157,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "ok",
-   "errori": [],
+   "stato": "parziale",
+   "errori": [
+    "ConnectTimeout da www.icsbonvesin.edu.it"
+   ],
    "ultimo_ok": "2026-12-22T01:35",
-   "ultimo_controllo": "2026-12-22T01:35"
+   "ultimo_controllo": "2026-12-22T02:36"
   },
   {
    "id": "legnano-carducci",
@@ -203,10 +209,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "ok",
-   "errori": [],
+   "stato": "parziale",
+   "errori": [
+    "ConnectTimeout da www.icsviadeisalici.edu.it"
+   ],
    "ultimo_ok": "2026-12-22T01:35",
-   "ultimo_controllo": "2026-12-22T01:35"
+   "ultimo_controllo": "2026-12-22T02:36"
   },
   {
    "id": "cerro",
@@ -275,10 +283,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "ok",
-   "errori": [],
+   "stato": "parziale",
+   "errori": [
+    "ConnectTimeout da www.alighierirescaldina.edu.it"
+   ],
    "ultimo_ok": "2026-12-22T01:35",
-   "ultimo_controllo": "2026-12-22T01:35"
+   "ultimo_controllo": "2026-12-22T02:36"
   },
   {
    "id": "magnago",
@@ -676,7 +686,7 @@
     "risposta 403 da www.icbossibusto.edu.it"
    ],
    "ultimo_ok": "2026-12-21T23:54",
-   "ultimo_controllo": "2026-12-22T02:16"
+   "ultimo_controllo": "2026-12-22T02:36"
   },
   {
    "id": "busto-crespi",
