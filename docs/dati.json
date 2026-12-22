@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-22T05:59",
+ "generato": "2026-12-22T06:19",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -60,8 +60,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T05:19",
-   "ultimo_controllo": "2026-12-22T05:19"
+   "ultimo_ok": "2026-12-22T06:19",
+   "ultimo_controllo": "2026-12-22T06:19"
   },
   {
    "id": "canegrate",
@@ -84,8 +84,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T05:19",
-   "ultimo_controllo": "2026-12-22T05:19"
+   "ultimo_ok": "2026-12-22T06:19",
+   "ultimo_controllo": "2026-12-22T06:19"
   },
   {
    "id": "bustogarolfo",
@@ -155,8 +155,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T05:19",
-   "ultimo_controllo": "2026-12-22T05:19"
+   "ultimo_ok": "2026-12-22T06:19",
+   "ultimo_controllo": "2026-12-22T06:19"
   },
   {
    "id": "legnano-carducci",
@@ -203,8 +203,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T05:19",
-   "ultimo_controllo": "2026-12-22T05:19"
+   "ultimo_ok": "2026-12-22T06:19",
+   "ultimo_controllo": "2026-12-22T06:19"
   },
   {
    "id": "cerro",
@@ -275,8 +275,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-22T05:19",
-   "ultimo_controllo": "2026-12-22T05:19"
+   "ultimo_ok": "2026-12-22T06:19",
+   "ultimo_controllo": "2026-12-22T06:19"
   },
   {
    "id": "magnago",
@@ -674,7 +674,7 @@
     "risposta 403 da www.icbossibusto.edu.it"
    ],
    "ultimo_ok": "2026-12-21T23:54",
-   "ultimo_controllo": "2026-12-22T05:59"
+   "ultimo_controllo": "2026-12-22T06:19"
   },
   {
    "id": "busto-crespi",
