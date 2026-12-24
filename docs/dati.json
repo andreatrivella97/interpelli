@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-24T23:47",
+ "generato": "2026-12-25T00:07",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -38,7 +38,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-24T18:43",
-   "ultimo_controllo": "2026-12-24T23:47"
+   "ultimo_controllo": "2026-12-25T00:07"
   },
   {
    "id": "sanvittore",
@@ -60,12 +60,13 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
+   "stato": "errore",
    "errori": [
-    "risposta 503 da serviziweb.axioscloud.it"
+    "risposta 503 da serviziweb.axioscloud.it",
+    "ConnectTimeout da www.icscarducci.edu.it"
    ],
    "ultimo_ok": "2026-12-24T19:23",
-   "ultimo_controllo": "2026-12-24T23:47"
+   "ultimo_controllo": "2026-12-25T00:07"
   },
   {
    "id": "canegrate",
@@ -86,12 +87,13 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
+   "stato": "errore",
    "errori": [
-    "risposta 503 da serviziweb.axioscloud.it"
+    "risposta 503 da serviziweb.axioscloud.it",
+    "ConnectTimeout da www.icscanegrate.edu.it"
    ],
    "ultimo_ok": "2026-12-24T19:23",
-   "ultimo_controllo": "2026-12-24T23:47"
+   "ultimo_controllo": "2026-12-25T00:07"
   },
   {
    "id": "bustogarolfo",
@@ -140,7 +142,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-24T18:43",
-   "ultimo_controllo": "2026-12-24T23:47"
+   "ultimo_controllo": "2026-12-25T00:07"
   },
   {
    "id": "legnano-bonvesin",
@@ -161,12 +163,13 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
+   "stato": "errore",
    "errori": [
-    "risposta 503 da serviziweb.axioscloud.it"
+    "risposta 503 da serviziweb.axioscloud.it",
+    "ConnectTimeout da www.icsbonvesin.edu.it"
    ],
    "ultimo_ok": "2026-12-24T19:23",
-   "ultimo_controllo": "2026-12-24T23:47"
+   "ultimo_controllo": "2026-12-25T00:07"
   },
   {
    "id": "legnano-carducci",
@@ -192,7 +195,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-24T18:43",
-   "ultimo_controllo": "2026-12-24T23:47"
+   "ultimo_controllo": "2026-12-25T00:07"
   },
   {
    "id": "legnano-salici",
@@ -213,12 +216,13 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
+   "stato": "errore",
    "errori": [
-    "risposta 503 da serviziweb.axioscloud.it"
+    "risposta 503 da serviziweb.axioscloud.it",
+    "ConnectTimeout da www.icsviadeisalici.edu.it"
    ],
    "ultimo_ok": "2026-12-24T19:23",
-   "ultimo_controllo": "2026-12-24T23:47"
+   "ultimo_controllo": "2026-12-25T00:07"
   },
   {
    "id": "cerro",
@@ -244,7 +248,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-24T18:43",
-   "ultimo_controllo": "2026-12-24T23:47"
+   "ultimo_controllo": "2026-12-25T00:07"
   },
   {
    "id": "rescaldina-manzoni",
@@ -270,7 +274,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-24T18:43",
-   "ultimo_controllo": "2026-12-24T23:47"
+   "ultimo_controllo": "2026-12-25T00:07"
   },
   {
    "id": "rescaldina-alighieri",
@@ -291,12 +295,13 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
+   "stato": "errore",
    "errori": [
-    "risposta 503 da serviziweb.axioscloud.it"
+    "risposta 503 da serviziweb.axioscloud.it",
+    "ConnectTimeout da www.alighierirescaldina.edu.it"
    ],
    "ultimo_ok": "2026-12-24T19:23",
-   "ultimo_controllo": "2026-12-24T23:47"
+   "ultimo_controllo": "2026-12-25T00:07"
   },
   {
    "id": "magnago",
@@ -322,7 +327,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-24T18:43",
-   "ultimo_controllo": "2026-12-24T23:47"
+   "ultimo_controllo": "2026-12-25T00:07"
   },
   {
    "id": "arconate",
@@ -415,7 +420,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-24T18:43",
-   "ultimo_controllo": "2026-12-24T23:47"
+   "ultimo_controllo": "2026-12-25T00:07"
   },
   {
    "id": "arluno",
@@ -441,7 +446,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-24T18:43",
-   "ultimo_controllo": "2026-12-24T23:47"
+   "ultimo_controllo": "2026-12-25T00:07"
   },
   {
    "id": "bareggio",
@@ -467,7 +472,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-24T18:43",
-   "ultimo_controllo": "2026-12-24T23:47"
+   "ultimo_controllo": "2026-12-25T00:07"
   },
   {
    "id": "pogliano",
@@ -490,7 +495,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-24T18:43",
-   "ultimo_controllo": "2026-12-24T23:47"
+   "ultimo_controllo": "2026-12-25T00:07"
   },
   {
    "id": "lainate-lamarmora",
@@ -512,7 +517,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-24T18:43",
-   "ultimo_controllo": "2026-12-24T23:47"
+   "ultimo_controllo": "2026-12-25T00:07"
   },
   {
    "id": "lainate-cairoli",
@@ -538,7 +543,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-24T18:43",
-   "ultimo_controllo": "2026-12-24T23:47"
+   "ultimo_controllo": "2026-12-25T00:07"
   },
   {
    "id": "rho-deandre",
@@ -565,7 +570,7 @@
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
    "ultimo_ok": "2026-12-24T19:03",
-   "ultimo_controllo": "2026-12-24T23:47"
+   "ultimo_controllo": "2026-12-25T00:07"
   },
   {
    "id": "rho-grossi",
@@ -591,7 +596,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-24T19:03",
-   "ultimo_controllo": "2026-12-24T23:47"
+   "ultimo_controllo": "2026-12-25T00:07"
   },
   {
    "id": "rho-annafrank",
@@ -618,7 +623,7 @@
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
    "ultimo_ok": "2026-12-24T19:03",
-   "ultimo_controllo": "2026-12-24T23:47"
+   "ultimo_controllo": "2026-12-25T00:07"
   },
   {
    "id": "rho-franceschini",
@@ -644,7 +649,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-24T19:03",
-   "ultimo_controllo": "2026-12-24T23:47"
+   "ultimo_controllo": "2026-12-25T00:07"
   },
   {
    "id": "milano-consolemarcello",
@@ -670,7 +675,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-24T18:43",
-   "ultimo_controllo": "2026-12-24T23:47"
+   "ultimo_controllo": "2026-12-25T00:07"
   },
   {
    "id": "busto-bertacchi",
@@ -761,8 +766,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-24T23:05",
-   "ultimo_controllo": "2026-12-24T23:05"
+   "ultimo_ok": "2026-12-25T00:07",
+   "ultimo_controllo": "2026-12-25T00:07"
   },
   {
    "id": "busto-galilei",
@@ -811,7 +816,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-24T18:43",
-   "ultimo_controllo": "2026-12-24T23:47"
+   "ultimo_controllo": "2026-12-25T00:07"
   },
   {
    "id": "busto-tommaseo",
@@ -857,7 +862,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-24T18:43",
-   "ultimo_controllo": "2026-12-24T23:47"
+   "ultimo_controllo": "2026-12-25T00:07"
   },
   {
    "id": "olgiate",
@@ -1042,7 +1047,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-24T18:43",
-   "ultimo_controllo": "2026-12-24T23:47"
+   "ultimo_controllo": "2026-12-25T00:07"
   },
   {
    "id": "uboldo",
@@ -1219,84 +1224,6 @@
    "letto": "ocr",
    "nota": null,
    "prima_vista": "2026-12-22T13:44",
-   "iniziale": false,
-   "presente": true
-  },
-  {
-   "id": "3b7869069d10",
-   "scuola": "busto-bossi",
-   "titolo": "Interpello Scuola Primaria posto comune supplenza breve dal 14 al 22.12 - IC Bossi",
-   "url": "https://web.spaggiari.eu/sdg2/Documenti/VAME0022/csht25cp00",
-   "pagina": "https://www.icbossibusto.edu.it/albo-online",
-   "candidatura": null,
-   "fonti": [
-    "albo"
-   ],
-   "pubblicato": "2026-12-10",
-   "scadenza": null,
-   "scadenza_certa": null,
-   "scadenza_prova": null,
-   "chiuso": null,
-   "personale": "docente",
-   "ordini": [
-    "primaria"
-   ],
-   "posti": [
-    {
-     "fine": "2026-12-22",
-     "fine_nota": null,
-     "inizio": null,
-     "intero": false,
-     "ordini": [
-      "primaria"
-     ],
-     "ore": null,
-     "prova": "Interpello Scuola Primaria posto comune supplenza breve dal 14 al 22.12 - IC Bossi",
-     "tipo": "comune"
-    }
-   ],
-   "letto": "non_leggibile",
-   "nota": "allegato su un portale che non consente la lettura automatica",
-   "prima_vista": "2026-12-10T13:46",
-   "iniziale": false,
-   "presente": true
-  },
-  {
-   "id": "a400135ef8c2",
-   "scuola": "saronno-militi",
-   "titolo": "INTERPELLO POSTO COMUNE SCUOLA PRIMARIA",
-   "url": "https://web.spaggiari.eu/sdg2/Documenti/VAME0044/85qutm9gg8",
-   "pagina": "https://www.icsmiliti.edu.it/albo-online",
-   "candidatura": null,
-   "fonti": [
-    "albo"
-   ],
-   "pubblicato": "2026-12-10",
-   "scadenza": null,
-   "scadenza_certa": null,
-   "scadenza_prova": null,
-   "chiuso": null,
-   "personale": "docente",
-   "ordini": [
-    "primaria"
-   ],
-   "posti": [
-    {
-     "fine": null,
-     "fine_nota": null,
-     "inizio": null,
-     "intero": false,
-     "ordini": [
-      "primaria"
-     ],
-     "ore": null,
-     "prova": "INTERPELLO POSTO COMUNE SCUOLA PRIMARIA",
-     "tipo": "comune"
-    }
-   ],
-   "letto": "non_leggibile",
-   "nota": "allegato su un portale che non consente la lettura automatica",
-   "prima_vista": "2026-12-10T15:47",
    "iniziale": false,
    "presente": true
   },
