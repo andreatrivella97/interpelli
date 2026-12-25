@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-25T17:19",
+ "generato": "2026-12-25T17:52",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -38,7 +38,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-25T14:17",
-   "ultimo_controllo": "2026-12-25T17:19"
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "sanvittore",
@@ -65,7 +65,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-25T13:36",
-   "ultimo_controllo": "2026-12-25T17:19"
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "canegrate",
@@ -91,7 +91,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-25T13:36",
-   "ultimo_controllo": "2026-12-25T17:19"
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "bustogarolfo",
@@ -110,8 +110,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T16:58",
-   "ultimo_controllo": "2026-12-25T16:58"
+   "ultimo_ok": "2026-12-25T17:52",
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "legnano-manzoni",
@@ -140,7 +140,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-25T14:17",
-   "ultimo_controllo": "2026-12-25T17:19"
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "legnano-bonvesin",
@@ -166,7 +166,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-25T13:36",
-   "ultimo_controllo": "2026-12-25T17:19"
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "legnano-carducci",
@@ -189,11 +189,10 @@
    "nota": null,
    "stato": "parziale",
    "errori": [
-    "risposta 503 da serviziweb.axioscloud.it",
-    "la pagina non elenca piu' avvisi: forse e' cambiata"
+    "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-25T14:17",
-   "ultimo_controllo": "2026-12-25T17:19"
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "legnano-salici",
@@ -219,7 +218,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-25T13:36",
-   "ultimo_controllo": "2026-12-25T17:19"
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "cerro",
@@ -245,7 +244,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-25T14:17",
-   "ultimo_controllo": "2026-12-25T17:19"
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "rescaldina-manzoni",
@@ -271,7 +270,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-25T14:17",
-   "ultimo_controllo": "2026-12-25T17:19"
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "rescaldina-alighieri",
@@ -297,7 +296,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-25T13:36",
-   "ultimo_controllo": "2026-12-25T17:19"
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "magnago",
@@ -323,7 +322,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-25T14:17",
-   "ultimo_controllo": "2026-12-25T17:19"
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "arconate",
@@ -343,8 +342,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T16:58",
-   "ultimo_controllo": "2026-12-25T16:58"
+   "ultimo_ok": "2026-12-25T17:52",
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "cuggiono",
@@ -363,8 +362,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T16:58",
-   "ultimo_controllo": "2026-12-25T16:58"
+   "ultimo_ok": "2026-12-25T17:52",
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "marcallo",
@@ -388,8 +387,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T16:58",
-   "ultimo_controllo": "2026-12-25T16:58"
+   "ultimo_ok": "2026-12-25T17:52",
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "ossona",
@@ -416,7 +415,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-25T14:17",
-   "ultimo_controllo": "2026-12-25T17:19"
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "arluno",
@@ -442,7 +441,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-25T14:17",
-   "ultimo_controllo": "2026-12-25T17:19"
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "bareggio",
@@ -468,7 +467,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-25T14:17",
-   "ultimo_controllo": "2026-12-25T17:19"
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "pogliano",
@@ -491,7 +490,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-25T14:17",
-   "ultimo_controllo": "2026-12-25T17:19"
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "lainate-lamarmora",
@@ -513,7 +512,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-25T14:17",
-   "ultimo_controllo": "2026-12-25T17:19"
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "lainate-cairoli",
@@ -539,7 +538,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-25T14:17",
-   "ultimo_controllo": "2026-12-25T17:19"
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "rho-deandre",
@@ -560,13 +559,13 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "errore",
+   "stato": "parziale",
    "errori": [
     "risposta 503 da serviziweb.axioscloud.it",
-    "ConnectTimeout da www.icdeandrerho.edu.it"
+    "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
    "ultimo_ok": "2026-12-25T14:17",
-   "ultimo_controllo": "2026-12-25T17:19"
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "rho-grossi",
@@ -587,13 +586,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "errore",
+   "stato": "parziale",
    "errori": [
-    "risposta 503 da serviziweb.axioscloud.it",
-    "ConnectionError da www.icgrossirho.edu.it"
+    "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-25T14:17",
-   "ultimo_controllo": "2026-12-25T17:19"
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "rho-annafrank",
@@ -614,13 +612,13 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "errore",
+   "stato": "parziale",
    "errori": [
     "risposta 503 da serviziweb.axioscloud.it",
-    "ConnectTimeout da www.icsannafrankrho.edu.it"
+    "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
    "ultimo_ok": "2026-12-25T14:17",
-   "ultimo_controllo": "2026-12-25T17:19"
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "rho-franceschini",
@@ -641,13 +639,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "errore",
+   "stato": "parziale",
    "errori": [
-    "risposta 503 da serviziweb.axioscloud.it",
-    "ConnectTimeout da www.icsfranceschini.edu.it"
+    "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-25T14:17",
-   "ultimo_controllo": "2026-12-25T17:19"
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "milano-consolemarcello",
@@ -673,7 +670,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-25T14:17",
-   "ultimo_controllo": "2026-12-25T17:19"
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "busto-bertacchi",
@@ -696,8 +693,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T16:58",
-   "ultimo_controllo": "2026-12-25T16:58"
+   "ultimo_ok": "2026-12-25T17:52",
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "busto-bossi",
@@ -716,8 +713,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T16:58",
-   "ultimo_controllo": "2026-12-25T16:58"
+   "ultimo_ok": "2026-12-25T17:52",
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "busto-crespi",
@@ -740,8 +737,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T16:58",
-   "ultimo_controllo": "2026-12-25T16:58"
+   "ultimo_ok": "2026-12-25T17:52",
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "busto-deamicis",
@@ -762,12 +759,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
-   "errori": [
-    "risposta inattesa da icdeamicis.edu.it"
-   ],
-   "ultimo_ok": "2026-12-25T16:18",
-   "ultimo_controllo": "2026-12-25T17:19"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-25T17:52",
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "busto-galilei",
@@ -789,8 +784,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T16:58",
-   "ultimo_controllo": "2026-12-25T16:58"
+   "ultimo_ok": "2026-12-25T17:52",
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "busto-pertini",
@@ -816,7 +811,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-25T14:17",
-   "ultimo_controllo": "2026-12-25T17:19"
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "busto-tommaseo",
@@ -835,8 +830,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T16:58",
-   "ultimo_controllo": "2026-12-25T16:58"
+   "ultimo_ok": "2026-12-25T17:52",
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "castellanza",
@@ -862,7 +857,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-25T14:17",
-   "ultimo_controllo": "2026-12-25T17:19"
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "olgiate",
@@ -884,8 +879,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T16:58",
-   "ultimo_controllo": "2026-12-25T16:58"
+   "ultimo_ok": "2026-12-25T17:52",
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "gorlaminore",
@@ -909,8 +904,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T16:58",
-   "ultimo_controllo": "2026-12-25T16:58"
+   "ultimo_ok": "2026-12-25T17:52",
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "solbiate",
@@ -934,8 +929,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T16:58",
-   "ultimo_controllo": "2026-12-25T16:58"
+   "ultimo_ok": "2026-12-25T17:52",
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "fagnano",
@@ -954,8 +949,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T16:58",
-   "ultimo_controllo": "2026-12-25T16:58"
+   "ultimo_ok": "2026-12-25T17:52",
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "gerenzano",
@@ -977,8 +972,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T16:58",
-   "ultimo_controllo": "2026-12-25T16:58"
+   "ultimo_ok": "2026-12-25T17:52",
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "saronno-militi",
@@ -997,8 +992,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T16:58",
-   "ultimo_controllo": "2026-12-25T16:58"
+   "ultimo_ok": "2026-12-25T17:52",
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "saronno-moro",
@@ -1020,8 +1015,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T16:58",
-   "ultimo_controllo": "2026-12-25T16:58"
+   "ultimo_ok": "2026-12-25T17:52",
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "saronno-davinci",
@@ -1047,7 +1042,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-25T14:17",
-   "ultimo_controllo": "2026-12-25T17:19"
+   "ultimo_controllo": "2026-12-25T17:52"
   },
   {
    "id": "uboldo",
@@ -1066,8 +1061,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T16:58",
-   "ultimo_controllo": "2026-12-25T16:58"
+   "ultimo_ok": "2026-12-25T17:52",
+   "ultimo_controllo": "2026-12-25T17:52"
   }
  ],
  "avvisi": [
@@ -1264,84 +1259,6 @@
    "nota": null,
    "prima_vista": "2026-10-16T14:05",
    "iniziale": false,
-   "presente": true
-  },
-  {
-   "id": "6a92aa67fc4e",
-   "scuola": "rho-annafrank",
-   "titolo": "Interpello N.6 Primaria supplenza breve comune 2026 2027",
-   "url": "https://www.trasparenzascuole.it/Ajax/SD_UploadDownloadHandler.aspx?cid=7e57103f-c127-4a4b-8d9c-2097f0dbc1b4&folder=APD&storagefilename=c317caf1-b397-4514-bc9e-5a1541d5cbfe&sourcefilename=dGltYnJhdG9fZmlybWF0b19JbnRlcnBlbGxvX04uNl9QcmltYXJpYV9zdXBwbGVuemFfYnJldmVfY29tdW5lXzIwMjZfMjAyNy5wZGYucGFkZXMucGRm",
-   "pagina": "https://www.icsannafrankrho.edu.it/",
-   "candidatura": null,
-   "fonti": [
-    "pagina"
-   ],
-   "pubblicato": null,
-   "scadenza": null,
-   "scadenza_certa": null,
-   "scadenza_prova": null,
-   "chiuso": null,
-   "personale": "docente",
-   "ordini": [
-    "primaria"
-   ],
-   "posti": [
-    {
-     "fine": null,
-     "fine_nota": null,
-     "inizio": null,
-     "intero": false,
-     "ordini": [
-      "primaria"
-     ],
-     "ore": null,
-     "prova": "Interpello N.6 Primaria supplenza breve comune 2026 2027",
-     "tipo": "comune"
-    }
-   ],
-   "letto": "non_leggibile",
-   "nota": "allegato su un portale che non consente la lettura automatica",
-   "prima_vista": "2026-10-03T00:06",
-   "iniziale": true,
-   "presente": true
-  },
-  {
-   "id": "d4d836c4377c",
-   "scuola": "rho-deandre",
-   "titolo": "INTERPELLO N. 7 POSTI DI SOSTEGNO SULLA SCUOLA PRIMARIA FINO AL 30/06/27",
-   "url": "https://www.trasparenzascuole.it/Ajax/SD_UploadDownloadHandler.aspx?cid=5c83ec6d-c898-4ab2-8b53-1ed341b90599&folder=APD&storagefilename=cac412c5-c771-4599-aeed-f74020c705c1.pdf&sourcefilename=dGltYnJhdG9fSU5URVJQRUxMT19OLl83X1BPU1RJX0RJX1NPU1RFR05PX1NVTExBX1NDVU9MQV9QUklNQVJJQV9GSU5PX0FMXzMwXzA2XzI3LnBkZg%3d%3d",
-   "pagina": "https://www.icdeandrerho.edu.it/",
-   "candidatura": null,
-   "fonti": [
-    "pagina"
-   ],
-   "pubblicato": null,
-   "scadenza": null,
-   "scadenza_certa": null,
-   "scadenza_prova": null,
-   "chiuso": null,
-   "personale": "docente",
-   "ordini": [
-    "primaria"
-   ],
-   "posti": [
-    {
-     "fine": "2027-06-30",
-     "fine_nota": null,
-     "inizio": null,
-     "intero": false,
-     "ordini": [
-      "primaria"
-     ],
-     "ore": null,
-     "prova": "INTERPELLO N. 7 POSTI DI SOSTEGNO SULLA SCUOLA PRIMARIA FINO AL 30/06/27",
-     "tipo": "sostegno"
-    }
-   ],
-   "letto": "non_leggibile",
-   "nota": "allegato su un portale che non consente la lettura automatica",
-   "prima_vista": "2026-10-03T00:06",
-   "iniziale": true,
    "presente": true
   }
  ]
