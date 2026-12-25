@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-25T14:17",
+ "generato": "2026-12-25T14:37",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -58,10 +58,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "ok",
-   "errori": [],
+   "stato": "parziale",
+   "errori": [
+    "risposta 503 da serviziweb.axioscloud.it"
+   ],
    "ultimo_ok": "2026-12-25T13:36",
-   "ultimo_controllo": "2026-12-25T13:36"
+   "ultimo_controllo": "2026-12-25T14:37"
   },
   {
    "id": "canegrate",
@@ -82,10 +84,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "ok",
-   "errori": [],
+   "stato": "parziale",
+   "errori": [
+    "risposta 503 da serviziweb.axioscloud.it"
+   ],
    "ultimo_ok": "2026-12-25T13:36",
-   "ultimo_controllo": "2026-12-25T13:36"
+   "ultimo_controllo": "2026-12-25T14:37"
   },
   {
    "id": "bustogarolfo",
@@ -153,10 +157,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "ok",
-   "errori": [],
+   "stato": "parziale",
+   "errori": [
+    "risposta 503 da serviziweb.axioscloud.it"
+   ],
    "ultimo_ok": "2026-12-25T13:36",
-   "ultimo_controllo": "2026-12-25T13:36"
+   "ultimo_controllo": "2026-12-25T14:37"
   },
   {
    "id": "legnano-carducci",
@@ -201,10 +207,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "ok",
-   "errori": [],
+   "stato": "parziale",
+   "errori": [
+    "risposta 503 da serviziweb.axioscloud.it"
+   ],
    "ultimo_ok": "2026-12-25T13:36",
-   "ultimo_controllo": "2026-12-25T13:36"
+   "ultimo_controllo": "2026-12-25T14:37"
   },
   {
    "id": "cerro",
@@ -273,10 +281,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "ok",
-   "errori": [],
+   "stato": "parziale",
+   "errori": [
+    "risposta 503 da serviziweb.axioscloud.it"
+   ],
    "ultimo_ok": "2026-12-25T13:36",
-   "ultimo_controllo": "2026-12-25T13:36"
+   "ultimo_controllo": "2026-12-25T14:37"
   },
   {
    "id": "magnago",
