@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-25T08:12",
+ "generato": "2026-12-25T08:33",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -717,10 +717,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "ok",
-   "errori": [],
+   "stato": "parziale",
+   "errori": [
+    "risposta inattesa da icdeamicis.edu.it"
+   ],
    "ultimo_ok": "2026-12-25T07:32",
-   "ultimo_controllo": "2026-12-25T07:32"
+   "ultimo_controllo": "2026-12-25T08:33"
   },
   {
    "id": "busto-galilei",
