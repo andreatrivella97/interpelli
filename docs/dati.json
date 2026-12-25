@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-25T14:37",
+ "generato": "2026-12-25T14:57",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -63,7 +63,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-25T13:36",
-   "ultimo_controllo": "2026-12-25T14:37"
+   "ultimo_controllo": "2026-12-25T14:57"
   },
   {
    "id": "canegrate",
@@ -89,7 +89,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-25T13:36",
-   "ultimo_controllo": "2026-12-25T14:37"
+   "ultimo_controllo": "2026-12-25T14:57"
   },
   {
    "id": "bustogarolfo",
@@ -108,8 +108,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T13:56",
-   "ultimo_controllo": "2026-12-25T13:56"
+   "ultimo_ok": "2026-12-25T14:57",
+   "ultimo_controllo": "2026-12-25T14:57"
   },
   {
    "id": "legnano-manzoni",
@@ -162,7 +162,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-25T13:36",
-   "ultimo_controllo": "2026-12-25T14:37"
+   "ultimo_controllo": "2026-12-25T14:57"
   },
   {
    "id": "legnano-carducci",
@@ -212,7 +212,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-25T13:36",
-   "ultimo_controllo": "2026-12-25T14:37"
+   "ultimo_controllo": "2026-12-25T14:57"
   },
   {
    "id": "cerro",
@@ -286,7 +286,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2026-12-25T13:36",
-   "ultimo_controllo": "2026-12-25T14:37"
+   "ultimo_controllo": "2026-12-25T14:57"
   },
   {
    "id": "magnago",
@@ -330,8 +330,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T13:56",
-   "ultimo_controllo": "2026-12-25T13:56"
+   "ultimo_ok": "2026-12-25T14:57",
+   "ultimo_controllo": "2026-12-25T14:57"
   },
   {
    "id": "cuggiono",
@@ -350,8 +350,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T13:56",
-   "ultimo_controllo": "2026-12-25T13:56"
+   "ultimo_ok": "2026-12-25T14:57",
+   "ultimo_controllo": "2026-12-25T14:57"
   },
   {
    "id": "marcallo",
@@ -375,8 +375,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T13:56",
-   "ultimo_controllo": "2026-12-25T13:56"
+   "ultimo_ok": "2026-12-25T14:57",
+   "ultimo_controllo": "2026-12-25T14:57"
   },
   {
    "id": "ossona",
@@ -661,8 +661,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T13:56",
-   "ultimo_controllo": "2026-12-25T13:56"
+   "ultimo_ok": "2026-12-25T14:57",
+   "ultimo_controllo": "2026-12-25T14:57"
   },
   {
    "id": "busto-bossi",
@@ -681,8 +681,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T13:56",
-   "ultimo_controllo": "2026-12-25T13:56"
+   "ultimo_ok": "2026-12-25T14:57",
+   "ultimo_controllo": "2026-12-25T14:57"
   },
   {
    "id": "busto-crespi",
@@ -705,8 +705,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T13:56",
-   "ultimo_controllo": "2026-12-25T13:56"
+   "ultimo_ok": "2026-12-25T14:57",
+   "ultimo_controllo": "2026-12-25T14:57"
   },
   {
    "id": "busto-deamicis",
@@ -752,8 +752,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T13:56",
-   "ultimo_controllo": "2026-12-25T13:56"
+   "ultimo_ok": "2026-12-25T14:57",
+   "ultimo_controllo": "2026-12-25T14:57"
   },
   {
    "id": "busto-pertini",
@@ -796,8 +796,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T13:56",
-   "ultimo_controllo": "2026-12-25T13:56"
+   "ultimo_ok": "2026-12-25T14:57",
+   "ultimo_controllo": "2026-12-25T14:57"
   },
   {
    "id": "castellanza",
@@ -843,8 +843,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T13:56",
-   "ultimo_controllo": "2026-12-25T13:56"
+   "ultimo_ok": "2026-12-25T14:57",
+   "ultimo_controllo": "2026-12-25T14:57"
   },
   {
    "id": "gorlaminore",
@@ -868,8 +868,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T13:56",
-   "ultimo_controllo": "2026-12-25T13:56"
+   "ultimo_ok": "2026-12-25T14:57",
+   "ultimo_controllo": "2026-12-25T14:57"
   },
   {
    "id": "solbiate",
@@ -893,8 +893,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T13:56",
-   "ultimo_controllo": "2026-12-25T13:56"
+   "ultimo_ok": "2026-12-25T14:57",
+   "ultimo_controllo": "2026-12-25T14:57"
   },
   {
    "id": "fagnano",
@@ -913,8 +913,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T13:56",
-   "ultimo_controllo": "2026-12-25T13:56"
+   "ultimo_ok": "2026-12-25T14:57",
+   "ultimo_controllo": "2026-12-25T14:57"
   },
   {
    "id": "gerenzano",
@@ -936,8 +936,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T13:56",
-   "ultimo_controllo": "2026-12-25T13:56"
+   "ultimo_ok": "2026-12-25T14:57",
+   "ultimo_controllo": "2026-12-25T14:57"
   },
   {
    "id": "saronno-militi",
@@ -956,8 +956,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T13:56",
-   "ultimo_controllo": "2026-12-25T13:56"
+   "ultimo_ok": "2026-12-25T14:57",
+   "ultimo_controllo": "2026-12-25T14:57"
   },
   {
    "id": "saronno-moro",
@@ -979,8 +979,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T13:56",
-   "ultimo_controllo": "2026-12-25T13:56"
+   "ultimo_ok": "2026-12-25T14:57",
+   "ultimo_controllo": "2026-12-25T14:57"
   },
   {
    "id": "saronno-davinci",
@@ -1023,8 +1023,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-25T13:56",
-   "ultimo_controllo": "2026-12-25T13:56"
+   "ultimo_ok": "2026-12-25T14:57",
+   "ultimo_controllo": "2026-12-25T14:57"
   }
  ],
  "avvisi": [
