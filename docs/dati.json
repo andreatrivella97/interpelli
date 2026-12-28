@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-28T14:23",
+ "generato": "2026-12-28T14:38",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -529,8 +529,8 @@
    "errori": [
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-12-28T13:37",
-   "ultimo_controllo": "2026-12-28T13:37"
+   "ultimo_ok": "2026-12-28T14:38",
+   "ultimo_controllo": "2026-12-28T14:38"
   },
   {
    "id": "rho-grossi",
@@ -553,8 +553,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-28T13:37",
-   "ultimo_controllo": "2026-12-28T13:37"
+   "ultimo_ok": "2026-12-28T14:38",
+   "ultimo_controllo": "2026-12-28T14:38"
   },
   {
    "id": "rho-annafrank",
@@ -579,8 +579,8 @@
    "errori": [
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-12-28T13:37",
-   "ultimo_controllo": "2026-12-28T13:37"
+   "ultimo_ok": "2026-12-28T14:38",
+   "ultimo_controllo": "2026-12-28T14:38"
   },
   {
    "id": "rho-franceschini",
@@ -601,12 +601,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "da_controllare",
-   "errori": [
-    "la pagina non elenca piu' avvisi: forse e' cambiata"
-   ],
-   "ultimo_ok": "2026-12-28T13:37",
-   "ultimo_controllo": "2026-12-28T13:37"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-28T14:38",
+   "ultimo_controllo": "2026-12-28T14:38"
   },
   {
    "id": "milano-consolemarcello",
@@ -1119,28 +1117,28 @@
    ],
    "posti": [
     {
-     "ordini": [
-      "primaria"
-     ],
-     "tipo": "sostegno",
-     "ore": 12,
-     "intero": false,
-     "inizio": null,
      "fine": "2027-06-30",
      "fine_nota": null,
-     "prova": "i le seguenti caratteristiche: N. 1 posto di sostegno scuola primaria 12 ore settimanali ADEE fino al 30/06/2027; N. 1 posto di sostegno scuola primaria"
-    },
-    {
+     "inizio": null,
+     "intero": false,
      "ordini": [
       "primaria"
      ],
-     "tipo": "sostegno",
-     "ore": 24,
-     "intero": false,
-     "inizio": null,
+     "ore": 12,
+     "prova": "i le seguenti caratteristiche: N. 1 posto di sostegno scuola primaria 12 ore settimanali ADEE fino al 30/06/2027; N. 1 posto di sostegno scuola primaria",
+     "tipo": "sostegno"
+    },
+    {
      "fine": "2027-02-23",
      "fine_nota": null,
-     "prova": "anali ADEE fino al 30/06/2027; N. 1 posto di sostegno scuola primaria 24 ore settimanali ADEE fino al 23/02/2027. Tutti gli interessati sono tenuti a pr"
+     "inizio": null,
+     "intero": false,
+     "ordini": [
+      "primaria"
+     ],
+     "ore": 24,
+     "prova": "anali ADEE fino al 30/06/2027; N. 1 posto di sostegno scuola primaria 24 ore settimanali ADEE fino al 23/02/2027. Tutti gli interessati sono tenuti a pr",
+     "tipo": "sostegno"
     }
    ],
    "letto": "testo",
@@ -1225,7 +1223,7 @@
    "nota": null,
    "prima_vista": "2026-12-22T13:44",
    "iniziale": false,
-   "presente": false
+   "presente": true
   },
   {
    "id": "ae58d2e17222",
