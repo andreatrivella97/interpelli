@@ -3235,6 +3235,70 @@
    "ultima_vista": "2026-12-28",
    "url": "https://www.icsfranceschini.edu.it/public/files/2024-2025/Circolari%202024-2025/interpello-EEEE-02-10-2024.pdf.pades.pdf"
   },
+  "1ee64aa90578": {
+   "chiave_titolo": "interpellon2supplenzesostegnoscuolaprimariaprot7867del28122026",
+   "chiavi_file": [
+    "interpellon10"
+   ],
+   "fonti": [
+    "pagina"
+   ],
+   "id": "1ee64aa90578",
+   "iniziale": false,
+   "letti_da": [
+    "pagina:https://www.istitutocomprensivodavinci.edu.it/wp/graduatorie/interpelli/interpelli-a-s-2026-2027/"
+   ],
+   "letto": "testo",
+   "nota": null,
+   "ordini": [
+    "primaria"
+   ],
+   "pagina": "https://www.istitutocomprensivodavinci.edu.it/wp/graduatorie/interpelli/interpelli-a-s-2026-2027/",
+   "personale": "docente",
+   "posti": [
+    {
+     "fine": "2027-06-30",
+     "fine_nota": null,
+     "inizio": null,
+     "intero": false,
+     "ordini": [
+      "primaria"
+     ],
+     "ore": 12,
+     "prova": "i le seguenti caratteristiche: N. 1 posto di sostegno scuola primaria 12 ore settimanali ADEE fino al 30/06/2027; N. 1 posto di sostegno scuola primaria",
+     "tipo": "sostegno"
+    },
+    {
+     "fine": "2027-02-23",
+     "fine_nota": null,
+     "inizio": null,
+     "intero": false,
+     "ordini": [
+      "primaria"
+     ],
+     "ore": 24,
+     "prova": "anali ADEE fino al 30/06/2027; N. 1 posto di sostegno scuola primaria 24 ore settimanali ADEE fino al 23/02/2027. Tutti gli interessati sono tenuti a pr",
+     "tipo": "sostegno"
+    }
+   ],
+   "presente": true,
+   "prima_vista": "2026-12-28T14:23",
+   "provati": [
+    "istitutocomprensivodavinci.edu.it/wp/wp-content/uploads/2026/12/Interpello-n.-10.pdf"
+   ],
+   "pubblicato": "2026-12-28",
+   "regole": 1,
+   "scadenza": "2026-12-29T13:00",
+   "scadenza_prova": "teressati sono tenuti a presentare entro e non oltre le ore 13:00 del 29 dicembre 2026 la propria disponibilità al c",
+   "scuola": "saronno-davinci",
+   "tentativi": 1,
+   "titoli": [
+    "INTERPELLO N. 2 SUPPLENZE SOSTEGNO SCUOLA PRIMARIA prot. 7867 del 28-12-2026"
+   ],
+   "titolo": "INTERPELLO N. 2 SUPPLENZE SOSTEGNO SCUOLA PRIMARIA prot. 7867 del 28-12-2026",
+   "ultima_vista": "2026-12-28",
+   "url": "https://www.istitutocomprensivodavinci.edu.it/wp/wp-content/uploads/2026/12/Interpello-n.-10.pdf"
+  },
   "1f36222b0e41": {
    "chiave_titolo": "interpelloam48icfagnanoolona",
    "chiavi_file": [
@@ -20907,7 +20971,7 @@
      "tipo": "comune"
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-11-26T14:13",
    "provati": [
     "iccarduccilegnano.edu.it/web/wp-content/uploads/2023/12/Decreto_Interpello_del_26-11-2026_supplenza_as_26-27_N._1_POSTO_COMUNE_PRIMARIA_fino_al_03-12-2026.p.pdf"
@@ -23661,8 +23725,8 @@
     "pagina:https://icspellico.edu.it/interpelli-e-mad/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-28T13:17",
-   "ultimo_ok": "2026-12-28T13:17"
+   "ultimo_controllo": "2026-12-28T14:23",
+   "ultimo_ok": "2026-12-28T14:23"
   },
   "bareggio": {
    "conteggi": {
@@ -23675,8 +23739,8 @@
     "wp:": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-28T13:17",
-   "ultimo_ok": "2026-12-28T13:17"
+   "ultimo_controllo": "2026-12-28T14:23",
+   "ultimo_ok": "2026-12-28T14:23"
   },
   "busto-bertacchi": {
    "conteggi": {
@@ -23755,8 +23819,8 @@
     "pagina:https://icpertinibusto.edu.it/argomento/interpello/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-28T13:17",
-   "ultimo_ok": "2026-12-28T13:17"
+   "ultimo_controllo": "2026-12-28T14:23",
+   "ultimo_ok": "2026-12-28T14:23"
   },
   "busto-tommaseo": {
    "conteggi": {
@@ -23807,8 +23871,8 @@
     "pagina:https://istitutocomprensivocastellanza.edu.it/servizi/135-interpelli": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-28T13:17",
-   "ultimo_ok": "2026-12-28T13:17"
+   "ultimo_controllo": "2026-12-28T14:23",
+   "ultimo_ok": "2026-12-28T14:23"
   },
   "cerro": {
    "conteggi": {
@@ -23821,8 +23885,8 @@
     "pagina:https://www.scuoledicerro.edu.it/pagine/interpelli-1": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-28T13:17",
-   "ultimo_ok": "2026-12-28T13:17"
+   "ultimo_controllo": "2026-12-28T14:23",
+   "ultimo_ok": "2026-12-28T14:23"
   },
   "cuggiono": {
    "conteggi": {
@@ -23885,8 +23949,8 @@
     "pagina:https://icscairoli.edu.it/interpelli-nazionali/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-28T13:17",
-   "ultimo_ok": "2026-12-28T13:17"
+   "ultimo_controllo": "2026-12-28T14:23",
+   "ultimo_ok": "2026-12-28T14:23"
   },
   "lainate-lamarmora": {
    "conteggi": {
@@ -23897,8 +23961,8 @@
     "axios:93528430155": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-28T13:17",
-   "ultimo_ok": "2026-12-28T13:17"
+   "ultimo_controllo": "2026-12-28T14:23",
+   "ultimo_ok": "2026-12-28T14:23"
   },
   "legnano-bonvesin": {
    "conteggi": {
@@ -23919,16 +23983,14 @@
     "axios:84005530153": 2,
     "pagina:https://www.iccarduccilegnano.edu.it/servizio/interpello/": 3
    },
-   "errori": [
-    "la pagina non elenca piu' avvisi: forse e' cambiata"
-   ],
+   "errori": [],
    "fonti_viste": {
     "axios:84005530153": "2026-10-03T00:06",
     "pagina:https://www.iccarduccilegnano.edu.it/servizio/interpello/": "2026-10-03T00:06"
    },
-   "stato": "da_controllare",
-   "ultimo_controllo": "2026-12-28T13:17",
-   "ultimo_ok": "2026-12-28T13:17"
+   "stato": "ok",
+   "ultimo_controllo": "2026-12-28T14:23",
+   "ultimo_ok": "2026-12-28T14:23"
   },
   "legnano-manzoni": {
    "conteggi": {
@@ -23941,8 +24003,8 @@
     "pagina:https://icsmanzonilegnano.edu.it/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-28T13:17",
-   "ultimo_ok": "2026-12-28T13:17"
+   "ultimo_controllo": "2026-12-28T14:23",
+   "ultimo_ok": "2026-12-28T14:23"
   },
   "legnano-salici": {
    "conteggi": {
@@ -23969,8 +24031,8 @@
     "pagina:https://icadanegri.edu.it/servizi/274-interpelli-e-mad": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-28T13:17",
-   "ultimo_ok": "2026-12-28T13:17"
+   "ultimo_controllo": "2026-12-28T14:23",
+   "ultimo_ok": "2026-12-28T14:23"
   },
   "marcallo": {
    "conteggi": {
@@ -23997,8 +24059,8 @@
     "pagina:https://www.consolemarcello.edu.it/argomento/interpello/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-28T13:17",
-   "ultimo_ok": "2026-12-28T13:17"
+   "ultimo_controllo": "2026-12-28T14:23",
+   "ultimo_ok": "2026-12-28T14:23"
   },
   "olgiate": {
    "conteggi": {
@@ -24023,8 +24085,8 @@
     "pagina:https://www.icossona.edu.it/?s=interpello": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-28T13:17",
-   "ultimo_ok": "2026-12-28T13:17"
+   "ultimo_controllo": "2026-12-28T14:23",
+   "ultimo_ok": "2026-12-28T14:23"
   },
   "pogliano": {
    "conteggi": {
@@ -24035,8 +24097,8 @@
     "axios:93527530153": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-28T13:17",
-   "ultimo_ok": "2026-12-28T13:17"
+   "ultimo_controllo": "2026-12-28T14:23",
+   "ultimo_ok": "2026-12-28T14:23"
   },
   "rescaldina-alighieri": {
    "conteggi": {
@@ -24063,8 +24125,8 @@
     "pagina:https://www.manzonirescalda.edu.it/interpello/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-28T13:17",
-   "ultimo_ok": "2026-12-28T13:17"
+   "ultimo_controllo": "2026-12-28T14:23",
+   "ultimo_ok": "2026-12-28T14:23"
   },
   "rho-annafrank": {
    "conteggi": {
@@ -24145,7 +24207,7 @@
   "saronno-davinci": {
    "conteggi": {
     "axios:94011740126": 0,
-    "pagina:https://www.istitutocomprensivodavinci.edu.it/wp/graduatorie/interpelli/interpelli-a-s-2026-2027/": 9
+    "pagina:https://www.istitutocomprensivodavinci.edu.it/wp/graduatorie/interpelli/interpelli-a-s-2026-2027/": 10
    },
    "errori": [],
    "fonti_viste": {
@@ -24153,8 +24215,8 @@
     "pagina:https://www.istitutocomprensivodavinci.edu.it/wp/graduatorie/interpelli/interpelli-a-s-2026-2027/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-28T13:17",
-   "ultimo_ok": "2026-12-28T13:17"
+   "ultimo_controllo": "2026-12-28T14:23",
+   "ultimo_ok": "2026-12-28T14:23"
   },
   "saronno-militi": {
    "conteggi": {
@@ -24217,8 +24279,8 @@
     "pagina:https://icvillacortese.edu.it/servizio/invio-mad/": "2026-10-03T00:06"
    },
    "stato": "ok",
-   "ultimo_controllo": "2026-12-28T13:17",
-   "ultimo_ok": "2026-12-28T13:17"
+   "ultimo_controllo": "2026-12-28T14:23",
+   "ultimo_ok": "2026-12-28T14:23"
   }
  },
  "versione": 1
