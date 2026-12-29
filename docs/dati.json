@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-29T14:25",
+ "generato": "2026-12-29T14:45",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -38,7 +38,7 @@
     "risposta 403 da icvillacortese.edu.it"
    ],
    "ultimo_ok": "2026-12-28T16:19",
-   "ultimo_controllo": "2026-12-29T14:25"
+   "ultimo_controllo": "2026-12-29T14:45"
   },
   {
    "id": "sanvittore",
@@ -345,7 +345,7 @@
     "risposta 403 da istitutocomprensivocuggiono.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-29T14:25"
+   "ultimo_controllo": "2026-12-29T14:45"
   },
   {
    "id": "marcallo",
@@ -372,7 +372,7 @@
     "risposta 403 da icmarcallo.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-29T14:25"
+   "ultimo_controllo": "2026-12-29T14:45"
   },
   {
    "id": "ossona",
@@ -423,7 +423,7 @@
     "risposta 403 da icspellico.edu.it"
    ],
    "ultimo_ok": "2026-12-28T16:19",
-   "ultimo_controllo": "2026-12-29T14:25"
+   "ultimo_controllo": "2026-12-29T14:45"
   },
   {
    "id": "bareggio",
@@ -708,7 +708,7 @@
     "risposta 403 da comprensivocrespi.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-29T14:25"
+   "ultimo_controllo": "2026-12-29T14:45"
   },
   {
    "id": "busto-deamicis",
@@ -731,8 +731,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T13:44",
-   "ultimo_controllo": "2026-12-29T13:44"
+   "ultimo_ok": "2026-12-29T14:45",
+   "ultimo_controllo": "2026-12-29T14:45"
   },
   {
    "id": "busto-galilei",
@@ -898,7 +898,7 @@
     "risposta 403 da icmoro.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-29T14:25"
+   "ultimo_controllo": "2026-12-29T14:45"
   },
   {
    "id": "fagnano",
