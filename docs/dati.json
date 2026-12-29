@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-29T08:54",
+ "generato": "2026-12-29T10:01",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -38,7 +38,7 @@
     "risposta 403 da icvillacortese.edu.it"
    ],
    "ultimo_ok": "2026-12-28T16:19",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "sanvittore",
@@ -62,8 +62,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "canegrate",
@@ -86,8 +86,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "bustogarolfo",
@@ -106,8 +106,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "legnano-manzoni",
@@ -133,8 +133,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "legnano-bonvesin",
@@ -157,8 +157,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "legnano-carducci",
@@ -179,10 +179,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "ok",
-   "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "stato": "da_controllare",
+   "errori": [
+    "la pagina non elenca piu' avvisi: forse e' cambiata"
+   ],
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "legnano-salici",
@@ -205,8 +207,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "cerro",
@@ -229,8 +231,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "rescaldina-manzoni",
@@ -253,8 +255,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "rescaldina-alighieri",
@@ -277,8 +279,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "magnago",
@@ -301,8 +303,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "arconate",
@@ -322,8 +324,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "cuggiono",
@@ -345,7 +347,7 @@
     "risposta 403 da istitutocomprensivocuggiono.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "marcallo",
@@ -372,7 +374,7 @@
     "risposta 403 da icmarcallo.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "ossona",
@@ -396,8 +398,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "arluno",
@@ -423,7 +425,7 @@
     "risposta 403 da icspellico.edu.it"
    ],
    "ultimo_ok": "2026-12-28T16:19",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "bareggio",
@@ -446,8 +448,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "pogliano",
@@ -467,8 +469,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "lainate-lamarmora",
@@ -487,8 +489,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "lainate-cairoli",
@@ -511,8 +513,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "rho-deandre",
@@ -533,12 +535,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "da_controllare",
+   "stato": "parziale",
    "errori": [
-    "la pagina non elenca piu' avvisi: forse e' cambiata"
+    "ConnectTimeout da www.icdeandrerho.edu.it"
    ],
    "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "rho-grossi",
@@ -559,10 +561,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "ok",
-   "errori": [],
+   "stato": "parziale",
+   "errori": [
+    "ConnectionError da www.icgrossirho.edu.it"
+   ],
    "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "rho-annafrank",
@@ -583,12 +587,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "da_controllare",
+   "stato": "parziale",
    "errori": [
-    "la pagina non elenca piu' avvisi: forse e' cambiata"
+    "ConnectTimeout da www.icsannafrankrho.edu.it"
    ],
    "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "rho-franceschini",
@@ -609,10 +613,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "ok",
-   "errori": [],
+   "stato": "parziale",
+   "errori": [
+    "ConnectTimeout da www.icsfranceschini.edu.it"
+   ],
    "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "milano-consolemarcello",
@@ -635,8 +641,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "busto-bertacchi",
@@ -659,8 +665,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "busto-bossi",
@@ -679,8 +685,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "busto-crespi",
@@ -706,7 +712,7 @@
     "risposta 403 da comprensivocrespi.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "busto-deamicis",
@@ -727,10 +733,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "ok",
-   "errori": [],
+   "stato": "parziale",
+   "errori": [
+    "risposta inattesa da icdeamicis.edu.it"
+   ],
    "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "busto-galilei",
@@ -752,8 +760,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "busto-pertini",
@@ -776,8 +784,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "busto-tommaseo",
@@ -796,8 +804,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "castellanza",
@@ -820,8 +828,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "olgiate",
@@ -843,8 +851,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "gorlaminore",
@@ -868,8 +876,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "solbiate",
@@ -896,7 +904,7 @@
     "risposta 403 da icmoro.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "fagnano",
@@ -915,8 +923,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "gerenzano",
@@ -938,8 +946,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "saronno-militi",
@@ -958,8 +966,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "saronno-moro",
@@ -981,8 +989,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "saronno-davinci",
@@ -1005,8 +1013,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   },
   {
    "id": "uboldo",
@@ -1025,8 +1033,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T08:54",
-   "ultimo_controllo": "2026-12-29T08:54"
+   "ultimo_ok": "2026-12-29T10:01",
+   "ultimo_controllo": "2026-12-29T10:01"
   }
  ],
  "avvisi": [
@@ -1274,6 +1282,84 @@
    "nota": null,
    "prima_vista": "2026-10-16T14:05",
    "iniziale": false,
+   "presente": true
+  },
+  {
+   "id": "6a92aa67fc4e",
+   "scuola": "rho-annafrank",
+   "titolo": "Interpello N.6 Primaria supplenza breve comune 2026 2027",
+   "url": "https://www.trasparenzascuole.it/Ajax/SD_UploadDownloadHandler.aspx?cid=7e57103f-c127-4a4b-8d9c-2097f0dbc1b4&folder=APD&storagefilename=c317caf1-b397-4514-bc9e-5a1541d5cbfe&sourcefilename=dGltYnJhdG9fZmlybWF0b19JbnRlcnBlbGxvX04uNl9QcmltYXJpYV9zdXBwbGVuemFfYnJldmVfY29tdW5lXzIwMjZfMjAyNy5wZGYucGFkZXMucGRm",
+   "pagina": "https://www.icsannafrankrho.edu.it/",
+   "candidatura": null,
+   "fonti": [
+    "pagina"
+   ],
+   "pubblicato": null,
+   "scadenza": null,
+   "scadenza_certa": null,
+   "scadenza_prova": null,
+   "chiuso": null,
+   "personale": "docente",
+   "ordini": [
+    "primaria"
+   ],
+   "posti": [
+    {
+     "fine": null,
+     "fine_nota": null,
+     "inizio": null,
+     "intero": false,
+     "ordini": [
+      "primaria"
+     ],
+     "ore": null,
+     "prova": "Interpello N.6 Primaria supplenza breve comune 2026 2027",
+     "tipo": "comune"
+    }
+   ],
+   "letto": "non_leggibile",
+   "nota": "allegato su un portale che non consente la lettura automatica",
+   "prima_vista": "2026-10-03T00:06",
+   "iniziale": true,
+   "presente": true
+  },
+  {
+   "id": "d4d836c4377c",
+   "scuola": "rho-deandre",
+   "titolo": "INTERPELLO N. 7 POSTI DI SOSTEGNO SULLA SCUOLA PRIMARIA FINO AL 30/06/27",
+   "url": "https://www.trasparenzascuole.it/Ajax/SD_UploadDownloadHandler.aspx?cid=5c83ec6d-c898-4ab2-8b53-1ed341b90599&folder=APD&storagefilename=cac412c5-c771-4599-aeed-f74020c705c1.pdf&sourcefilename=dGltYnJhdG9fSU5URVJQRUxMT19OLl83X1BPU1RJX0RJX1NPU1RFR05PX1NVTExBX1NDVU9MQV9QUklNQVJJQV9GSU5PX0FMXzMwXzA2XzI3LnBkZg%3d%3d",
+   "pagina": "https://www.icdeandrerho.edu.it/",
+   "candidatura": null,
+   "fonti": [
+    "pagina"
+   ],
+   "pubblicato": null,
+   "scadenza": null,
+   "scadenza_certa": null,
+   "scadenza_prova": null,
+   "chiuso": null,
+   "personale": "docente",
+   "ordini": [
+    "primaria"
+   ],
+   "posti": [
+    {
+     "fine": "2027-06-30",
+     "fine_nota": null,
+     "inizio": null,
+     "intero": false,
+     "ordini": [
+      "primaria"
+     ],
+     "ore": null,
+     "prova": "INTERPELLO N. 7 POSTI DI SOSTEGNO SULLA SCUOLA PRIMARIA FINO AL 30/06/27",
+     "tipo": "sostegno"
+    }
+   ],
+   "letto": "non_leggibile",
+   "nota": "allegato su un portale che non consente la lettura automatica",
+   "prima_vista": "2026-10-03T00:06",
+   "iniziale": true,
    "presente": true
   }
  ]
