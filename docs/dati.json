@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-29T13:04",
+ "generato": "2026-12-29T13:24",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -38,7 +38,7 @@
     "risposta 403 da icvillacortese.edu.it"
    ],
    "ultimo_ok": "2026-12-28T16:19",
-   "ultimo_controllo": "2026-12-29T13:04"
+   "ultimo_controllo": "2026-12-29T13:24"
   },
   {
    "id": "sanvittore",
@@ -347,7 +347,7 @@
     "risposta 403 da istitutocomprensivocuggiono.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-29T13:04"
+   "ultimo_controllo": "2026-12-29T13:24"
   },
   {
    "id": "marcallo",
@@ -374,7 +374,7 @@
     "risposta 403 da icmarcallo.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-29T13:04"
+   "ultimo_controllo": "2026-12-29T13:24"
   },
   {
    "id": "ossona",
@@ -425,7 +425,7 @@
     "risposta 403 da icspellico.edu.it"
    ],
    "ultimo_ok": "2026-12-28T16:19",
-   "ultimo_controllo": "2026-12-29T13:04"
+   "ultimo_controllo": "2026-12-29T13:24"
   },
   {
    "id": "bareggio",
@@ -539,8 +539,8 @@
    "errori": [
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-12-29T12:23",
-   "ultimo_controllo": "2026-12-29T12:23"
+   "ultimo_ok": "2026-12-29T13:24",
+   "ultimo_controllo": "2026-12-29T13:24"
   },
   {
    "id": "rho-grossi",
@@ -563,8 +563,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T12:23",
-   "ultimo_controllo": "2026-12-29T12:23"
+   "ultimo_ok": "2026-12-29T13:24",
+   "ultimo_controllo": "2026-12-29T13:24"
   },
   {
    "id": "rho-annafrank",
@@ -589,8 +589,8 @@
    "errori": [
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-12-29T12:23",
-   "ultimo_controllo": "2026-12-29T12:23"
+   "ultimo_ok": "2026-12-29T13:24",
+   "ultimo_controllo": "2026-12-29T13:24"
   },
   {
    "id": "rho-franceschini",
@@ -611,12 +611,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "da_controllare",
-   "errori": [
-    "la pagina non elenca piu' avvisi: forse e' cambiata"
-   ],
-   "ultimo_ok": "2026-12-29T12:23",
-   "ultimo_controllo": "2026-12-29T12:23"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-29T13:24",
+   "ultimo_controllo": "2026-12-29T13:24"
   },
   {
    "id": "milano-consolemarcello",
@@ -710,7 +708,7 @@
     "risposta 403 da comprensivocrespi.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-29T13:04"
+   "ultimo_controllo": "2026-12-29T13:24"
   },
   {
    "id": "busto-deamicis",
@@ -900,7 +898,7 @@
     "risposta 403 da icmoro.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-29T13:04"
+   "ultimo_controllo": "2026-12-29T13:24"
   },
   {
    "id": "fagnano",
@@ -1113,6 +1111,45 @@
    "presente": false
   },
   {
+   "id": "954386b7fc5a",
+   "scuola": "rho-grossi",
+   "titolo": "Interpello_PRIMARIA posto comune_24h primaria_dal 07.01.27 al 29.05.27",
+   "url": "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCscOuw4HFkxXDkwHCoAla",
+   "pagina": "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCscOuw4HFkxXDkwHCoAla",
+   "candidatura": "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCscOuw4HFkxXDkwHCoAla",
+   "fonti": [
+    "axios"
+   ],
+   "pubblicato": "2026-12-29",
+   "scadenza": "2026-12-30T12:00",
+   "scadenza_certa": true,
+   "scadenza_prova": "termine indicato nell'elenco della scuola",
+   "chiuso": null,
+   "personale": "docente",
+   "ordini": [
+    "primaria"
+   ],
+   "posti": [
+    {
+     "ordini": [
+      "primaria"
+     ],
+     "tipo": "comune",
+     "ore": 24,
+     "intero": false,
+     "inizio": "2027-01-07",
+     "fine": "2027-05-29",
+     "fine_nota": null,
+     "prova": "a di inizio della supplenza 07/01/2027 Durata della supplenza fino al 29/05/2027 Orario complessivo settimanale 24h Sede di servizio Via Sartirana n. 3 Ti"
+    }
+   ],
+   "letto": "testo",
+   "nota": null,
+   "prima_vista": "2026-12-29T13:24",
+   "iniziale": false,
+   "presente": true
+  },
+  {
    "id": "1ee64aa90578",
    "scuola": "saronno-davinci",
    "titolo": "INTERPELLO N. 2 SUPPLENZE SOSTEGNO SCUOLA PRIMARIA prot. 7867 del 28-12-2026",
@@ -1239,7 +1276,7 @@
    "nota": null,
    "prima_vista": "2026-12-22T13:44",
    "iniziale": false,
-   "presente": false
+   "presente": true
   },
   {
    "id": "ae58d2e17222",
