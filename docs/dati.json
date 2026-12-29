@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-29T14:04",
+ "generato": "2026-12-29T14:25",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -38,7 +38,7 @@
     "risposta 403 da icvillacortese.edu.it"
    ],
    "ultimo_ok": "2026-12-28T16:19",
-   "ultimo_controllo": "2026-12-29T14:04"
+   "ultimo_controllo": "2026-12-29T14:25"
   },
   {
    "id": "sanvittore",
@@ -345,7 +345,7 @@
     "risposta 403 da istitutocomprensivocuggiono.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-29T14:04"
+   "ultimo_controllo": "2026-12-29T14:25"
   },
   {
    "id": "marcallo",
@@ -372,7 +372,7 @@
     "risposta 403 da icmarcallo.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-29T14:04"
+   "ultimo_controllo": "2026-12-29T14:25"
   },
   {
    "id": "ossona",
@@ -423,7 +423,7 @@
     "risposta 403 da icspellico.edu.it"
    ],
    "ultimo_ok": "2026-12-28T16:19",
-   "ultimo_controllo": "2026-12-29T14:04"
+   "ultimo_controllo": "2026-12-29T14:25"
   },
   {
    "id": "bareggio",
@@ -537,8 +537,8 @@
    "errori": [
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-12-29T13:24",
-   "ultimo_controllo": "2026-12-29T13:24"
+   "ultimo_ok": "2026-12-29T14:25",
+   "ultimo_controllo": "2026-12-29T14:25"
   },
   {
    "id": "rho-grossi",
@@ -561,8 +561,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T13:24",
-   "ultimo_controllo": "2026-12-29T13:24"
+   "ultimo_ok": "2026-12-29T14:25",
+   "ultimo_controllo": "2026-12-29T14:25"
   },
   {
    "id": "rho-annafrank",
@@ -587,8 +587,8 @@
    "errori": [
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-12-29T13:24",
-   "ultimo_controllo": "2026-12-29T13:24"
+   "ultimo_ok": "2026-12-29T14:25",
+   "ultimo_controllo": "2026-12-29T14:25"
   },
   {
    "id": "rho-franceschini",
@@ -609,10 +609,12 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "ok",
-   "errori": [],
-   "ultimo_ok": "2026-12-29T13:24",
-   "ultimo_controllo": "2026-12-29T13:24"
+   "stato": "da_controllare",
+   "errori": [
+    "la pagina non elenca piu' avvisi: forse e' cambiata"
+   ],
+   "ultimo_ok": "2026-12-29T14:25",
+   "ultimo_controllo": "2026-12-29T14:25"
   },
   {
    "id": "milano-consolemarcello",
@@ -706,7 +708,7 @@
     "risposta 403 da comprensivocrespi.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-29T14:04"
+   "ultimo_controllo": "2026-12-29T14:25"
   },
   {
    "id": "busto-deamicis",
@@ -896,7 +898,7 @@
     "risposta 403 da icmoro.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-29T14:04"
+   "ultimo_controllo": "2026-12-29T14:25"
   },
   {
    "id": "fagnano",
@@ -1112,11 +1114,12 @@
    "id": "954386b7fc5a",
    "scuola": "rho-grossi",
    "titolo": "Interpello_PRIMARIA posto comune_24h primaria_dal 07.01.27 al 29.05.27",
-   "url": "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCscOuw4HFkxXDkwHCoAla",
-   "pagina": "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCscOuw4HFkxXDkwHCoAla",
+   "url": "https://www.icgrossirho.edu.it/public/files/Interpello_PRIMARIA_posto_comune_24h_primaria_dal_07.01.27_al_29.05.27.PDF",
+   "pagina": "https://www.icgrossirho.edu.it/interpelli-ricerca-supplenti/",
    "candidatura": "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCscOuw4HFkxXDkwHCoAla",
    "fonti": [
-    "axios"
+    "axios",
+    "pagina"
    ],
    "pubblicato": "2026-12-29",
    "scadenza": "2026-12-30T12:00",
@@ -1274,7 +1277,7 @@
    "nota": null,
    "prima_vista": "2026-12-22T13:44",
    "iniziale": false,
-   "presente": true
+   "presente": false
   },
   {
    "id": "ae58d2e17222",
