@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-29T13:24",
+ "generato": "2026-12-29T13:44",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -38,7 +38,7 @@
     "risposta 403 da icvillacortese.edu.it"
    ],
    "ultimo_ok": "2026-12-28T16:19",
-   "ultimo_controllo": "2026-12-29T13:24"
+   "ultimo_controllo": "2026-12-29T13:44"
   },
   {
    "id": "sanvittore",
@@ -347,7 +347,7 @@
     "risposta 403 da istitutocomprensivocuggiono.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-29T13:24"
+   "ultimo_controllo": "2026-12-29T13:44"
   },
   {
    "id": "marcallo",
@@ -374,7 +374,7 @@
     "risposta 403 da icmarcallo.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-29T13:24"
+   "ultimo_controllo": "2026-12-29T13:44"
   },
   {
    "id": "ossona",
@@ -425,7 +425,7 @@
     "risposta 403 da icspellico.edu.it"
    ],
    "ultimo_ok": "2026-12-28T16:19",
-   "ultimo_controllo": "2026-12-29T13:24"
+   "ultimo_controllo": "2026-12-29T13:44"
   },
   {
    "id": "bareggio",
@@ -708,7 +708,7 @@
     "risposta 403 da comprensivocrespi.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-29T13:24"
+   "ultimo_controllo": "2026-12-29T13:44"
   },
   {
    "id": "busto-deamicis",
@@ -731,8 +731,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-29T12:43",
-   "ultimo_controllo": "2026-12-29T12:43"
+   "ultimo_ok": "2026-12-29T13:44",
+   "ultimo_controllo": "2026-12-29T13:44"
   },
   {
    "id": "busto-galilei",
@@ -898,7 +898,7 @@
     "risposta 403 da icmoro.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-29T13:24"
+   "ultimo_controllo": "2026-12-29T13:44"
   },
   {
    "id": "fagnano",
@@ -1131,16 +1131,16 @@
    ],
    "posti": [
     {
+     "fine": "2027-05-29",
+     "fine_nota": null,
+     "inizio": "2027-01-07",
+     "intero": false,
      "ordini": [
       "primaria"
      ],
-     "tipo": "comune",
      "ore": 24,
-     "intero": false,
-     "inizio": "2027-01-07",
-     "fine": "2027-05-29",
-     "fine_nota": null,
-     "prova": "a di inizio della supplenza 07/01/2027 Durata della supplenza fino al 29/05/2027 Orario complessivo settimanale 24h Sede di servizio Via Sartirana n. 3 Ti"
+     "prova": "a di inizio della supplenza 07/01/2027 Durata della supplenza fino al 29/05/2027 Orario complessivo settimanale 24h Sede di servizio Via Sartirana n. 3 Ti",
+     "tipo": "comune"
     }
    ],
    "letto": "testo",
