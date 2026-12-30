@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-30T18:24",
+ "generato": "2026-12-30T18:44",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -38,7 +38,7 @@
     "risposta 403 da icvillacortese.edu.it"
    ],
    "ultimo_ok": "2026-12-28T16:19",
-   "ultimo_controllo": "2026-12-30T18:24"
+   "ultimo_controllo": "2026-12-30T18:44"
   },
   {
    "id": "sanvittore",
@@ -62,8 +62,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T17:44",
-   "ultimo_controllo": "2026-12-30T17:44"
+   "ultimo_ok": "2026-12-30T18:44",
+   "ultimo_controllo": "2026-12-30T18:44"
   },
   {
    "id": "canegrate",
@@ -86,8 +86,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T17:44",
-   "ultimo_controllo": "2026-12-30T17:44"
+   "ultimo_ok": "2026-12-30T18:44",
+   "ultimo_controllo": "2026-12-30T18:44"
   },
   {
    "id": "bustogarolfo",
@@ -157,8 +157,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T17:44",
-   "ultimo_controllo": "2026-12-30T17:44"
+   "ultimo_ok": "2026-12-30T18:44",
+   "ultimo_controllo": "2026-12-30T18:44"
   },
   {
    "id": "legnano-carducci",
@@ -205,8 +205,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T17:44",
-   "ultimo_controllo": "2026-12-30T17:44"
+   "ultimo_ok": "2026-12-30T18:44",
+   "ultimo_controllo": "2026-12-30T18:44"
   },
   {
    "id": "cerro",
@@ -277,8 +277,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T17:44",
-   "ultimo_controllo": "2026-12-30T17:44"
+   "ultimo_ok": "2026-12-30T18:44",
+   "ultimo_controllo": "2026-12-30T18:44"
   },
   {
    "id": "magnago",
@@ -345,7 +345,7 @@
     "risposta 403 da istitutocomprensivocuggiono.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-30T18:24"
+   "ultimo_controllo": "2026-12-30T18:44"
   },
   {
    "id": "marcallo",
@@ -372,7 +372,7 @@
     "risposta 403 da icmarcallo.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-30T18:24"
+   "ultimo_controllo": "2026-12-30T18:44"
   },
   {
    "id": "ossona",
@@ -423,7 +423,7 @@
     "risposta 403 da icspellico.edu.it"
    ],
    "ultimo_ok": "2026-12-28T16:19",
-   "ultimo_controllo": "2026-12-30T18:24"
+   "ultimo_controllo": "2026-12-30T18:44"
   },
   {
    "id": "bareggio",
@@ -537,8 +537,8 @@
    "errori": [
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-12-30T17:44",
-   "ultimo_controllo": "2026-12-30T17:44"
+   "ultimo_ok": "2026-12-30T18:44",
+   "ultimo_controllo": "2026-12-30T18:44"
   },
   {
    "id": "rho-grossi",
@@ -561,8 +561,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T17:44",
-   "ultimo_controllo": "2026-12-30T17:44"
+   "ultimo_ok": "2026-12-30T18:44",
+   "ultimo_controllo": "2026-12-30T18:44"
   },
   {
    "id": "rho-annafrank",
@@ -587,8 +587,8 @@
    "errori": [
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-12-30T17:44",
-   "ultimo_controllo": "2026-12-30T17:44"
+   "ultimo_ok": "2026-12-30T18:44",
+   "ultimo_controllo": "2026-12-30T18:44"
   },
   {
    "id": "rho-franceschini",
@@ -611,8 +611,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T17:44",
-   "ultimo_controllo": "2026-12-30T17:44"
+   "ultimo_ok": "2026-12-30T18:44",
+   "ultimo_controllo": "2026-12-30T18:44"
   },
   {
    "id": "milano-consolemarcello",
@@ -706,7 +706,7 @@
     "risposta 403 da comprensivocrespi.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-30T18:24"
+   "ultimo_controllo": "2026-12-30T18:44"
   },
   {
    "id": "busto-deamicis",
@@ -729,8 +729,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T17:44",
-   "ultimo_controllo": "2026-12-30T17:44"
+   "ultimo_ok": "2026-12-30T18:44",
+   "ultimo_controllo": "2026-12-30T18:44"
   },
   {
    "id": "busto-galilei",
@@ -896,7 +896,7 @@
     "risposta 403 da icmoro.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-30T18:24"
+   "ultimo_controllo": "2026-12-30T18:44"
   },
   {
    "id": "fagnano",
