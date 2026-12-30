@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-30T10:39",
+ "generato": "2026-12-30T11:19",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -38,7 +38,7 @@
     "risposta 403 da icvillacortese.edu.it"
    ],
    "ultimo_ok": "2026-12-28T16:19",
-   "ultimo_controllo": "2026-12-30T10:39"
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "sanvittore",
@@ -106,8 +106,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T10:18",
-   "ultimo_controllo": "2026-12-30T10:18"
+   "ultimo_ok": "2026-12-30T11:19",
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "legnano-manzoni",
@@ -133,8 +133,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T10:18",
-   "ultimo_controllo": "2026-12-30T10:18"
+   "ultimo_ok": "2026-12-30T11:19",
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "legnano-bonvesin",
@@ -181,8 +181,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T10:18",
-   "ultimo_controllo": "2026-12-30T10:18"
+   "ultimo_ok": "2026-12-30T11:19",
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "legnano-salici",
@@ -229,8 +229,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T10:18",
-   "ultimo_controllo": "2026-12-30T10:18"
+   "ultimo_ok": "2026-12-30T11:19",
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "rescaldina-manzoni",
@@ -253,8 +253,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T10:18",
-   "ultimo_controllo": "2026-12-30T10:18"
+   "ultimo_ok": "2026-12-30T11:19",
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "rescaldina-alighieri",
@@ -301,8 +301,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T10:18",
-   "ultimo_controllo": "2026-12-30T10:18"
+   "ultimo_ok": "2026-12-30T11:19",
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "arconate",
@@ -322,8 +322,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T10:18",
-   "ultimo_controllo": "2026-12-30T10:18"
+   "ultimo_ok": "2026-12-30T11:19",
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "cuggiono",
@@ -345,7 +345,7 @@
     "risposta 403 da istitutocomprensivocuggiono.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-30T10:39"
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "marcallo",
@@ -372,7 +372,7 @@
     "risposta 403 da icmarcallo.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-30T10:39"
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "ossona",
@@ -396,8 +396,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T10:18",
-   "ultimo_controllo": "2026-12-30T10:18"
+   "ultimo_ok": "2026-12-30T11:19",
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "arluno",
@@ -423,7 +423,7 @@
     "risposta 403 da icspellico.edu.it"
    ],
    "ultimo_ok": "2026-12-28T16:19",
-   "ultimo_controllo": "2026-12-30T10:39"
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "bareggio",
@@ -446,8 +446,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T10:18",
-   "ultimo_controllo": "2026-12-30T10:18"
+   "ultimo_ok": "2026-12-30T11:19",
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "pogliano",
@@ -467,8 +467,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T10:18",
-   "ultimo_controllo": "2026-12-30T10:18"
+   "ultimo_ok": "2026-12-30T11:19",
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "lainate-lamarmora",
@@ -487,8 +487,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T10:18",
-   "ultimo_controllo": "2026-12-30T10:18"
+   "ultimo_ok": "2026-12-30T11:19",
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "lainate-cairoli",
@@ -511,8 +511,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T10:18",
-   "ultimo_controllo": "2026-12-30T10:18"
+   "ultimo_ok": "2026-12-30T11:19",
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "rho-deandre",
@@ -635,8 +635,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T10:18",
-   "ultimo_controllo": "2026-12-30T10:18"
+   "ultimo_ok": "2026-12-30T11:19",
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "busto-bertacchi",
@@ -659,8 +659,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T10:18",
-   "ultimo_controllo": "2026-12-30T10:18"
+   "ultimo_ok": "2026-12-30T11:19",
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "busto-bossi",
@@ -679,8 +679,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T10:18",
-   "ultimo_controllo": "2026-12-30T10:18"
+   "ultimo_ok": "2026-12-30T11:19",
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "busto-crespi",
@@ -706,7 +706,7 @@
     "risposta 403 da comprensivocrespi.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-30T10:39"
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "busto-deamicis",
@@ -752,8 +752,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T10:18",
-   "ultimo_controllo": "2026-12-30T10:18"
+   "ultimo_ok": "2026-12-30T11:19",
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "busto-pertini",
@@ -776,8 +776,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T10:18",
-   "ultimo_controllo": "2026-12-30T10:18"
+   "ultimo_ok": "2026-12-30T11:19",
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "busto-tommaseo",
@@ -796,8 +796,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T10:18",
-   "ultimo_controllo": "2026-12-30T10:18"
+   "ultimo_ok": "2026-12-30T11:19",
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "castellanza",
@@ -820,8 +820,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T10:18",
-   "ultimo_controllo": "2026-12-30T10:18"
+   "ultimo_ok": "2026-12-30T11:19",
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "olgiate",
@@ -843,8 +843,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T10:18",
-   "ultimo_controllo": "2026-12-30T10:18"
+   "ultimo_ok": "2026-12-30T11:19",
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "gorlaminore",
@@ -868,8 +868,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T10:18",
-   "ultimo_controllo": "2026-12-30T10:18"
+   "ultimo_ok": "2026-12-30T11:19",
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "solbiate",
@@ -896,7 +896,7 @@
     "risposta 403 da icmoro.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-30T10:39"
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "fagnano",
@@ -915,8 +915,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T10:18",
-   "ultimo_controllo": "2026-12-30T10:18"
+   "ultimo_ok": "2026-12-30T11:19",
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "gerenzano",
@@ -938,8 +938,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T10:18",
-   "ultimo_controllo": "2026-12-30T10:18"
+   "ultimo_ok": "2026-12-30T11:19",
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "saronno-militi",
@@ -958,8 +958,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T10:18",
-   "ultimo_controllo": "2026-12-30T10:18"
+   "ultimo_ok": "2026-12-30T11:19",
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "saronno-moro",
@@ -981,8 +981,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T10:18",
-   "ultimo_controllo": "2026-12-30T10:18"
+   "ultimo_ok": "2026-12-30T11:19",
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "saronno-davinci",
@@ -1005,8 +1005,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T10:18",
-   "ultimo_controllo": "2026-12-30T10:18"
+   "ultimo_ok": "2026-12-30T11:19",
+   "ultimo_controllo": "2026-12-30T11:19"
   },
   {
    "id": "uboldo",
@@ -1025,8 +1025,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-30T10:18",
-   "ultimo_controllo": "2026-12-30T10:18"
+   "ultimo_ok": "2026-12-30T11:19",
+   "ultimo_controllo": "2026-12-30T11:19"
   }
  ],
  "avvisi": [
@@ -1270,45 +1270,6 @@
    "letto": "non_leggibile",
    "nota": "allegato su un portale che non consente la lettura automatica",
    "prima_vista": "2026-12-22T13:03",
-   "iniziale": false,
-   "presente": true
-  },
-  {
-   "id": "ec046bc840a2",
-   "scuola": "rho-franceschini",
-   "titolo": "AVVISO PER SELEZIONE PERSONALE DOCENTE SUPPLENTE SCUOLA SECONDARIA PRIMO GRADO CLASSE DI CONCORSO AM12",
-   "url": "https://www.icsfranceschini.edu.it/public/files/2026-2027/Interpelli/INTERPELLO_SU_AM12_DEL_22.12.2026.pdf",
-   "pagina": "https://www.icsfranceschini.edu.it/interpelli/",
-   "candidatura": null,
-   "fonti": [
-    "pagina"
-   ],
-   "pubblicato": "2026-12-22",
-   "scadenza": "2026-12-23T11:00",
-   "scadenza_certa": null,
-   "scadenza_prova": "teressati sono tenuti a presentare entro e non oltre le ore 11.00 del 23/12/2026 la propria disponibilità al c",
-   "chiuso": null,
-   "personale": "docente",
-   "ordini": [
-    "secondaria"
-   ],
-   "posti": [
-    {
-     "fine": null,
-     "fine_nota": null,
-     "inizio": null,
-     "intero": false,
-     "ordini": [
-      "secondaria"
-     ],
-     "ore": 18,
-     "prova": "LA SEC. | GRADO (AM12) Durata: dal 11/01/2026 al 08/02/2026 n. ore settimanali: 18 Tutti gli interessati sono tenuti a presentare entro e non",
-     "tipo": null
-    }
-   ],
-   "letto": "ocr",
-   "nota": null,
-   "prima_vista": "2026-12-22T13:44",
    "iniziale": false,
    "presente": true
   },
