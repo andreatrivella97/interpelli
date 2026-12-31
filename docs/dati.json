@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-31T10:35",
+ "generato": "2026-12-31T10:56",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -38,7 +38,7 @@
     "risposta 403 da icvillacortese.edu.it"
    ],
    "ultimo_ok": "2026-12-28T16:19",
-   "ultimo_controllo": "2026-12-31T10:35"
+   "ultimo_controllo": "2026-12-31T10:56"
   },
   {
    "id": "sanvittore",
@@ -345,7 +345,7 @@
     "risposta 403 da istitutocomprensivocuggiono.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-31T10:35"
+   "ultimo_controllo": "2026-12-31T10:56"
   },
   {
    "id": "marcallo",
@@ -372,7 +372,7 @@
     "risposta 403 da icmarcallo.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-31T10:35"
+   "ultimo_controllo": "2026-12-31T10:56"
   },
   {
    "id": "ossona",
@@ -423,7 +423,7 @@
     "risposta 403 da icspellico.edu.it"
    ],
    "ultimo_ok": "2026-12-28T16:19",
-   "ultimo_controllo": "2026-12-31T10:35"
+   "ultimo_controllo": "2026-12-31T10:56"
   },
   {
    "id": "bareggio",
@@ -537,8 +537,8 @@
    "errori": [
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-12-31T09:55",
-   "ultimo_controllo": "2026-12-31T09:55"
+   "ultimo_ok": "2026-12-31T10:56",
+   "ultimo_controllo": "2026-12-31T10:56"
   },
   {
    "id": "rho-grossi",
@@ -561,8 +561,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2026-12-31T09:55",
-   "ultimo_controllo": "2026-12-31T09:55"
+   "ultimo_ok": "2026-12-31T10:56",
+   "ultimo_controllo": "2026-12-31T10:56"
   },
   {
    "id": "rho-annafrank",
@@ -587,8 +587,8 @@
    "errori": [
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
-   "ultimo_ok": "2026-12-31T09:55",
-   "ultimo_controllo": "2026-12-31T09:55"
+   "ultimo_ok": "2026-12-31T10:56",
+   "ultimo_controllo": "2026-12-31T10:56"
   },
   {
    "id": "rho-franceschini",
@@ -609,12 +609,10 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "da_controllare",
-   "errori": [
-    "la pagina non elenca piu' avvisi: forse e' cambiata"
-   ],
-   "ultimo_ok": "2026-12-31T09:55",
-   "ultimo_controllo": "2026-12-31T09:55"
+   "stato": "ok",
+   "errori": [],
+   "ultimo_ok": "2026-12-31T10:56",
+   "ultimo_controllo": "2026-12-31T10:56"
   },
   {
    "id": "milano-consolemarcello",
@@ -708,7 +706,7 @@
     "risposta 403 da comprensivocrespi.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-31T10:35"
+   "ultimo_controllo": "2026-12-31T10:56"
   },
   {
    "id": "busto-deamicis",
@@ -898,7 +896,7 @@
     "risposta 403 da icmoro.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2026-12-31T10:35"
+   "ultimo_controllo": "2026-12-31T10:56"
   },
   {
    "id": "fagnano",
