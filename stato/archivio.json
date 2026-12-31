@@ -2140,7 +2140,7 @@
      "tipo": "sostegno"
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-10-16T16:06",
    "provati": [
     "serviziweb.axioscloud.it/Handlers/SD_UploadDownloadHandler.aspx?CustomerID=93546630158&Folder=INT/Folders/Files&file=987d9f67-e836-4610-89c7-0e2b85fc4ea8.pdf&faction=0000&SourceFileName=N.10_Primaria_sostegno_2026_2027_.pdf.pades.pdf"
@@ -5067,7 +5067,7 @@
      "tipo": "comune"
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-11-25T11:40",
    "provati": [
     "serviziweb.axioscloud.it/Handlers/SD_UploadDownloadHandler.aspx?CustomerID=93546620159&Folder=INT/Folders/Files&file=b8a84e30-bc58-4f7d-b581-4982fc60e5c7.pdf&faction=0000&SourceFileName=Interpello_PRIMARIA_posto_comune_dal_27.11.26_al_14.12.26.pdf"
@@ -5765,7 +5765,7 @@
      "tipo": "sostegno"
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-10-05T12:29",
    "provati": [
     "serviziweb.axioscloud.it/Handlers/SD_UploadDownloadHandler.aspx?CustomerID=93546630158&Folder=INT/Folders/Files&file=9ae6a3c3-c083-4d0c-a79a-bec5b17d9fe4.pdf&faction=0000&SourceFileName=Errata_corrige_Interpello_N.7_Primaria_sostegno_fino_al_09_10%20%281%29.pdf"
@@ -7626,7 +7626,7 @@
      "tipo": "comune"
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-10-12T18:40",
    "provati": [
     "serviziweb.axioscloud.it/Handlers/SD_UploadDownloadHandler.aspx?CustomerID=93546630158&Folder=INT/Folders/Files&file=46a376d4-bdeb-4680-b736-92d0eaacb1f7.pdf&faction=0000&SourceFileName=Interpello_N.9_Infanzia_comune_breve_fino_25_10.pdf.pades.pdf"
@@ -8236,7 +8236,7 @@
      "tipo": "sostegno"
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-11-17T15:10",
    "provati": [
     "serviziweb.axioscloud.it/Handlers/SD_UploadDownloadHandler.aspx?CustomerID=93546630158&Folder=INT/Folders/Files&file=ebc8a57c-9de3-4ad1-aee5-2c533f79844a.PDF&faction=0000&SourceFileName=timbrato_firmato_Interpello_N.16_Primaria_sostegno_fino_al_10_12.pdf.pades.PDF"
@@ -9476,7 +9476,7 @@
      "tipo": "comune"
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-10-21T15:19",
    "provati": [
     "serviziweb.axioscloud.it/Handlers/SD_UploadDownloadHandler.aspx?CustomerID=93546620159&Folder=INT/Folders/Files&file=d1f7b1da-c21d-4056-bf9d-b838fdbfdef3.pdf&faction=0000&SourceFileName=Interpello_PRIMARIA_12h_fino_al_22.12.26.pdf"
@@ -9869,7 +9869,7 @@
      "tipo": "comune"
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-10-23T14:01",
    "provati": [
     "serviziweb.axioscloud.it/Handlers/SD_UploadDownloadHandler.aspx?CustomerID=93527170158&Folder=SC/Folders/Files&file=81d17f21-7b98-424b-8cea-9efce4faa14e.pdf&faction=0000&SourceFileName=interpello_scuola_infanzia_supplenza_breve_dal_27_10_2026_al_31_03_2027.pdf"
@@ -10898,7 +10898,7 @@
      "tipo": "sostegno"
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-11-09T15:26",
    "provati": [
     "serviziweb.axioscloud.it/Handlers/SD_UploadDownloadHandler.aspx?CustomerID=93546630158&Folder=INT/Folders/Files&file=b8014ad4-0e07-486a-a21d-ebb8757a3056.PDF&faction=0000&SourceFileName=timbrato_firmato_Interpello_N.14_Primaria_posto_comune_e_sostegno_2026_2027_%281%29.pdf.pades.PDF"
@@ -11156,7 +11156,7 @@
      "tipo": "comune"
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-10-26T07:10",
    "provati": [
     "serviziweb.axioscloud.it/Handlers/SD_UploadDownloadHandler.aspx?CustomerID=93546630158&Folder=INT/Folders/Files&file=e6725f49-dba9-43c7-a5d0-1584422b5baa.pdf&faction=0000&SourceFileName=Interpello_N.12_Primaria_posto_comune_breve_fino_a_08_11%20%281%29.pdf"
@@ -11520,7 +11520,7 @@
      "tipo": "sostegno"
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-10-09T16:07",
    "pubblicato": "2026-10-09",
    "regole": 1,
@@ -13528,7 +13528,7 @@
      "tipo": null
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-11-13T14:39",
    "provati": [
     "serviziweb.axioscloud.it/Handlers/SD_UploadDownloadHandler.aspx?CustomerID=93527170158&Folder=SC/Folders/Files&file=dfe5fc9f-24b5-4d4d-8fec-ff34ad38ce79.pdf&faction=0000&SourceFileName=INTERPELLO%20SCUOLA%20PRIMARIA%20SUPPLENZE%20BREVI%20FINO%20A%2010%20GG%20PER%20TUTTO%20L%27ANNO.pdf"
@@ -15085,7 +15085,7 @@
      "tipo": "sostegno"
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-10-26T12:13",
    "provati": [
     "serviziweb.axioscloud.it/Handlers/SD_UploadDownloadHandler.aspx?CustomerID=93527170158&Folder=SC/Folders/Files&file=41e0d800-c4a6-4517-91a4-e0aa16d9b707.pdf&faction=0000&SourceFileName=INTERPELLO_POSTI_DI_SOSTEGNO_SCUOLA_PRIMARIA_AL_30_06_27_PER_N._1_POSTO___1_SPEZZONE_ORARIO.pdf"
@@ -15621,7 +15621,7 @@
      "tipo": "comune"
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-10-16T12:04",
    "provati": [
     "serviziweb.axioscloud.it/Handlers/SD_UploadDownloadHandler.aspx?CustomerID=93527170158&Folder=SC/Folders/Files&file=955c0158-b1f2-4dcb-993c-faff4d15f3d1.pdf&faction=0000&SourceFileName=INTERPELLO%20SUPPLENZA%20BREVE%20POSTO%20COMUNE%20PRIMARIA%20FINO%2001_11_26.pdf"
@@ -16965,7 +16965,7 @@
      "tipo": "sostegno"
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-11-10T08:39",
    "provati": [
     "serviziweb.axioscloud.it/Handlers/SD_UploadDownloadHandler.aspx?CustomerID=93546620159&Folder=INT/Folders/Files&file=4ab08815-795e-4471-a29f-3b0d13aed839.pdf&faction=0000&SourceFileName=Interpello_PRIMARIA_SOSTEGNO.pdf"
@@ -17484,7 +17484,7 @@
      "tipo": "comune"
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-10-24T00:10",
    "provati": [
     "serviziweb.axioscloud.it/Handlers/SD_UploadDownloadHandler.aspx?CustomerID=93546630158&Folder=INT/Folders/Files&file=235d5f7a-44ce-4ef3-845b-89f056afe5b6.pdf&faction=0000&SourceFileName=Interpello_N.11_Primaria_posto_comune_2026_2027.pdf.pades.pdf"
@@ -20324,7 +20324,7 @@
      "tipo": null
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-12-10T11:45",
    "provati": [
     "serviziweb.axioscloud.it/Handlers/SD_UploadDownloadHandler.aspx?CustomerID=93527170158&Folder=SC/Folders/Files&file=b9681fb8-ea77-469b-8810-4813bc9643eb.pdf&faction=0000&SourceFileName=timbrato_INTERPELLO_PREVENTIVO_SCUOLA_INFANZIA_E_PRIMARIA_SUPPLENZE_BREVI_FINO_A_10_GG_PER_TUTTO_LANNO%20%281%29.pdf"
@@ -20481,7 +20481,7 @@
      "tipo": "comune"
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-11-12T16:28",
    "provati": [
     "serviziweb.axioscloud.it/Handlers/SD_UploadDownloadHandler.aspx?CustomerID=93546630158&Folder=INT/Folders/Files&file=d4806baf-91fa-462b-a93f-eacd38241b9c.pdf&faction=0000&SourceFileName=Interpello_N.15_Primaria_comune_fino_al_22_11.pdf.pades.pdf"
@@ -21726,7 +21726,7 @@
      "tipo": "comune"
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-12-14T14:37",
    "provati": [
     "serviziweb.axioscloud.it/Handlers/SD_UploadDownloadHandler.aspx?CustomerID=93546630158&Folder=INT/Folders/Files&file=629930b2-2aa5-4581-a92f-b8a6eb5d1c82.pdf&faction=0000&SourceFileName=Interpello_N.17_Primaria_posto_comune_e_sostegno_2026_2027.pdf.pades.pdf"
@@ -23151,7 +23151,7 @@
      "tipo": "sostegno"
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-10-28T15:01",
    "provati": [
     "serviziweb.axioscloud.it/Handlers/SD_UploadDownloadHandler.aspx?CustomerID=93527170158&Folder=SC/Folders/Files&file=2ff07cc3-5381-43eb-9190-17b722b689c7.pdf&faction=0000&SourceFileName=INTERPELLO_SOSTEGNO_SCUOLA_INFANZIA_POSTO_VACANTE_AL_30_06_2026.pdf"
@@ -23832,7 +23832,7 @@
     "pagina:https://icspellico.edu.it/interpelli-e-mad/": "2026-10-03T00:06"
    },
    "stato": "errore",
-   "ultimo_controllo": "2026-12-31T19:41",
+   "ultimo_controllo": "2026-12-31T20:01",
    "ultimo_ok": "2026-12-28T16:19"
   },
   "bareggio": {
@@ -23848,7 +23848,7 @@
     "wp:": "2026-10-03T00:06"
    },
    "stato": "parziale",
-   "ultimo_controllo": "2026-12-31T19:41",
+   "ultimo_controllo": "2026-12-31T20:01",
    "ultimo_ok": "2026-12-31T18:40"
   },
   "busto-bertacchi": {
@@ -23890,7 +23890,7 @@
     "pagina:https://nuvola.madisoft.it/bacheca-digitale/bacheca/VAIC86600X/2/IN_PUBBLICAZIONE/0/show": "2026-10-03T00:06"
    },
    "stato": "parziale",
-   "ultimo_controllo": "2026-12-31T19:41",
+   "ultimo_controllo": "2026-12-31T20:01",
    "ultimo_ok": "2026-12-28T15:59"
   },
   "busto-deamicis": {
@@ -23932,7 +23932,7 @@
     "pagina:https://icpertinibusto.edu.it/argomento/interpello/": "2026-10-03T00:06"
    },
    "stato": "parziale",
-   "ultimo_controllo": "2026-12-31T19:41",
+   "ultimo_controllo": "2026-12-31T20:01",
    "ultimo_ok": "2026-12-31T18:40"
   },
   "busto-tommaseo": {
@@ -23986,7 +23986,7 @@
     "pagina:https://istitutocomprensivocastellanza.edu.it/servizi/135-interpelli": "2026-10-03T00:06"
    },
    "stato": "parziale",
-   "ultimo_controllo": "2026-12-31T19:41",
+   "ultimo_controllo": "2026-12-31T20:01",
    "ultimo_ok": "2026-12-31T18:40"
   },
   "cerro": {
@@ -24002,7 +24002,7 @@
     "pagina:https://www.scuoledicerro.edu.it/pagine/interpelli-1": "2026-10-03T00:06"
    },
    "stato": "parziale",
-   "ultimo_controllo": "2026-12-31T19:41",
+   "ultimo_controllo": "2026-12-31T20:01",
    "ultimo_ok": "2026-12-31T18:40"
   },
   "cuggiono": {
@@ -24016,7 +24016,7 @@
     "pagina:https://istitutocomprensivocuggiono.edu.it/?s=interpello": "2026-10-03T00:06"
    },
    "stato": "errore",
-   "ultimo_controllo": "2026-12-31T19:41",
+   "ultimo_controllo": "2026-12-31T20:01",
    "ultimo_ok": "2026-12-28T15:59"
   },
   "fagnano": {
@@ -24070,7 +24070,7 @@
     "pagina:https://icscairoli.edu.it/interpelli-nazionali/": "2026-10-03T00:06"
    },
    "stato": "parziale",
-   "ultimo_controllo": "2026-12-31T19:41",
+   "ultimo_controllo": "2026-12-31T20:01",
    "ultimo_ok": "2026-12-31T18:40"
   },
   "lainate-lamarmora": {
@@ -24084,7 +24084,7 @@
     "axios:93528430155": "2026-10-03T00:06"
    },
    "stato": "errore",
-   "ultimo_controllo": "2026-12-31T19:41",
+   "ultimo_controllo": "2026-12-31T20:01",
    "ultimo_ok": "2026-12-31T18:40"
   },
   "legnano-bonvesin": {
@@ -24114,7 +24114,7 @@
     "pagina:https://www.iccarduccilegnano.edu.it/servizio/interpello/": "2026-10-03T00:06"
    },
    "stato": "parziale",
-   "ultimo_controllo": "2026-12-31T19:41",
+   "ultimo_controllo": "2026-12-31T20:01",
    "ultimo_ok": "2026-12-31T18:40"
   },
   "legnano-manzoni": {
@@ -24130,7 +24130,7 @@
     "pagina:https://icsmanzonilegnano.edu.it/": "2026-10-03T00:06"
    },
    "stato": "parziale",
-   "ultimo_controllo": "2026-12-31T19:41",
+   "ultimo_controllo": "2026-12-31T20:01",
    "ultimo_ok": "2026-12-31T18:40"
   },
   "legnano-salici": {
@@ -24160,7 +24160,7 @@
     "pagina:https://icadanegri.edu.it/servizi/274-interpelli-e-mad": "2026-10-03T00:06"
    },
    "stato": "parziale",
-   "ultimo_controllo": "2026-12-31T19:41",
+   "ultimo_controllo": "2026-12-31T20:01",
    "ultimo_ok": "2026-12-31T18:40"
   },
   "marcallo": {
@@ -24176,7 +24176,7 @@
     "pagina:https://nuvola.madisoft.it/bacheca-digitale/bacheca/MIIC858003/6/IN_PUBBLICAZIONE/0/show": "2026-10-03T00:06"
    },
    "stato": "parziale",
-   "ultimo_controllo": "2026-12-31T19:41",
+   "ultimo_controllo": "2026-12-31T20:01",
    "ultimo_ok": "2026-12-28T15:59"
   },
   "milano-consolemarcello": {
@@ -24192,7 +24192,7 @@
     "pagina:https://www.consolemarcello.edu.it/argomento/interpello/": "2026-10-03T00:06"
    },
    "stato": "parziale",
-   "ultimo_controllo": "2026-12-31T19:41",
+   "ultimo_controllo": "2026-12-31T20:01",
    "ultimo_ok": "2026-12-31T18:40"
   },
   "olgiate": {
@@ -24220,7 +24220,7 @@
     "pagina:https://www.icossona.edu.it/?s=interpello": "2026-10-03T00:06"
    },
    "stato": "parziale",
-   "ultimo_controllo": "2026-12-31T19:41",
+   "ultimo_controllo": "2026-12-31T20:01",
    "ultimo_ok": "2026-12-31T18:40"
   },
   "pogliano": {
@@ -24234,7 +24234,7 @@
     "axios:93527530153": "2026-10-03T00:06"
    },
    "stato": "errore",
-   "ultimo_controllo": "2026-12-31T19:41",
+   "ultimo_controllo": "2026-12-31T20:01",
    "ultimo_ok": "2026-12-31T18:40"
   },
   "rescaldina-alighieri": {
@@ -24264,7 +24264,7 @@
     "pagina:https://www.manzonirescalda.edu.it/interpello/": "2026-10-03T00:06"
    },
    "stato": "parziale",
-   "ultimo_controllo": "2026-12-31T19:41",
+   "ultimo_controllo": "2026-12-31T20:01",
    "ultimo_ok": "2026-12-31T18:40"
   },
   "rho-annafrank": {
@@ -24273,14 +24273,15 @@
     "pagina:https://www.icsannafrankrho.edu.it/": 4
    },
    "errori": [
+    "risposta 503 da serviziweb.axioscloud.it",
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
    "fonti_viste": {
     "axios:93546630158": "2026-10-03T00:06",
     "pagina:https://www.icsannafrankrho.edu.it/": "2026-10-03T00:06"
    },
-   "stato": "da_controllare",
-   "ultimo_controllo": "2026-12-31T19:00",
+   "stato": "parziale",
+   "ultimo_controllo": "2026-12-31T20:01",
    "ultimo_ok": "2026-12-31T19:00"
   },
   "rho-deandre": {
@@ -24289,14 +24290,15 @@
     "pagina:https://www.icdeandrerho.edu.it/": 8
    },
    "errori": [
+    "risposta 503 da serviziweb.axioscloud.it",
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
    "fonti_viste": {
     "axios:93527170158": "2026-10-03T00:06",
     "pagina:https://www.icdeandrerho.edu.it/": "2026-10-03T00:06"
    },
-   "stato": "da_controllare",
-   "ultimo_controllo": "2026-12-31T19:00",
+   "stato": "parziale",
+   "ultimo_controllo": "2026-12-31T20:01",
    "ultimo_ok": "2026-12-31T19:00"
   },
   "rho-franceschini": {
@@ -24304,13 +24306,15 @@
     "axios:93546600151": 0,
     "pagina:https://www.icsfranceschini.edu.it/interpelli/": 44
    },
-   "errori": [],
+   "errori": [
+    "risposta 503 da serviziweb.axioscloud.it"
+   ],
    "fonti_viste": {
     "axios:93546600151": "2026-10-03T00:06",
     "pagina:https://www.icsfranceschini.edu.it/interpelli/": "2026-10-03T00:06"
    },
-   "stato": "ok",
-   "ultimo_controllo": "2026-12-31T19:00",
+   "stato": "parziale",
+   "ultimo_controllo": "2026-12-31T20:01",
    "ultimo_ok": "2026-12-31T19:00"
   },
   "rho-grossi": {
@@ -24318,13 +24322,15 @@
     "axios:93546620159": 1,
     "pagina:https://www.icgrossirho.edu.it/interpelli-ricerca-supplenti/": 36
    },
-   "errori": [],
+   "errori": [
+    "risposta 503 da serviziweb.axioscloud.it"
+   ],
    "fonti_viste": {
     "axios:93546620159": "2026-10-03T00:06",
     "pagina:https://www.icgrossirho.edu.it/interpelli-ricerca-supplenti/": "2026-10-03T00:06"
    },
-   "stato": "ok",
-   "ultimo_controllo": "2026-12-31T19:00",
+   "stato": "parziale",
+   "ultimo_controllo": "2026-12-31T20:01",
    "ultimo_ok": "2026-12-31T19:00"
   },
   "sanvittore": {
@@ -24354,7 +24360,7 @@
     "pagina:https://www.istitutocomprensivodavinci.edu.it/wp/graduatorie/interpelli/interpelli-a-s-2026-2027/": "2026-10-03T00:06"
    },
    "stato": "parziale",
-   "ultimo_controllo": "2026-12-31T19:41",
+   "ultimo_controllo": "2026-12-31T20:01",
    "ultimo_ok": "2026-12-31T18:40"
   },
   "saronno-militi": {
@@ -24394,7 +24400,7 @@
     "pagina:https://nuvola.madisoft.it/bacheca-digitale/bacheca/VAIC84600P/1/IN_PUBBLICAZIONE/0/show": "2026-10-03T00:06"
    },
    "stato": "parziale",
-   "ultimo_controllo": "2026-12-31T19:41",
+   "ultimo_controllo": "2026-12-31T20:01",
    "ultimo_ok": "2026-12-28T15:59"
   },
   "uboldo": {
@@ -24423,7 +24429,7 @@
     "pagina:https://icvillacortese.edu.it/servizio/invio-mad/": "2026-10-03T00:06"
    },
    "stato": "errore",
-   "ultimo_controllo": "2026-12-31T19:41",
+   "ultimo_controllo": "2026-12-31T20:01",
    "ultimo_ok": "2026-12-28T16:19"
   }
  },
