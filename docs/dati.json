@@ -1,5 +1,5 @@
 {
- "generato": "2027-01-01T07:08",
+ "generato": "2027-01-01T07:48",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -38,7 +38,7 @@
     "risposta 403 da icvillacortese.edu.it"
    ],
    "ultimo_ok": "2026-12-28T16:19",
-   "ultimo_controllo": "2027-01-01T07:08"
+   "ultimo_controllo": "2027-01-01T07:48"
   },
   {
    "id": "sanvittore",
@@ -106,8 +106,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2027-01-01T06:47",
-   "ultimo_controllo": "2027-01-01T06:47"
+   "ultimo_ok": "2027-01-01T07:48",
+   "ultimo_controllo": "2027-01-01T07:48"
   },
   {
    "id": "legnano-manzoni",
@@ -324,8 +324,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2027-01-01T06:47",
-   "ultimo_controllo": "2027-01-01T06:47"
+   "ultimo_ok": "2027-01-01T07:48",
+   "ultimo_controllo": "2027-01-01T07:48"
   },
   {
    "id": "cuggiono",
@@ -347,7 +347,7 @@
     "risposta 403 da istitutocomprensivocuggiono.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2027-01-01T07:08"
+   "ultimo_controllo": "2027-01-01T07:48"
   },
   {
    "id": "marcallo",
@@ -374,7 +374,7 @@
     "risposta 403 da icmarcallo.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2027-01-01T07:08"
+   "ultimo_controllo": "2027-01-01T07:48"
   },
   {
    "id": "ossona",
@@ -425,7 +425,7 @@
     "risposta 403 da icspellico.edu.it"
    ],
    "ultimo_ok": "2026-12-28T16:19",
-   "ultimo_controllo": "2027-01-01T07:08"
+   "ultimo_controllo": "2027-01-01T07:48"
   },
   {
    "id": "bareggio",
@@ -663,8 +663,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2027-01-01T06:47",
-   "ultimo_controllo": "2027-01-01T06:47"
+   "ultimo_ok": "2027-01-01T07:48",
+   "ultimo_controllo": "2027-01-01T07:48"
   },
   {
    "id": "busto-bossi",
@@ -683,8 +683,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2027-01-01T06:47",
-   "ultimo_controllo": "2027-01-01T06:47"
+   "ultimo_ok": "2027-01-01T07:48",
+   "ultimo_controllo": "2027-01-01T07:48"
   },
   {
    "id": "busto-crespi",
@@ -710,7 +710,7 @@
     "risposta 403 da comprensivocrespi.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2027-01-01T07:08"
+   "ultimo_controllo": "2027-01-01T07:48"
   },
   {
    "id": "busto-deamicis",
@@ -733,8 +733,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2027-01-01T06:47",
-   "ultimo_controllo": "2027-01-01T06:47"
+   "ultimo_ok": "2027-01-01T07:48",
+   "ultimo_controllo": "2027-01-01T07:48"
   },
   {
    "id": "busto-galilei",
@@ -756,8 +756,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2027-01-01T06:47",
-   "ultimo_controllo": "2027-01-01T06:47"
+   "ultimo_ok": "2027-01-01T07:48",
+   "ultimo_controllo": "2027-01-01T07:48"
   },
   {
    "id": "busto-pertini",
@@ -800,8 +800,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2027-01-01T06:47",
-   "ultimo_controllo": "2027-01-01T06:47"
+   "ultimo_ok": "2027-01-01T07:48",
+   "ultimo_controllo": "2027-01-01T07:48"
   },
   {
    "id": "castellanza",
@@ -847,8 +847,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2027-01-01T06:47",
-   "ultimo_controllo": "2027-01-01T06:47"
+   "ultimo_ok": "2027-01-01T07:48",
+   "ultimo_controllo": "2027-01-01T07:48"
   },
   {
    "id": "gorlaminore",
@@ -872,8 +872,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2027-01-01T06:47",
-   "ultimo_controllo": "2027-01-01T06:47"
+   "ultimo_ok": "2027-01-01T07:48",
+   "ultimo_controllo": "2027-01-01T07:48"
   },
   {
    "id": "solbiate",
@@ -900,7 +900,7 @@
     "risposta 403 da icmoro.edu.it"
    ],
    "ultimo_ok": "2026-12-28T15:59",
-   "ultimo_controllo": "2027-01-01T07:08"
+   "ultimo_controllo": "2027-01-01T07:48"
   },
   {
    "id": "fagnano",
@@ -919,8 +919,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2027-01-01T06:47",
-   "ultimo_controllo": "2027-01-01T06:47"
+   "ultimo_ok": "2027-01-01T07:48",
+   "ultimo_controllo": "2027-01-01T07:48"
   },
   {
    "id": "gerenzano",
@@ -942,8 +942,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2027-01-01T06:47",
-   "ultimo_controllo": "2027-01-01T06:47"
+   "ultimo_ok": "2027-01-01T07:48",
+   "ultimo_controllo": "2027-01-01T07:48"
   },
   {
    "id": "saronno-militi",
@@ -962,8 +962,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2027-01-01T06:47",
-   "ultimo_controllo": "2027-01-01T06:47"
+   "ultimo_ok": "2027-01-01T07:48",
+   "ultimo_controllo": "2027-01-01T07:48"
   },
   {
    "id": "saronno-moro",
@@ -985,8 +985,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2027-01-01T06:47",
-   "ultimo_controllo": "2027-01-01T06:47"
+   "ultimo_ok": "2027-01-01T07:48",
+   "ultimo_controllo": "2027-01-01T07:48"
   },
   {
    "id": "saronno-davinci",
@@ -1029,8 +1029,8 @@
    "nota": null,
    "stato": "ok",
    "errori": [],
-   "ultimo_ok": "2027-01-01T06:47",
-   "ultimo_controllo": "2027-01-01T06:47"
+   "ultimo_ok": "2027-01-01T07:48",
+   "ultimo_controllo": "2027-01-01T07:48"
   }
  ],
  "avvisi": [
