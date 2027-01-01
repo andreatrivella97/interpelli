@@ -7400,7 +7400,7 @@
      "tipo": "comune"
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-11-18T15:42",
    "provati": [
     "serviziweb.axioscloud.it/Handlers/SD_UploadDownloadHandler.aspx?CustomerID=93527540152&Folder=SC/Folders/Files&file=aaf339dd-02c2-475a-9089-09dc8afe5cdd.pdf&faction=0000&SourceFileName=INTERPELLO_EEEE_AL_27.11.2026.pdf.pades.pdf"
@@ -9107,7 +9107,7 @@
      "tipo": "sostegno"
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-11-09T11:23",
    "provati": [
     "serviziweb.axioscloud.it/Handlers/SD_UploadDownloadHandler.aspx?CustomerID=93527540152&Folder=SC/Folders/Files&file=f2aaf235-1871-4373-8550-164ffafd0555.pdf&faction=0000&SourceFileName=Proroga_INTERPELLO_ADEE_30_06_27.pdf.pades.pdf"
@@ -9422,7 +9422,7 @@
      "tipo": null
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-11-18T17:02",
    "provati": [
     "serviziweb.axioscloud.it/Handlers/SD_UploadDownloadHandler.aspx?CustomerID=93527540152&Folder=SC/Folders/Files&file=c8333b77-fa10-48f0-8daf-b3ed87c18970.pdf&faction=0000&SourceFileName=INTERPELLO_AM12.pdf.pades.pdf"
@@ -13211,7 +13211,7 @@
      "tipo": "comune"
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-10-27T13:34",
    "provati": [
     "serviziweb.axioscloud.it/Handlers/SD_UploadDownloadHandler.aspx?CustomerID=93527540152&Folder=SC/Folders/Files&file=94963b22-e4ec-4385-8a1c-b3bf220870c5.pdf&faction=0000&SourceFileName=INTERPELLO_posto_comune_primaria.pdf.pades.pdf"
@@ -14403,7 +14403,7 @@
      "tipo": "sostegno"
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-10-27T13:34",
    "provati": [
     "serviziweb.axioscloud.it/Handlers/SD_UploadDownloadHandler.aspx?CustomerID=93527540152&Folder=SC/Folders/Files&file=da04bf11-e240-41e8-a73b-28cbcefa9783.pdf&faction=0000&SourceFileName=INTERPELLO_SH_INFANZIA_DEL_26_OTTOBRE.pdf.pades.pdf"
@@ -18349,7 +18349,7 @@
      "tipo": "sostegno"
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-11-06T13:59",
    "provati": [
     "serviziweb.axioscloud.it/Handlers/SD_UploadDownloadHandler.aspx?CustomerID=93527540152&Folder=SC/Folders/Files&file=3a60c898-1c9f-48f0-9cf7-31add67437b5.pdf&faction=0000&SourceFileName=INTERPELLO%20ADEE%2030_06_27.pdf"
@@ -21315,7 +21315,7 @@
      "tipo": "sostegno"
     }
    ],
-   "presente": false,
+   "presente": true,
    "prima_vista": "2026-10-19T12:36",
    "provati": [
     "serviziweb.axioscloud.it/Handlers/SD_UploadDownloadHandler.aspx?CustomerID=93527540152&Folder=SC/Folders/Files&file=cdb2468b-f322-487e-b554-1b2a5e577550.pdf&faction=0000&SourceFileName=INTERPELLO_SOSTEGNO_PRIMARIA_DAL_21-10-2026.pdf.pades.pdf"
@@ -23824,14 +23824,15 @@
     "pagina:https://icspellico.edu.it/interpelli-e-mad/": 4
    },
    "errori": [
+    "risposta 503 da serviziweb.axioscloud.it",
     "risposta 403 da icspellico.edu.it"
    ],
    "fonti_viste": {
     "axios:93527540152": "2026-10-03T00:06",
     "pagina:https://icspellico.edu.it/interpelli-e-mad/": "2026-10-03T00:06"
    },
-   "stato": "parziale",
-   "ultimo_controllo": "2027-01-01T14:11",
+   "stato": "errore",
+   "ultimo_controllo": "2027-01-01T14:32",
    "ultimo_ok": "2026-12-28T16:19"
   },
   "bareggio": {
@@ -23887,7 +23888,7 @@
     "pagina:https://nuvola.madisoft.it/bacheca-digitale/bacheca/VAIC86600X/2/IN_PUBBLICAZIONE/0/show": "2026-10-03T00:06"
    },
    "stato": "parziale",
-   "ultimo_controllo": "2027-01-01T14:11",
+   "ultimo_controllo": "2027-01-01T14:32",
    "ultimo_ok": "2026-12-28T15:59"
   },
   "busto-deamicis": {
@@ -24007,7 +24008,7 @@
     "pagina:https://istitutocomprensivocuggiono.edu.it/?s=interpello": "2026-10-03T00:06"
    },
    "stato": "errore",
-   "ultimo_controllo": "2027-01-01T14:11",
+   "ultimo_controllo": "2027-01-01T14:32",
    "ultimo_ok": "2026-12-28T15:59"
   },
   "fagnano": {
@@ -24157,7 +24158,7 @@
     "pagina:https://nuvola.madisoft.it/bacheca-digitale/bacheca/MIIC858003/6/IN_PUBBLICAZIONE/0/show": "2026-10-03T00:06"
    },
    "stato": "parziale",
-   "ultimo_controllo": "2027-01-01T14:11",
+   "ultimo_controllo": "2027-01-01T14:32",
    "ultimo_ok": "2026-12-28T15:59"
   },
   "milano-consolemarcello": {
@@ -24365,7 +24366,7 @@
     "pagina:https://nuvola.madisoft.it/bacheca-digitale/bacheca/VAIC84600P/1/IN_PUBBLICAZIONE/0/show": "2026-10-03T00:06"
    },
    "stato": "parziale",
-   "ultimo_controllo": "2027-01-01T14:11",
+   "ultimo_controllo": "2027-01-01T14:32",
    "ultimo_ok": "2026-12-28T15:59"
   },
   "uboldo": {
@@ -24386,14 +24387,15 @@
     "pagina:https://icvillacortese.edu.it/servizio/invio-mad/": 7
    },
    "errori": [
+    "risposta 503 da serviziweb.axioscloud.it",
     "risposta 403 da icvillacortese.edu.it"
    ],
    "fonti_viste": {
     "axios:92034300159": "2026-10-03T00:06",
     "pagina:https://icvillacortese.edu.it/servizio/invio-mad/": "2026-10-03T00:06"
    },
-   "stato": "parziale",
-   "ultimo_controllo": "2027-01-01T14:11",
+   "stato": "errore",
+   "ultimo_controllo": "2027-01-01T14:32",
    "ultimo_ok": "2026-12-28T16:19"
   }
  },
