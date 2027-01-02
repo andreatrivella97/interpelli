@@ -1,5 +1,5 @@
 {
- "generato": "2027-01-02T03:18",
+ "generato": "2027-01-02T03:40",
  "criteri": {
   "ordini": [
    "infanzia",
@@ -33,12 +33,13 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
+   "stato": "errore",
    "errori": [
-    "risposta 503 da serviziweb.axioscloud.it"
+    "risposta 503 da serviziweb.axioscloud.it",
+    "risposta 403 da icvillacortese.edu.it"
    ],
    "ultimo_ok": "2026-12-28T16:19",
-   "ultimo_controllo": "2027-01-02T03:18"
+   "ultimo_controllo": "2027-01-02T03:40"
   },
   {
    "id": "sanvittore",
@@ -65,7 +66,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2027-01-01T14:11",
-   "ultimo_controllo": "2027-01-02T03:18"
+   "ultimo_controllo": "2027-01-02T03:40"
   },
   {
    "id": "canegrate",
@@ -91,7 +92,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2027-01-01T14:11",
-   "ultimo_controllo": "2027-01-02T03:18"
+   "ultimo_controllo": "2027-01-02T03:40"
   },
   {
    "id": "bustogarolfo",
@@ -140,7 +141,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2027-01-01T14:11",
-   "ultimo_controllo": "2027-01-02T03:18"
+   "ultimo_controllo": "2027-01-02T03:40"
   },
   {
    "id": "legnano-bonvesin",
@@ -166,7 +167,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2027-01-01T14:11",
-   "ultimo_controllo": "2027-01-02T03:18"
+   "ultimo_controllo": "2027-01-02T03:40"
   },
   {
    "id": "legnano-carducci",
@@ -189,10 +190,11 @@
    "nota": null,
    "stato": "parziale",
    "errori": [
-    "risposta 503 da serviziweb.axioscloud.it"
+    "risposta 503 da serviziweb.axioscloud.it",
+    "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
    "ultimo_ok": "2027-01-01T14:11",
-   "ultimo_controllo": "2027-01-02T03:18"
+   "ultimo_controllo": "2027-01-02T03:40"
   },
   {
    "id": "legnano-salici",
@@ -218,7 +220,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2027-01-01T14:11",
-   "ultimo_controllo": "2027-01-02T03:18"
+   "ultimo_controllo": "2027-01-02T03:40"
   },
   {
    "id": "cerro",
@@ -244,7 +246,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2027-01-01T14:11",
-   "ultimo_controllo": "2027-01-02T03:18"
+   "ultimo_controllo": "2027-01-02T03:40"
   },
   {
    "id": "rescaldina-manzoni",
@@ -270,7 +272,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2027-01-01T14:11",
-   "ultimo_controllo": "2027-01-02T03:18"
+   "ultimo_controllo": "2027-01-02T03:40"
   },
   {
    "id": "rescaldina-alighieri",
@@ -296,7 +298,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2027-01-01T14:11",
-   "ultimo_controllo": "2027-01-02T03:18"
+   "ultimo_controllo": "2027-01-02T03:40"
   },
   {
    "id": "magnago",
@@ -322,7 +324,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2027-01-01T14:11",
-   "ultimo_controllo": "2027-01-02T03:18"
+   "ultimo_controllo": "2027-01-02T03:40"
   },
   {
    "id": "arconate",
@@ -415,7 +417,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2027-01-01T14:11",
-   "ultimo_controllo": "2027-01-02T03:18"
+   "ultimo_controllo": "2027-01-02T03:40"
   },
   {
    "id": "arluno",
@@ -436,12 +438,13 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
+   "stato": "errore",
    "errori": [
-    "risposta 503 da serviziweb.axioscloud.it"
+    "risposta 503 da serviziweb.axioscloud.it",
+    "risposta 403 da icspellico.edu.it"
    ],
    "ultimo_ok": "2026-12-28T16:19",
-   "ultimo_controllo": "2027-01-02T03:18"
+   "ultimo_controllo": "2027-01-02T03:40"
   },
   {
    "id": "bareggio",
@@ -467,7 +470,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2027-01-01T14:11",
-   "ultimo_controllo": "2027-01-02T03:18"
+   "ultimo_controllo": "2027-01-02T03:40"
   },
   {
    "id": "pogliano",
@@ -490,7 +493,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2027-01-01T14:11",
-   "ultimo_controllo": "2027-01-02T03:18"
+   "ultimo_controllo": "2027-01-02T03:40"
   },
   {
    "id": "lainate-lamarmora",
@@ -512,7 +515,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2027-01-01T14:11",
-   "ultimo_controllo": "2027-01-02T03:18"
+   "ultimo_controllo": "2027-01-02T03:40"
   },
   {
    "id": "lainate-cairoli",
@@ -538,7 +541,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2027-01-01T14:11",
-   "ultimo_controllo": "2027-01-02T03:18"
+   "ultimo_controllo": "2027-01-02T03:40"
   },
   {
    "id": "rho-deandre",
@@ -565,7 +568,7 @@
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
    "ultimo_ok": "2027-01-01T14:11",
-   "ultimo_controllo": "2027-01-02T03:18"
+   "ultimo_controllo": "2027-01-02T03:40"
   },
   {
    "id": "rho-grossi",
@@ -591,7 +594,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2027-01-01T14:11",
-   "ultimo_controllo": "2027-01-02T03:18"
+   "ultimo_controllo": "2027-01-02T03:40"
   },
   {
    "id": "rho-annafrank",
@@ -618,7 +621,7 @@
     "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
    "ultimo_ok": "2027-01-01T14:11",
-   "ultimo_controllo": "2027-01-02T03:18"
+   "ultimo_controllo": "2027-01-02T03:40"
   },
   {
    "id": "rho-franceschini",
@@ -641,10 +644,11 @@
    "nota": null,
    "stato": "parziale",
    "errori": [
-    "risposta 503 da serviziweb.axioscloud.it"
+    "risposta 503 da serviziweb.axioscloud.it",
+    "la pagina non elenca piu' avvisi: forse e' cambiata"
    ],
    "ultimo_ok": "2027-01-01T14:11",
-   "ultimo_controllo": "2027-01-02T03:18"
+   "ultimo_controllo": "2027-01-02T03:40"
   },
   {
    "id": "milano-consolemarcello",
@@ -670,7 +674,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2027-01-01T14:11",
-   "ultimo_controllo": "2027-01-02T03:18"
+   "ultimo_controllo": "2027-01-02T03:40"
   },
   {
    "id": "busto-bertacchi",
@@ -806,12 +810,13 @@
    ],
    "manuale": null,
    "nota": null,
-   "stato": "parziale",
+   "stato": "errore",
    "errori": [
-    "risposta 503 da serviziweb.axioscloud.it"
+    "risposta 503 da serviziweb.axioscloud.it",
+    "ReadTimeout da icpertinibusto.edu.it"
    ],
    "ultimo_ok": "2027-01-01T14:11",
-   "ultimo_controllo": "2027-01-02T03:18"
+   "ultimo_controllo": "2027-01-02T03:40"
   },
   {
    "id": "busto-tommaseo",
@@ -857,7 +862,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2027-01-01T14:11",
-   "ultimo_controllo": "2027-01-02T03:18"
+   "ultimo_controllo": "2027-01-02T03:40"
   },
   {
    "id": "olgiate",
@@ -1042,7 +1047,7 @@
     "risposta 503 da serviziweb.axioscloud.it"
    ],
    "ultimo_ok": "2027-01-01T14:11",
-   "ultimo_controllo": "2027-01-02T03:18"
+   "ultimo_controllo": "2027-01-02T03:40"
   },
   {
    "id": "uboldo",
